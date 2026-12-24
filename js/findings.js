@@ -75,6 +75,17 @@ function agreements(countries) {
   };
 }
 
+function online(countries) {
+  const most = countries.filter(c => Math.round(c.internet) >= 60), published = countries.filter(c => c.status === "Published");
+  return {
+    title: `In ${most.length} countries, at least 60% of people use the internet`,
+    text: `${most.filter(c => c.status === "Published").length} of the ${published.length} countries with a published AI policy are among them.`,
+    marks: sorted(countries.map(c => (most.includes(c) ? "full" : "empty"))),
+    legend: "One square per country. Filled: 60% or more. Empty: under 60%, or no figure.",
+    link: { address: "#overview", layer: "internet", text: "See it on the map" },
+  };
+}
+
 /** The findings that the loaded data can support. */
 export function findings({ countries, topics, commitments }, day) {
   const context = countries.some(c => c.data_law);
@@ -84,6 +95,7 @@ export function findings({ countries, topics, commitments }, day) {
     commitments?.length && followUp(commitments, day),
     context && dataLaws(countries),
     context && agreements(countries),
+    context && online(countries),
   ].filter(Boolean);
 }
 
