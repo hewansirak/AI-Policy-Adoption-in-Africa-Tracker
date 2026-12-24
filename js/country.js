@@ -70,7 +70,8 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
     ].filter(([, , body]) => body);
     shown = slug;
     dialog.innerHTML = `
-      <div class="dialog-head"><div><h2 id="country-name">${escapeHtml(country.country)}</h2>${statusChip(country.status)}</div><button class="button" id="close">Close</button></div>
+      <div class="dialog-head"><div><h2 id="country-name">${escapeHtml(country.country)}</h2>${statusChip(country.status)}</div><button class="button" id="close">Close</button>
+        ${parts.length > 2 ? `<div class="jumps" role="group" aria-label="Go to a part">${parts.map(([id, heading]) => `<button data-part="${id}">${heading}</button>`).join("")}</div>` : ""}</div>
       <div class="dialog-body">
         ${part("Document", documentTitle(country))}
         <div class="links">${text ? `<a class="main" href="${text}">${kind?.read || "Read the text"}</a>` : ""}${country.text ? `<button class="button" id="search-this">Search inside it</button>` : ""}${
@@ -79,7 +80,6 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
         ${part("Latest key date", formatDate(country.key_date))}
         ${part("How it was checked", `${isUnverified(country) ? "Not yet verified. " : ""}${checked} Last checked ${formatDate(country.last_checked)}.`)}
         ${part(country.trackers_disagree === "Yes" ? "Where sources disagree" : "Good to know", linkify(country.notes))}
-        ${parts.length > 2 ? `<div class="jumps" role="group" aria-label="Go to a part">${parts.map(([id, heading]) => `<button class="button" data-part="${id}">${heading}</button>`).join("")}</div>` : ""}
         ${parts.map(p => section(...p)).join("")}
         <div class="links"><button class="button" id="cite">Copy citation</button><a href="#compare-${slug}">Compare with others</a></div>
       </div>`;
@@ -89,7 +89,8 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
       button.onclick = () => {
         const target = $(`part-${button.dataset.part}`);
         target.focus({ preventScroll: true });
-        target.scrollIntoView();
+        // The top of the panel stays in place, so the part goes below it.
+        dialog.scrollTo({ top: target.offsetTop - dialog.querySelector(".dialog-head").offsetHeight - 14 });
       };
     }
     if (country.text) $("search-this").onclick = () => onSearch(slug);
