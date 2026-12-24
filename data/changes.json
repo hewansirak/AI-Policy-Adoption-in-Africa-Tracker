@@ -12,9 +12,9 @@
   "source_url": "https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale"
  },
  {
-  "date": "2026-12-16",
+  "date": "2026-12-15",
   "country": "Zimbabwe",
-  "text": "Named the 12 members of the National Digital Regulatory Committee, which will guide the governance of AI.",
+  "text": "Announced the 12 members of the National Digital Regulatory Committee, which will guide the governance of AI.",
   "source_url": "https://www.heraldonline.co.zw/president-mnangagwa-appoints-inaugural-national-digital-regulatory-committee-zimpost-zarnet-boards/"
  },
  {
@@ -48,15 +48,9 @@
   "source_url": "https://www.ecofinagency.com/news-digital/1012-61708-zimbabwe-launches-national-ai-institute-to-reduce-reliance-on-foreign-technology"
  },
  {
-  "date": "2026-12-09",
-  "country": "South Africa",
-  "text": "The ministry told Parliament it aims to take the redrafted AI policy to Cabinet by March 2027.",
-  "source_url": "https://www.techafrika.net/Afrique-du-Sud-la-politique-nationale-sur-l-IA-ne-passera-pas-au-Conseil-des-ministres-avant-mars-2027_a2618.html"
- },
- {
   "date": "2026-12-07",
   "country": "East African Community",
-  "text": "Launched a regional AI strategy for 2026 to 2031 in Dar es Salaam.",
+  "text": "Launched regional strategies on AI and on digital transformation for 2026 to 2031, in Dar es Salaam.",
   "source_url": "https://www.tanzaniainvest.com/telecoms/eac-digital-transformation-ai-strategies-single-market"
  },
  {
@@ -68,19 +62,25 @@
  {
   "date": "2026-12-03",
   "country": "Togo",
-  "text": "Began validating a draft policy on AI in technical and vocational education.",
-  "source_url": "https://auxnouvelles.tg/2026/12/03/ia-et-formation-professionnelle-le-togo-veut-passer-dune-technologie-subie-a-une-technologie-choisie/"
+  "text": "Reviewed a draft policy on AI in technical and vocational education.",
+  "source_url": "https://www.togofirst.com/en/training/0412-20869-togo-drafts-national-rules-for-ai-use-in-vocational-education"
+ },
+ {
+  "date": "2026-12-01",
+  "country": "South Africa",
+  "text": "The ministry confirmed that it plans to send the redrafted AI policy to Cabinet by the end of March 2027.",
+  "source_url": "https://www.techafrika.net/Afrique-du-Sud-la-politique-nationale-sur-l-IA-ne-passera-pas-au-Conseil-des-ministres-avant-mars-2027_a2618.html"
  },
  {
   "date": "2026-11-18",
   "country": "Mozambique",
-  "text": "A plan for the public administration foresees a national AI commission by 2030.",
+  "text": "A plan for the public administration to 2030 includes a National AI Commission. A decree of 17 April 2026 had already created it.",
   "source_url": "https://www.diarioeconomico.co.mz/2026/11/18/economia/governo-quer-criar-autoridades-de-proteccao-de-dados-e-ia-ate-2030/"
  },
  {
   "date": "2026-11-17",
   "country": "Zimbabwe",
-  "text": "Cabinet approved a National AI Charter alongside the strategy it launched in March.",
+  "text": "Cabinet approved a National AI Charter.",
   "source_url": "https://www.heraldonline.co.zw/towards-human-centric-transparent-ethical-deployment-of-ai/"
  },
  {
@@ -92,7 +92,7 @@
  {
   "date": "2026-10-27",
   "country": "Rwanda",
-  "text": "Named three leaders of its new National Artificial Intelligence Agency.",
+  "text": "Named three leaders of its new National AI Agency.",
   "source_url": "https://allafrica.com/stories/202610280327.html"
  },
  {
