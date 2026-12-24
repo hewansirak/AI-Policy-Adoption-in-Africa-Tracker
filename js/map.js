@@ -1,12 +1,13 @@
 // The clickable map of Africa.
 import { escapeHtml, slugify } from "./format.js";
 import { $ } from "./ui.js";
+import { TERRITORY } from "./territory.js";
 
 export function drawMap(shapes, countries) {
   const covered = new Set(countries.map(c => c.country));
 
   const shape = s => {
-    if (!covered.has(s.name)) return `<path d="${s.d}" fill="url(#hatch)" stroke="var(--sea)"><title>${escapeHtml(s.name)}: not covered</title></path>`;
+    if (!covered.has(s.name)) return `<path d="${s.d}" class="territory" fill="url(#hatch)" data-country="${TERRITORY.slug}" tabindex="0" role="button" aria-label="${TERRITORY.name}: not counted, open for details"><title>${TERRITORY.name}: open for details</title></path>`;
     const attributes = `class="country${s.dot ? " island" : ""}" data-country="${slugify(s.name)}" tabindex="0" role="button"`;
     return s.dot ? `<circle cx="${s.x}" cy="${s.y}" r="7" ${attributes}/>` : `<path d="${s.d}" ${attributes}/>`;
   };

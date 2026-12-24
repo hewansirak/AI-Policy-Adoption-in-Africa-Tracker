@@ -11,6 +11,7 @@ import { setUpOverview } from "./overview.js";
 import { setUpSearch } from "./search.js";
 import { setUpTopics } from "./topics.js";
 import { startRouter } from "./router.js";
+import { TERRITORY } from "./territory.js";
 import { $, countryButton, mark, statusChip, swatch } from "./ui.js";
 
 /** Loads one data file. The page can start without the optional ones. */
@@ -64,7 +65,7 @@ function start({ countries: records, shapes, context, texts, changes, topics, co
   fillMethod(data);
 
   const panel = setUpCountryPanel(countries, { ...data, onClose: () => back(), onSearch: slug => search.open("", slug) });
-  back = startRouter({ slugs: countries.map(c => slugify(c.country)), views, openCountry: panel.open, closeCountry: panel.close });
+  back = startRouter({ slugs: [...countries.map(c => slugify(c.country)), TERRITORY.slug], views, openCountry: panel.open, closeCountry: panel.close });
   document.querySelector(".skip").onclick = event => {
     event.preventDefault();
     document.querySelector("[data-view]:not([hidden]) h1").focus();

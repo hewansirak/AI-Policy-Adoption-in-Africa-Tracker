@@ -3,6 +3,7 @@ import { CHECKS, CONVENTION, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
 import { dueBy } from "./dates.js";
 import { citation, escapeHtml, formatDate, formatPeople, linkify, pageLink, safeLink, slugify } from "./format.js";
 import { resultText } from "./commitments.js";
+import { TERRITORY } from "./territory.js";
 import { $, copy, documentTitle, isUnverified, originalWords, statusChip, topicEntry } from "./ui.js";
 
 const part = (heading, body) => (body ? `<div><h3>${heading}</h3><p>${body}</p></div>` : "");
@@ -42,7 +43,23 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
   const dialog = $("country");
   let opener = null, shown = "";
 
+  const present = () => {
+    $("close").onclick = () => dialog.close();
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
+  };
+
+  const openTerritory = () => {
+    shown = TERRITORY.slug;
+    dialog.innerHTML = `
+      <div class="dialog-head"><div><h2 id="country-name">${TERRITORY.name}</h2></div><button class="button" id="close">Close</button></div>
+      <div class="dialog-body">${TERRITORY.parts.map(([heading, body]) => part(heading, body)).join("")}</div>`;
+    present();
+    return TERRITORY.name;
+  };
+
   const open = slug => {
+    if (slug === TERRITORY.slug) return openTerritory();
     const country = countries.find(c => slugify(c.country) === slug);
     const text = safeLink(country.policy_text_url), source = safeLink(country.source_url);
     const kind = KINDS[country.text?.kind];
@@ -63,11 +80,9 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
         ${coverage(country, topics)}
         <div class="links"><button class="button" id="cite">Copy citation</button><a href="#compare-${slug}">Compare with others</a></div>
       </div>`;
-    $("close").onclick = () => dialog.close();
+    present();
     $("cite").onclick = event => copy(event.currentTarget, citation(country, SITE_URL), "Citation copied");
     if (country.text) $("search-this").onclick = () => onSearch(slug);
-    if (!dialog.open) dialog.showModal();
-    dialog.scrollTop = 0;
     return country.country;
   };
 

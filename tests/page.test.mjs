@@ -110,6 +110,16 @@ test("closing a country goes back to the view behind it", async () => {
   await page.waitForFunction(() => location.hash === "#topics-health" && document.activeElement.dataset.country === "kenya");
 });
 
+test("Western Sahara opens from the map and the list without being counted", async () => {
+  await page.goto(`${url}#western-sahara`);
+  await page.waitForSelector("#country[open]");
+  assert.equal(await page.textContent("#country-name"), "Western Sahara");
+  assert.match(await page.textContent("#country"), /No AI policy or strategy was found/);
+  await page.click("#close");
+  assert.equal(await page.locator("#map .territory").count(), 1);
+  assert.equal(await page.locator("#map .country").count(), 54);
+});
+
 test("the map works with the keyboard and the menu", async () => {
   await go("overview");
   await page.focus('#map .country[data-country="ghana"]');
