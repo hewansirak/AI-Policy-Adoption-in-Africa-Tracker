@@ -117,4 +117,4 @@ Run `npm test` at the end.
 
 ## Sources
 
-Population and internet use: [World Bank](https://data.worldbank.org/indicator/IT.NET.USER.ZS). Data protection laws: [Africa Data Protection](https://www.africadataprotection.org/en/laws.html). Data convention: [African Union](https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION.pdf). Map shapes: [Natural Earth](https://www.naturalearthdata.com/), public domain. The policy texts belong to the governments that wrote them.
+Population and internet use: [World Bank](https://data.worldbank.org/indicator/IT.NET.USER.ZS). Data protection laws: [Africa Data Protection](https://www.africadataprotection.org/en/laws.html). Data convention: [African Union](https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf). Map shapes: [Natural Earth](https://www.naturalearthdata.com/), public domain. The policy texts belong to the governments that wrote them.
