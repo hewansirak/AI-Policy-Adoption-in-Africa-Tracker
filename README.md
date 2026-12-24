@@ -11,13 +11,14 @@ Other trackers often contradict each other. This one shows, for every country, w
 ## What it does
 
 - **More for each country.** World Bank figures on electricity, mobile, broadband, literacy, higher education and research, and which countries are listed with three international AI agreements.
-- **Map and list.** 55 countries by policy status, data protection law, internet use or the African Union's data convention. Search ignores accents and knows other names, such as Ivory Coast or RDC.
+- **Map and list.** 55 countries by policy status, AI bills and laws, data protection law, internet use or the African Union's data convention. Search ignores accents and knows other names, such as Ivory Coast or RDC.
 - **Topics.** What 16 policies say on 14 topics, such as health, jobs and African languages. Every summary has the policy's own words under it and a link to the page.
 - **Commitments.** 44 commitments with a target date, from 11 policies, and what public sources show about the ones whose date has passed.
+- **AI bills and laws.** Bills, drafts and plans for laws about AI, each with its source, on the map and in each country's panel.
 - **Search inside the documents.** 18 documents and 1,247 pages in English, French, Portuguese, Arabic and Amharic. A search for "women" also finds "femmes", "mulheres", "المرأة" and "ሴቶች".
 - **Compare.** Up to three countries side by side.
 - **Addresses you can share.** Every country, topic, search and comparison has its own, such as `#kenya`, `#topics-health` or `#compare-kenya-ghana`.
-- **Open data.** Three CSV files.
+- **Open data.** Four CSV files.
 
 ![What 16 policies say, topic by topic](docs/topics.png)
 
@@ -50,6 +51,8 @@ npm run links    # open every link and report broken or changed ones
 2. Add its record to `data/texts.json`, and its link to `policy_text_url` in `data/countries.json`.
 3. Run `python3 tools/build_text.py <folder>`. It takes the text out of the PDF, removes headers and page numbers, and joins words that were split across lines. It needs `pdftotext`, and `pypdf` for Arabic.
 4. Add its topics to `data/topics.json` and its commitments to `data/commitments.json`.
+
+**An AI bill or law.** Open its source, then add or edit its record in `data/ai-laws.json`. `stage` is `law`, `bill` or `planned`, as defined in `js/config.js`. `date` is the latest step found, and `text` says what happened.
 
 **A commitment whose date has passed.** Look for a public update, then set `result`, `found`, `evidence` and `last_checked`.
 
