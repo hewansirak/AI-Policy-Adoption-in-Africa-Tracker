@@ -7,26 +7,39 @@ import { $, copy, documentTitle, isUnverified, originalWords, statusChip, topicE
 
 const part = (heading, body) => (body ? `<div><h3>${heading}</h3><p>${body}</p></div>` : "");
 
-function facts(c) {
+const section = (id, heading, body) => (body ? `<section id="part-${id}" tabindex="-1"><h3 class="big">${heading}</h3>${body}</section>` : "");
+const fact = (name, value) => `<div><dt>${name}</dt><dd>${value}</dd></div>`;
+const inYear = year => ` <span class="soft">(${year})</span>`;
+
+function rules(c) {
   if (!c.data_law) return "";
   const name = escapeHtml(c.data_law_name), link = safeLink(c.data_law_url);
   const law = name ? (link ? `<a href="${link}">${name}</a>` : name) : LAWS[c.data_law];
   return `<dl class="facts">
-    <div><dt>Population</dt><dd>${c.population ? `${formatPeople(c.population)} <span class="soft">(${c.population_year})</span>` : "No figure"}</dd></div>
-    <div><dt>Internet use</dt><dd>${c.internet === null ? "No figure" : `${Math.round(c.internet)}% of people <span class="soft">(${c.internet_year})</span>`}</dd></div>
-    <div><dt>Data protection law</dt><dd>${law}${c.data_law_authority ? `<br><span class="soft">${escapeHtml(c.data_law_authority)}</span>` : ""}</dd></div>
-    <div><dt>African Union data convention</dt><dd>${CONVENTION[c.malabo]}${c.malabo_date ? ` <span class="soft">(${formatDate(c.malabo_date)})</span>` : ""}</dd></div>
-    ${FIGURES.map(f => `<div><dt>${f.name}</dt><dd>${c[f.id] == null ? "No figure" : `${f.say(c[f.id])} <span class="soft">(${c[`${f.id}_year`]})</span>`}</dd></div>`).join("")}
-  </dl>
-  <div><h3>International AI agreements</h3><dl class="covers">${AGREEMENTS.map(a => `<dt>${a.name}</dt><dd>${c[a.id] ? a.yes : `<span class="soft">${a.no}</span>`}</dd>`).join("")}</dl></div>`;
+    ${fact("Data protection law", `${law}${c.data_law_authority ? `<br><span class="soft">${escapeHtml(c.data_law_authority)}</span>` : ""}`)}
+    ${fact("African Union data convention", `${CONVENTION[c.malabo]}${c.malabo_date ? inYear(formatDate(c.malabo_date)) : ""}`)}
+    ${AGREEMENTS.map(a => fact(a.name, c[a.id] ? a.yes : a.no)).join("")}
+  </dl>`;
+}
+
+function figures(c) {
+  if (!c.data_law) return "";
+  const shown = [
+    ["Population", c.population && formatPeople(c.population) + inYear(c.population_year)],
+    ["Internet use", c.internet !== null && `${Math.round(c.internet)}% of people${inYear(c.internet_year)}`],
+    ...FIGURES.map(f => [f.name, c[f.id] !== null && f.say(c[f.id]) + inYear(c[`${f.id}_year`])]),
+  ];
+  if (!shown.some(([, value]) => value)) return `<p>The World Bank, the source used for these figures, has none for this country.</p>`;
+  return `<dl class="facts small-facts">${shown.map(([name, value]) => fact(name, value || "No figure")).join("")}</dl>
+    <p class="small soft">World Bank, latest year for each figure. <a href="#method">Sources and notes</a></p>`;
 }
 
 function promises(country, commitments, day) {
   const own = commitments?.filter(c => c.country === country.country) || [];
   if (!own.length) return "";
-  return `<div><h3>Commitments with a target date</h3><ul class="own">${own.map(c => `
+  return `<ul class="own">${own.map(c => `
     <li><b>${escapeHtml(c.commitment)}</b><p class="soft">Target: ${dueBy(c.due)}, <a href="${pageLink(country.policy_text_url, c.page)}">page ${c.page}</a></p>${resultText(c, day)}
-    ${originalWords(c.quote, country.text?.language)}</li>`).join("")}</ul></div>`;
+    ${originalWords(c.quote, country.text?.language)}</li>`).join("")}</ul>`;
 }
 
 function coverage(country, topics) {
@@ -36,7 +49,7 @@ function coverage(country, topics) {
     const entry = policy.entries[t.id];
     return `<dt>${escapeHtml(t.name)}</dt><dd>${entry.level === "none" ? `<span class="soft">${LEVELS.none.name}</span>` : topicEntry(entry, country)}</dd>`;
   });
-  return `<div><h3>What the policy says</h3>${policy.note ? `<p class="soft">${escapeHtml(policy.note)}</p>` : ""}<dl class="covers">${rows.join("")}</dl></div>`;
+  return `${policy.note ? `<p class="soft">${escapeHtml(policy.note)}</p>` : ""}<dl class="covers">${rows.join("")}</dl>`;
 }
 
 /** Returns "open" and "close" for the router. "open" gives back the country's name. "onClose" runs when a person closes the panel. */
@@ -49,6 +62,12 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
     const text = safeLink(country.policy_text_url), source = safeLink(country.source_url);
     const kind = KINDS[country.text?.kind];
     const checked = kind?.checked || CHECKS.find(c => c.name === country.check_level).meaning;
+    const parts = [
+      ["commitments", "Commitments", promises(country, commitments, day)],
+      ["topics", "What the policy says", coverage(country, topics)],
+      ["rules", "Laws and agreements", rules(country)],
+      ["figures", "Country figures", figures(country)],
+    ].filter(([, , body]) => body);
     shown = slug;
     dialog.innerHTML = `
       <div class="dialog-head"><div><h2 id="country-name">${escapeHtml(country.country)}</h2>${statusChip(country.status)}</div><button class="button" id="close">Close</button></div>
@@ -60,13 +79,19 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
         ${part("Latest key date", formatDate(country.key_date))}
         ${part("How it was checked", `${isUnverified(country) ? "Not yet verified. " : ""}${checked} Last checked ${formatDate(country.last_checked)}.`)}
         ${part(country.trackers_disagree === "Yes" ? "Where sources disagree" : "Good to know", linkify(country.notes))}
-        ${facts(country)}
-        ${promises(country, commitments, day)}
-        ${coverage(country, topics)}
+        ${parts.length > 2 ? `<div class="jumps" role="group" aria-label="Go to a part">${parts.map(([id, heading]) => `<button class="button" data-part="${id}">${heading}</button>`).join("")}</div>` : ""}
+        ${parts.map(p => section(...p)).join("")}
         <div class="links"><button class="button" id="cite">Copy citation</button><a href="#compare-${slug}">Compare with others</a></div>
       </div>`;
     $("close").onclick = () => dialog.close();
     $("cite").onclick = event => copy(event.currentTarget, citation(country, SITE_URL), "Citation copied");
+    for (const button of dialog.querySelectorAll("[data-part]")) {
+      button.onclick = () => {
+        const target = $(`part-${button.dataset.part}`);
+        target.focus({ preventScroll: true });
+        target.scrollIntoView();
+      };
+    }
     if (country.text) $("search-this").onclick = () => onSearch(slug);
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
