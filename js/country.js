@@ -78,7 +78,7 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
           source && source !== text ? `<a href="${source}">Open the source</a>` : ""}</div>
         ${part("What happened", linkify(country.event))}
         ${part("Latest key date", formatDate(country.key_date))}
-        ${part("How it was checked", `${isUnverified(country) ? "Not yet verified. " : ""}${checked} Last checked ${formatDate(country.last_checked)}.`)}
+        ${part("How it was checked", `${isUnverified(country) ? "Not yet verified. " : ""}${checked} Last checked ${formatDate(country.last_checked)}. ${country.second_check ? `Confirmed in a second check on ${formatDate(country.second_check)}.` : "The second check is still to come."}`)}
         ${part(country.trackers_disagree === "Yes" ? "Where sources disagree" : "Good to know", linkify(country.notes))}
         ${parts.map(p => section(...p)).join("")}
         <div class="links"><button class="button" id="cite">Copy citation</button><a href="#compare-${slug}">Compare with others</a></div>

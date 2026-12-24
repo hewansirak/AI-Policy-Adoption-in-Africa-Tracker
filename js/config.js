@@ -6,9 +6,8 @@ export const SITE_URL = here?.protocol.startsWith("http") && !here.hostname.incl
   ? here.origin + here.pathname
   : "https://claude.ai/artifact/DHqVx3Mv9rvPSDsymZHsfQ";
 
-// Where people report mistakes, such as a GitHub issues page.
-// While this is empty, the site shows no "Suggest a correction" link.
-export const CORRECTIONS_URL = "";
+// Where people report mistakes. While this is empty, the site shows no "Report a mistake" link.
+export const CORRECTIONS_URL = "https://github.com/hewansirak/AI-Policy-Adoption-in-Africa-Tracker/issues";
 
 // Statuses in order of progress. The names must match "status" in data/countries.json.
 export const STATUSES = [

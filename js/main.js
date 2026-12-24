@@ -32,6 +32,9 @@ function fillMethod({ countries, topics, commitments, day }) {
   $("check-meanings").innerHTML = CHECKS.map(c => `<dt>${c.name}: ${countries.filter(x => x.check_level === c.name).length}</dt><dd>${c.unverified ? "Not yet verified. " : ""}${c.meaning}</dd>`).join("");
   $("agreement-sources").innerHTML = AGREEMENTS.map(a => `<dt>${a.name}</dt><dd>${a.note} ${a.sources.map(([name, url]) => `<a href="${url}">${name}</a>`).join(", ")}.</dd>`).join("");
   $("updated").textContent = `Last updated ${formatDate(countries.map(c => c.last_checked).sort().pop())}.`;
+  const confirmed = countries.filter(c => c.second_check).length;
+  $("second-check").hidden = confirmed === countries.length;
+  $("second-check").textContent = `A second check is under way: ${confirmed} of ${countries.length} country statuses are confirmed so far. Laws, commitment updates and AI agreements come next. Open the source before you rely on a fact.`;
   if (safeLink(CORRECTIONS_URL)) { $("correct").href = CORRECTIONS_URL; $("correct").hidden = false; }
   offerCsv($("get-countries"), "african-ai-policies.csv", () => countryRows(countries));
   if (topics) offerCsv($("get-topics"), "african-ai-policy-topics.csv", () => topicRows(topics, countries));

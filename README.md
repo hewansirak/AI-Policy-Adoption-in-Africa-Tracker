@@ -42,7 +42,7 @@ npm run links    # open every link and report broken or changed ones
 
 ## Update the data
 
-**A country.** Edit its record in `data/countries.json` and set `last_checked` to today. If something important happened, add it to the top of `data/changes.json`.
+**A country.** Edit its record in `data/countries.json` and set `last_checked` to today. If something important happened, add it to the top of `data/changes.json`. Leave `second_check` empty until a second source confirms the status, the date and who acted. The site marks the country until then.
 
 **A new policy document.**
 
@@ -105,7 +105,7 @@ Run `npm test` at the end.
 ## Before you put it online
 
 - Citations use the address the site is opened from, so there is nothing to change for them.
-- Set `CORRECTIONS_URL` to a page where people can report mistakes, such as the repository's issues page.
+- `CORRECTIONS_URL` in `js/config.js` is the page where people report mistakes.
 
 ## Known limits
 

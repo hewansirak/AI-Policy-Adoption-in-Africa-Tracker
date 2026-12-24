@@ -23,6 +23,7 @@ function checkCountries({ countries, shapes, changes = [] }, report) {
     if (!isLink(c.source_url)) bad("no https source link");
     if (c.policy_text_url && !isLink(c.policy_text_url)) bad("policy link is not https");
     if (!isFullDate(c.last_checked)) bad("no last-checked date");
+    if (c.second_check !== "" && !isFullDate(c.second_check)) bad("second check must be a full date, or empty until it is done");
     if (c.key_date && !isDate(c.key_date)) bad("key date is not YYYY, YYYY-MM or YYYY-MM-DD");
     if (c.key_date.length === 10 && c.key_date > c.last_checked) bad("key date is after the last check");
     if (c.status === "Published" && !c.policy_text_url) bad("published, but no link to the text");

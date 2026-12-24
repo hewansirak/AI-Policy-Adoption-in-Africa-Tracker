@@ -47,6 +47,17 @@ test("the first screen matches the data", async () => {
   assert.equal(await page.locator("#change-list li").count(), changes.length);
 });
 
+test("facts still waiting for a second check are marked", async () => {
+  const waiting = countries.filter(c => !c.second_check);
+  assert.equal(await page.isVisible("#second-check"), waiting.length > 0);
+  if (!waiting.length) return;
+  assert.match(await page.textContent("#second-check"), new RegExp(`${55 - waiting.length} of 55`));
+  await page.goto(`${url}#${slugify(waiting[0].country)}`);
+  await openPanel(waiting[0].country);
+  assert.match(await page.textContent("#country"), /second check is still to come/);
+  await page.click("#close");
+});
+
 test("every view opens from the menu", async () => {
   for (const name of VIEWS) {
     await page.click(`nav .scroll a[href="#${name}"]`);

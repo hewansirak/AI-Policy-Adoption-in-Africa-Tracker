@@ -58,6 +58,7 @@ nav :focus-visible, .hero :focus-visible, .head :focus-visible, .dialog-head :fo
 .under { margin-top: 10px }
 .more { margin-top: 18px }
 .small { font-size: 14px }
+.notice { max-width: none; padding: 10px max(5vw, 16px); background: var(--tint); font-size: 14px; text-align: center }
 .soft { color: var(--soft) }
 .warn { color: var(--alert); font-size: 14px; display: block }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
