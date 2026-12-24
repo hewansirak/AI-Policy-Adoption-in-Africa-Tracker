@@ -4,6 +4,7 @@
   --link: #1c2fb8; --alert: #855600; --focus: #d1442f; --sea: #131d78; --mark: #2a3fd0; --found: #ffe48a;
   /* Status colours: the more a colour stands out from the page, the further along the country is. */
   --s1: #17259a; --s2: #3f57de; --s3: #7c90f8; --s4: #b4c0fd; --s5: #f7c65b; --s6: #eef0fb;
+  --s0: #9a9cab; /* no figure */
 }
 /* light-dark() picks the first colour in light mode and the second in dark mode. */
 @supports (color: light-dark(#fff, #000)) {
@@ -237,9 +238,12 @@ mark { background: var(--found); color: inherit; border-radius: 3px; padding: 0 
 .compare thead th { font-size: 20px; color: var(--ink); padding-bottom: 12px; position: sticky; top: 56px; background: var(--bg) }
 .compare tbody tr > * { border-top: 1px solid var(--line) }
 .compare td { overflow-wrap: anywhere }
+.compare .part th { padding: 34px 0 10px; border: 0; font-size: 22px; font-weight: 750; font-stretch: 112%; color: var(--ink) }
+.compare .part + tr > * { border-top: 2px solid var(--ink) }
 
 /* Method */
-.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 40px 56px }
+.how { columns: 3 300px; column-gap: 56px }
+.how > div { break-inside: avoid; padding-bottom: 40px }
 .how h2 { font-size: 22px }
 .how p { margin-top: 10px }
 .how ul { margin-top: 10px; padding-left: 20px; list-style: disc }
@@ -266,6 +270,11 @@ dialog::backdrop { background: #080c2acc }
 .links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--link) }
 .links .main { background: var(--link); color: var(--bg); text-decoration: none; font-weight: 600 }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 14px 24px; margin: 0; padding: 16px; background: var(--tint); border-radius: 10px }
+.small-facts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 112px), 1fr)) }
+.small-facts + p { margin-top: 8px }
+.jumps { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 18px; border-top: 1px solid var(--line) }
+.dialog-body section { scroll-margin-top: 124px; outline: 0 }
+.dialog-body h3.big { font-size: 20px; font-weight: 700; color: var(--ink); margin: 6px 0 10px }
 .facts dt { margin: 0; font-size: 14px; font-weight: 600; color: var(--soft) }
 .own li { padding: 12px 0; border-top: 1px solid var(--line) }
 .own li:first-child { border: 0; padding-top: 4px }
@@ -288,7 +297,7 @@ dialog::backdrop { background: #080c2acc }
   .commitments li > div:first-child { display: flex; gap: 12px; align-items: baseline }
 }
 @media (max-width: 600px) {
-  .pickers { grid-template-columns: minmax(0, 1fr) }
+  .pickers, .pair { grid-template-columns: minmax(0, 1fr) }
   .keys { grid-template-columns: minmax(0, 1fr) }
   #map text { display: none }
   #map .island { r: 11px }
@@ -326,7 +335,9 @@ dialog::backdrop { background: #080c2acc }
   .stack td:first-child { display: block; font-size: 19px }
   .stack td:first-child::before, .stack td:empty { display: none }
   .compare tr { display: grid; padding-block: 12px; border-top: 1px solid var(--line) }
-  .compare tbody tr > * { border: 0 }
+  .compare tr.part { border: 0; padding-block: 24px 0 }
+  .compare .part th { padding: 0 }
+  .compare tbody tr > *, .compare .part + tr > * { border: 0 }
   .compare th[scope=row] { width: auto; padding: 0 0 4px; font-size: 17px; color: var(--ink) }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important } }
