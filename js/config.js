@@ -1,7 +1,10 @@
 // Settings, and the words the site uses for every label.
 
-// The public address of the site, used in citations.
-export const SITE_URL = "https://claude.ai/artifact/DHqVx3Mv9rvPSDsymZHsfQ";
+// Citations use the address the site is opened from. The preview on claude.ai has a fixed one.
+const here = globalThis.location;
+export const SITE_URL = here?.protocol.startsWith("http") && !here.hostname.includes("claude")
+  ? here.origin + here.pathname
+  : "https://claude.ai/artifact/DHqVx3Mv9rvPSDsymZHsfQ";
 
 // Where people report mistakes, such as a GitHub issues page.
 // While this is empty, the site shows no "Suggest a correction" link.

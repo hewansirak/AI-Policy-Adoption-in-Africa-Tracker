@@ -101,7 +101,7 @@ Run `npm test` at the end.
 
 ## Before you put it online
 
-- Set `SITE_URL` in `js/config.js` to the new address. Citations use it.
+- Citations use the address the site is opened from, so there is nothing to change for them.
 - Set `CORRECTIONS_URL` to a page where people can report mistakes, such as the repository's issues page.
 
 ## Known limits
