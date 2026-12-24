@@ -1,5 +1,5 @@
 // The first screen: the map and its legend, the key findings, and what is new and next.
-import { LAYERS } from "./config.js";
+import { LAYERS, LAYER_MENU } from "./config.js";
 import { comingUp, findings, publishedByYear } from "./findings.js";
 import { dueBy } from "./dates.js";
 import { escapeHtml, formatDate, plural, safeLink, slugify } from "./format.js";
@@ -16,7 +16,8 @@ export function setUpOverview({ countries, shapes, changes, topics, commitments,
 
   $("headline").textContent = `${countries.filter(c => c.status === "Published").length} of ${countries.length} African countries have published a national AI policy`;
   addOptions("jump", countries.map(c => c.country).sort((a, b) => a.localeCompare(b, "en")).map(name => ({ value: slugify(name), name })));
-  addOptions("layer", layers.map(l => ({ value: l.id, name: l.name })));
+  $("layer").innerHTML = LAYER_MENU.map(([heading, ids]) => `<optgroup label="${heading}">${layers.filter(l => ids.includes(l.id)).map(l =>
+    `<option value="${l.id}">${escapeHtml(l.name)}</option>`).join("")}</optgroup>`).join("");
   $("layer").parentElement.hidden = layers.length < 2;
   drawMap(shapes, countries);
   setUpTooltip(countries, () => layer);

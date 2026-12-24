@@ -40,7 +40,7 @@ const INTERNET = [
   { name: "40 to 59%", from: 40, colour: "--s3" },
   { name: "20 to 39%", from: 20, colour: "--s4" },
   { name: "Under 20%", from: 0, colour: "--s6" },
-  { name: "No figure", from: -1, colour: "--s5" },
+  { name: "No figure", from: -1, colour: "--s0" },
 ];
 
 const three = names => Object.values(names).map((name, i) => ({ name, colour: ["--s1", "--s3", "--s6"][i] }));
@@ -48,14 +48,14 @@ const three = names => Object.values(names).map((name, i) => ({ name, colour: ["
 // International AI texts and bodies. The ids are fields in data/context.json.
 const PIB = "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2231208&lang=1&reg=6";
 export const AGREEMENTS = [
-  { id: "kigali", name: "Africa Declaration on AI", yes: "Listed as a signatory", no: "Not listed",
+  { id: "kigali", name: "Africa Declaration on AI", short: "Africa AI Declaration", yes: "Listed as a signatory", no: "Not listed",
     note: "Signed in Kigali on 4 April 2025. This is the list of signatories printed with the declaration.",
     sources: [["The declaration", "https://cdn.prod.website-files.com/601987a724bdae251872ed2c/685038b76606772aa2b3f90e_Africa-Declaration-on-Artificial-Intelligence.pdf"]] },
-  { id: "delhi", name: "New Delhi Declaration on AI Impact", yes: "Endorsed", no: "Not listed",
+  { id: "delhi", name: "New Delhi Declaration on AI Impact", short: "New Delhi Declaration", yes: "Endorsed", no: "Not listed",
     note: "Adopted in February 2026. This is the Indian government's list of endorsements as of 5 March 2026.",
     sources: [["Press Information Bureau of India", PIB]] },
-  { id: "waico", name: "World AI Cooperation Organization", yes: "Signed as a founding member", no: "No signature found",
-    note: "A China-led body whose founding agreement was opened for signature in July 2026. Signing is not ratification, and the list may be incomplete.",
+  { id: "waico", name: "World AI Cooperation Organization", short: "WAICO signatories", yes: "Signed as a founding member", no: "No signature found",
+    note: "WAICO, the World AI Cooperation Organization, is a China-led body whose founding agreement was opened for signature in July 2026. Signing is not ratification, and the list may be incomplete.",
     sources: [
       ["Signatures on 16 July", "https://lingua-sinica.org/dispatch/china-and-28-nations-establish-world-ai-cooperation-organization/"],
       ["Madagascar, 17 July", "https://assemblee-nationale.mg/textes/projet-de-loi-n442026-du-04-aout-2026-autorisant-ladhesion-de-la-republique-de-madagascar-a-lorganisation-mondiale-de-la-cooperation-en-matiere-dintelligence-artificielle-dite-omcia-ou-waico-shangai-chine-le-17-juillet-2026/"],
@@ -69,7 +69,7 @@ export const FIGURES = [
   { id: "mobile", name: "Mobile subscriptions", code: "IT.CEL.SETS.P2", say: v => `${Math.round(v)} per 100 people` },
   { id: "broadband", name: "Fixed broadband", code: "IT.NET.BBND.P2", say: v => `${v < 1 ? v.toFixed(2) : v.toFixed(1)} per 100 people` },
   { id: "literacy", name: "Adult literacy", code: "SE.ADT.LITR.ZS", say: v => `${Math.round(v)}% of adults` },
-  { id: "tertiary", name: "Enrolment in higher education", code: "SE.TER.ENRR", say: v => `${Math.round(v)}% gross` },
+  { id: "tertiary", name: "Higher education enrolment", code: "SE.TER.ENRR", say: v => `${Math.round(v)}% (gross rate)` },
   { id: "research", name: "Spending on research", code: "GB.XPD.RSDV.GD.ZS", say: v => `${v.toFixed(2)}% of GDP` },
   { id: "articles", name: "Science and technology articles", code: "IP.JRN.ARTC.SC", say: v => Math.round(v).toLocaleString("en") },
 ];
@@ -79,18 +79,25 @@ const ELECTRICITY = [
   { name: "70 to 89%", from: 70, colour: "--s2" },
   { name: "40 to 69%", from: 40, colour: "--s3" },
   { name: "Under 40%", from: 0, colour: "--s6" },
-  { name: "No figure", from: -1, colour: "--s5" },
+  { name: "No figure", from: -1, colour: "--s0" },
 ];
-const agreementLayer = a => ({ id: a.id, name: a.name, groups: [{ name: a.yes, colour: "--s1" }, { name: a.no, colour: "--s6" }], of: c => (c[a.id] ? a.yes : a.no), note: a.note });
+const agreementLayer = a => ({ id: a.id, name: a.short, groups: [{ name: a.yes, colour: "--s1" }, { name: a.no, colour: "--s6" }], of: c => (c[a.id] ? a.yes : a.no), note: a.note });
 
 // What the map can show. "of" gives the group a country belongs to, and "tell" says more than the group name.
 export const LAYERS = [
   { id: "status", name: "AI policy status", groups: STATUSES, of: c => c.status, note: "" },
   { id: "law", name: "Data protection law", groups: three(LAWS), of: c => LAWS[c.data_law], note: "Mostly from the list kept by Africa Data Protection, a non-profit, with newer laws and bills added in December 2026." },
+  { id: "convention", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. African Union list of 8 July 2024." },
+  ...AGREEMENTS.map(agreementLayer),
   { id: "internet", name: "Internet use", groups: INTERNET, of: c => INTERNET.find(g => (c.internet === null ? -1 : Math.round(c.internet)) >= g.from)?.name, tell: c => (c.internet === null ? "No figure" : `${Math.round(c.internet)}% in ${c.internet_year}`), note: "Share of people who use the internet. World Bank, latest year for each country." },
   { id: "electricity", name: "Access to electricity", groups: ELECTRICITY, of: c => ELECTRICITY.find(g => (c.electricity === null ? -1 : Math.round(c.electricity)) >= g.from)?.name, tell: c => (c.electricity === null ? "No figure" : `${Math.round(c.electricity)}% in ${c.electricity_year}`), note: "Share of people with electricity. World Bank, latest year for each country." },
-  ...AGREEMENTS.map(agreementLayer),
-  { id: "convention", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. African Union list of 8 July 2024." },
+];
+
+// The headings in the map menu, and the layers under each.
+export const LAYER_MENU = [
+  ["AI policy", ["status"]],
+  ["Laws and agreements", ["law", "convention", ...AGREEMENTS.map(a => a.id)]],
+  ["Country figures", ["internet", "electricity"]],
 ];
 
 // How far a policy goes on a topic. The keys must match "level" in data/topics.json.
