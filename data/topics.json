@@ -1,0 +1,2041 @@
+{
+ "topics": [
+  {
+   "id": "health",
+   "name": "Health",
+   "question": "What do the policies say about health?"
+  },
+  {
+   "id": "farming",
+   "name": "Farming",
+   "question": "What do the policies say about farming?"
+  },
+  {
+   "id": "skills",
+   "name": "Education and training",
+   "question": "How will people learn AI skills?"
+  },
+  {
+   "id": "jobs",
+   "name": "Jobs",
+   "question": "What happens to workers whose jobs change?"
+  },
+  {
+   "id": "languages",
+   "name": "African languages",
+   "question": "Do the policies cover local languages?"
+  },
+  {
+   "id": "inclusion",
+   "name": "Inclusion",
+   "question": "Who is named: women, young people, people with disabilities, rural areas?"
+  },
+  {
+   "id": "data",
+   "name": "Data and privacy",
+   "question": "How will data be shared and protected?"
+  },
+  {
+   "id": "computing",
+   "name": "Computing power and internet",
+   "question": "What will be built to run AI?"
+  },
+  {
+   "id": "research",
+   "name": "Research and start-ups",
+   "question": "How will research and new companies be supported?"
+  },
+  {
+   "id": "ethics",
+   "name": "Ethics and safety",
+   "question": "How will AI be kept fair and safe?"
+  },
+  {
+   "id": "law",
+   "name": "Laws and rules",
+   "question": "Is a new law or rule planned?"
+  },
+  {
+   "id": "climate",
+   "name": "Climate and energy",
+   "question": "What do the policies say about climate and energy?"
+  },
+  {
+   "id": "money",
+   "name": "Money",
+   "question": "Who pays, and how much?"
+  },
+  {
+   "id": "incharge",
+   "name": "Who is in charge",
+   "question": "Which body runs the policy?"
+  }
+ ],
+ "policies": {
+  "Benin": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Lists uses such as finding cancer in scans, predicting disease, and first diagnosis by voice in national languages.",
+     "page": 29,
+     "quote": [
+      "Production de modèles prédictifs des maladies",
+      "Système vocal en langue nationale de pré-diagnostic de certaines maladies",
+      "Détection de cancer par traitement d'image médicale"
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Lists uses such as spotting crop disease, forecasting sorghum yields with drones, and planning water and soil use.",
+     "page": 27,
+     "quote": [
+      "Détection de diverses maladies affectant les productions",
+      "Prédiction du rendement du sorgho à l'aide de drones et d'apprentissage automatique"
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "Add AI and big data lessons from basic education to continuing training, and train public and private staff.",
+     "page": 31,
+     "quote": [
+      "Mettre à jour certains curricula existants (de l’éducation de base jusqu’à la formation continue), de sorte à y ajouter des matières relatives à l’IA et à la gestion des mégadonnées.",
+      "renforcement des capacités des acteurs publics et privés ainsi que des usagers, sur l’IA"
+     ]
+    },
+    "jobs": {
+     "level": "mention",
+     "text": "Names employability as one benefit of AI training. No plan for workers who lose jobs was found.",
+     "page": 31,
+     "quote": [
+      "Les bénéfices pour les usagers notamment au niveau de l’employabilité"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "Lists translation from local languages into French, and speech recognition, among its uses.",
+     "page": 28,
+     "quote": [
+      "Traitement du langage naturel (Ex : traduction des langues locales vers le français), reconnaissance vocale"
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Contests for small firms and young entrepreneurs. No steps for women, people with disabilities or rural areas were found.",
+     "page": 34,
+     "quote": [
+      "Organiser des hackathons et des concours pour les PME et les jeunes entrepreneurs afin de développer des solutions innovantes dans le domaine de l’IA"
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Rules and a shared system for collecting and supplying data, with chief data officers in government offices.",
+     "page": 36,
+     "quote": [
+      "Les procédures de collecte de données et de la gestion de la relation entre les fournisseurs de données, les agrégateurs de données, les collecteurs des données, l’exploitant des données et les consommateurs de données",
+      "Les responsables des données (CDO – Chief Data Officer) au sein des administrations."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Add AI services to the existing national data centre, so that all AI projects can share them.",
+     "page": 25,
+     "quote": [
+      "Il s’agit de doter le data center existant d’une couche de services techniques permettant le développement, l’exécution et l’exploitation de solutions d’IA.",
+      "Cette couche devra être mutualisée"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Equip two university institutes (IMSP and IFRI), and help the bodies that support start-ups, such as Sèmè City.",
+     "page": 33,
+     "quote": [
+      "L’IMSP et l’IFRI sont équipés",
+      "Renforcement de l’appui institutionnel aux structures en charge de l’entreprenariat et de l’innovation"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Checks on the impact of AI systems during their life, covering fairness, privacy and transparency.",
+     "page": 35,
+     "quote": [
+      "formaliser et instituer les analyses et le contrôle d’impact des solutions d’IA pendant leur cycle de vie",
+      "garantir que les systèmes d’IA sont conçus et implémentés en tenant compte de concepts clés tels que les personnes, la planète, la prospérité, la paix, la transparence, la justice et l’équité, la responsabilité, la non-malfaisance, la vie privée"
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "A legal text on AI ethics and responsibility within 12 months, and a controlled test environment under the digital code.",
+     "page": 35,
+     "quote": [
+      "Texte adopté Durée 12 mois",
+      "Création d’un environnement contrôlé de développement des initiatives d’IA"
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Lists uses such as climate prediction and fighting coastal erosion.",
+     "page": 28,
+     "quote": [
+      "Prédiction climatique",
+      "Lutte contre l’érosion côtière"
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "About 4.68 billion CFA francs for 2023 to 2027, from the state, companies and foreign partners.",
+     "page": 40,
+     "quote": [
+      "Sur la tranche 2023-2027, le financement de la stratégie est évalué à environ 4,68 milliards de FCFA.",
+      "Appel au financement national aussi bien de l’État que du secteur privé",
+      "Appel à l’aide extérieure bilatérale et multilatérale"
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "The digital ministry steers the whole strategy. Other ministries run their own AI projects.",
+     "page": 42,
+     "quote": [
+      "Ce niveau sera porté par le Ministère du Numérique et de la Digitalisation.",
+      "Un niveau sectoriel qui permettra le pilotage de la mise en œuvre des projets d’IA des ministères concernés"
+     ]
+    }
+   }
+  },
+  "Côte d'Ivoire": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "An AI system to detect chronic and infectious diseases early. Page 67 adds AI training for health workers.",
+     "page": 68,
+     "quote": [
+      "Mise en place d’un outil IA capable de détecter les maladies chroniques",
+      "et infectieuses à un stade précoce pour améliorer la prévention et les soins médicaux."
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Use sensors, drones and AI software on farms, extend rural internet and build shared farm data.",
+     "page": 38,
+     "quote": [
+      "Étendre la connectivité Internet dans les zones rurales.",
+      "Investir dans des bases de données agricoles standardisées.",
+      "Généraliser l’usage des capteurs et des drones pour surveiller les plantations."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "Train 5,000 young people in AI over five years, with a national scholarship programme. Page 67 adds AI in secondary school.",
+     "page": 58,
+     "quote": [
+      "Former 5 000 jeunes aux compétences IA dans les cinq prochaines années via des programmes ciblés.",
+      "Créer un programme national de bourses pour soutenir les talents émergents en IA."
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Retraining grants and flexible courses for workers in sectors that are changing.",
+     "page": 18,
+     "quote": [
+      "Accompagner les travailleurs dans leur reconversion grâce à des initiatives publiques ou privées, en proposant des bourses de reconversion et des formations flexibles"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "Develop a language model in local languages, as set out in the minister's foreword.",
+     "page": 4,
+     "quote": [
+      "Développer un modèle de langage en langues locales, afin de mieux valoriser notre patrimoine culturel"
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Scholarships for women and underrepresented groups, and training that fits rural areas.",
+     "page": 42,
+     "quote": [
+      "Mettre en place des bourses pour les femmes et les groupes sous-représentés.",
+      "Créer des programmes de formation adaptés aux besoins des zones rurales."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Bring data law in line with standards such as the EU's GDPR. Page 32 adds a body to oversee data used in AI.",
+     "page": 31,
+     "quote": [
+      "Adapter les lois ivoiriennes aux standards internationaux comme le RGPD pour assurer une protection accrue des données personnelles."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Three new AI data centres, a small national supercomputer and a national cloud.",
+     "page": 69,
+     "quote": [
+      "Développement de 3 nouveaux centres de données IA en Côte d’Ivoire",
+      "Mise en place du Cloud Souverain Ivoirien"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "An innovation hub that brings together start-ups, researchers and companies, and a pre-financing fund for start-ups.",
+     "page": 66,
+     "quote": [
+      "Construction d’un centre d’excellence dédié à l’innovation",
+      "collaboration entre startups, chercheurs, et entreprises",
+      "Mécanisme financier dédié pour soutenir les startups locales"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "A national ethics code, and regular bias audits of AI used in health, education and public services.",
+     "page": 32,
+     "quote": [
+      "Adoption d’un Code éthique national",
+      "Instaurer des processus réguliers d’évaluation des biais dans les systèmes IA utilisés dans les secteurs critiques (santé, éducation, administration publique)."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "People could demand explanations of AI decisions and challenge them, with special rules for critical sectors.",
+     "page": 33,
+     "quote": [
+      "Obligation de fournir des justifications compréhensibles pour les décisions prises par des systèmes IA dans des domaines tels que la justice, la santé et les finances.",
+      "Garantir aux citoyens la possibilité de contester les décisions prises par des algorithmes.",
+      "Mettre en place des règles spécifiques pour encadrer l’usage de l’IA dans les secteurs critiques."
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Renewable energy for data centres, and recycling of electronic equipment.",
+     "page": 23,
+     "quote": [
+      "investir dans des énergies renouvelables pour alimenter les centres de données.",
+      "Encourager le recyclage et la réutilisation des équipements technologiques"
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "Funds for AI start-ups, with tax breaks on page 29. The budget table on page 70 gives no currency or unit.",
+     "page": 28,
+     "quote": [
+      "Mettre en place des fonds nationaux ou régionaux exclusivement dédiés aux startups spécialisées en IA."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A new National AI Agency (ANIA), with a National AI Council inside it.",
+     "page": 56,
+     "quote": [
+      "la Côte d’Ivoire créera une Agence Nationale de l’Intelligence Artificielle (ANIA).",
+      "intégrant un Conseil National de l’IA en son sein"
+     ]
+    }
+   }
+  },
+  "Egypt": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Lists uses such as screening for breast and liver cancer, and models that predict disease from health records.",
+     "page": 17,
+     "quote": [
+      "Disease Predictive models based on Electronic Health Records"
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Lists uses such as pest and disease alerts, crop yield forecasts, smart water use and a chatbot that advises farmers.",
+     "page": 17,
+     "quote": [
+      "Prediction of pest & disease outbreaks",
+      "Virtual Farmer Advisor (Chatbot)",
+      "Smart Water Management for agriculture"
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "The number of AI specialists should double to 30,000 by 2030. Pages 42 to 44 add student labs, new courses and a national certificate.",
+     "page": 13,
+     "quote": [
+      "The number of AI professionals/experts is expected to double to 30,000 by 2030."
+     ]
+    },
+    "jobs": {
+     "level": "mention",
+     "text": "Lists harm to employment as a threat. No plan for workers who lose jobs was found.",
+     "page": 12,
+     "quote": [
+      "The negative impact of AI applications on"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "Build a national Arabic language model. Page 31 adds good Arabic data sets for priority sectors.",
+     "page": 16,
+     "quote": [
+      "Egypt aims to develop a large national Arabic language model, creating a sophisticated and advanced AI system capable of processing and understanding vast amounts of language data."
+     ]
+    },
+    "inclusion": {
+     "level": "mention",
+     "text": "Says better networks help close the gap between cities and rural areas. No steps for women or people with disabilities were found.",
+     "page": 36,
+     "quote": [
+      "This not only improves the overall quality of network services, but it also helps to close the digital divide between urban and rural areas, as well as between regions, while also promoting social fairness."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "A personal data protection authority to enforce the privacy law, investigate breaches and issue penalties.",
+     "page": 19,
+     "quote": [
+      "Establish Personal Data Protection Authority",
+      "The authority’s mandate is to oversee and enforce data protection regulations, and it will be responsible for monitoring compliance, investigating data breaches, and imposing penalties for non-compliance."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "National data centres with enough graphics processors (GPUs) for AI. Page 36 adds 5G and fibre across the country.",
+     "page": 20,
+     "quote": [
+      "A data center will be in place to support the storage, management, and processing of large-scale data",
+      "Sufficient GPU resources will be made available to support AI and deep learning applications"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "A fund for AI start-ups, plus incubators and accelerators. The aim is 250 or more AI companies (page 5).",
+     "page": 40,
+     "quote": [
+      "Create an AI venture fund to give financial support to start-ups.",
+      "Establish AI incubators and accelerators to offer specialized services to startups."
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "A Center for Responsible AI, and detailed guidelines for the national charter on responsible AI.",
+     "page": 25,
+     "quote": [
+      "The Center for Responsible AI focuses on ensuring that the development and deployment of AI technologies are aligned with ethical standards, fairness, transparency, and accountability.",
+      "Egypt’s Charter for Responsible AI is an excellent example, emphasizing AI’s obligation to respect human rights, safeguard privacy, and promote social justice."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Issue an AI law and set up a body to enforce it. The draft aims to protect people from high-risk or banned AI.",
+     "page": 25,
+     "quote": [
+      "a clear regulatory body, a complete regulatory structure, and an ethical framework should be established.",
+      "Issue of AI law"
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "National energy standards for data centres, and solar power to run them.",
+     "page": 37,
+     "quote": [
+      "development of national standards for energy efficiency in data centers and computing devices",
+      "leveraging solar resources in Egypt to provide clean energy for data centers."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "Aims for a national AI fund worth 430 to 860 million US dollars. Page 28 adds a research fund with grants and scholarships.",
+     "page": 46,
+     "quote": [
+      "Create national AI fund equivalent of $430-860M"
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "The National Council for Artificial Intelligence writes, approves and oversees the strategy.",
+     "page": 5,
+     "quote": [
+      "The main objective of the National Council for Artificial Intelligence (NCAI) is to, prepare, formalize, approve and govern the implementation of Egypt’s National AI Strategy."
+     ]
+    }
+   }
+  },
+  "Ethiopia": {
+   "note": "Page numbers for Ethiopia are for the English translation, which starts on page 40 of the PDF.",
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "The health ministry will set up data sharing for AI products in public health, epidemics and patient care.",
+     "page": 66,
+     "quote": [
+      "Ministry of Health: The Ministry will establish data management and sharing systems to support the development and implementation of AI products that enhance public health services, pandemic response capabilities, and clinical services."
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "The agriculture ministry will share data for AI on crops, livestock, food security and information for farmers.",
+     "page": 66,
+     "quote": [
+      "Ministry of Agriculture: The Ministry will establish data handling and sharing systems to facilitate the use of AI products in areas such as natural resource conservation, livestock and crop protection, food security, productivity enhancement of industrial inputs, and farmer information exchange."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "Train more AI experts in universities, make lifelong learning possible and build AI leadership skills.",
+     "page": 46,
+     "quote": [
+      "Higher education and training institutions shall be made to train sufficient number of experts in the AI sector in quality",
+      "A system that enables lifelong learning shall put in place to enable citizens to continuously develop their capacity in the sector",
+      "Leadership competency framework that enables leading the AI sector at all levels shall be prepared."
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Social security and job transition programmes for workers who lose jobs to AI. Page 66 has the labour ministry retrain them.",
+     "page": 60,
+     "quote": [
+      "To support workers who are evicted from work, the concerned government institution shall be made to work on ensuring the implementation of social security and work transition programs"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "All languages and cultures in Ethiopia should get proportional recognition and equal benefit when AI is used.",
+     "page": 57,
+     "quote": [
+      "When AI technology is implemented, measures shall be taken to ensure that all languages and cultures in Ethiopia obtain proportional recognition and receive equal benefit."
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "\"AI for All\": technology for every part of the community, especially people with special needs.",
+     "page": 57,
+     "quote": [
+      "In accordance with the principle of “AI for All”, measures shall be taken to ensure that the technology is invented for every section of the community, in particular, by considering those who have special needs and seek special attention."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Data protection law with informed consent, and people's right to decide what happens to their personal data.",
+     "page": 58,
+     "quote": [
+      "Anyone shall be made to have the right to make final decision in respect of the fate of any data collected, stored and distributed regarding his personal affairs.",
+      "General data protection laws and regulations which ensure the existence of informed consent during data collection process, transparency, and accountability shall be implemented"
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Data centres with high computing power, shared AI infrastructure, and AI road surveillance in main cities.",
+     "page": 48,
+     "quote": [
+      "AI based road surveillance technologies shall be installed in main cities and on major roads in our nation",
+      "Construction of data centres with high computational power shall be undertaken"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Support and incentives for researchers, and an African centre of excellence for AI research.",
+     "page": 51,
+     "quote": [
+      "Support and incentive framework shall be prepared for researchers",
+      "A system shall be created to establish African centre of excellence for AI research and development"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Ethics guidelines on fairness, accountability and transparency.",
+     "page": 59,
+     "quote": [
+      "AI ethical guidelines which stipulate fairness, accountability, and transparency shall be prepared"
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "A proclamation (national law) covering AI data, imported and local AI products, licensing and inspection.",
+     "page": 68,
+     "quote": [
+      "A proclamation shall be prepared to regulate AI technology data management, imported AI products and services, domestically developed and used AI products and services, licensing and renewal, inspection, monitoring and evaluation, support and incentives, and other simialr matters"
+     ]
+    },
+    "climate": {
+     "level": "mention",
+     "text": "Names climate risks among the farming problems AI can ease, with no step of its own.",
+     "page": 71,
+     "quote": [
+      "In agriculture, AI can help mitigate challenges such as low crop yields, inefficiencies in animal production, climate change risks, and product wastage, ultimately increasing overall productivity."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "A system to widen finance and incentives for new AI companies. No budget figure was found.",
+     "page": 53,
+     "quote": [
+      "A system shall be established to expand financial supply options and access to appropriate funds and incentives for AI-based innovations and new enterprises"
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "The Ethiopian Artificial Intelligence Institute coordinates, monitors and proposes changes.",
+     "page": 65,
+     "quote": [
+      "the Institute will coordinate, monitor, and evaluate its implementation, propose amendments, and request appropriate resource allocation from the government."
+     ]
+    }
+   }
+  },
+  "Ghana": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "mention",
+     "text": "Healthcare is one of the sectors for five AI pilot projects. The health examples are in a separate booklet that is not in the PDF.",
+     "page": 68,
+     "quote": [
+      "5 AI pilot projects from key sectors: healthcare, transportation, agriculture, financial services, public administration"
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "A special research programme on climate-smart farming and forestry, meant to raise farmers' output and income.",
+     "page": 72,
+     "quote": [
+      "Establish a Special Research Initiative",
+      "Improve productivity and commercial returns of farmers"
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "\"AI Ready Ghana\" aims to train over 1 million young people by 2033 and to have at least 10,000 experienced AI researchers.",
+     "page": 38,
+     "quote": [
+      "Launch an Initiative that aims to train over 1,000,000 AI-ready youth by 2033.",
+      "Ensure by 2033, we also have at least 10,000 mid-level to senior AI researchers, capable of making algorithmic improvements in AI and AGI."
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "A National AI Reskilling Fund for workers affected by automation.",
+     "page": 46,
+     "quote": [
+      "Establish a National AI Reskilling Fund for workers impacted by automation."
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "A centre for Ghanaian language technology to grow digital dictionaries and translation tools. Page 52 adds data collection in local languages.",
+     "page": 72,
+     "quote": [
+      "Expand Ghanaian language dictionary, e.g. yearly addition of new words to the existing lexicon",
+      "Develop translating chips using AI to easily translate English text and other foreign languages text and audio into Ghanaian languages"
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "A \"Women in AI\" initiative with scholarships, and a 40% gender target for AI fellowships and technical training.",
+     "page": 40,
+     "quote": [
+      "Launch a “Women in AI” initiative with scholarships, mentorship, and venture support.",
+      "Set a 40% gender participation target for AI fellowships and technical training programs."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Turn the Data Protection Commission into an Authority with regional offices, and launch an open data initiative.",
+     "page": 14,
+     "quote": [
+      "Rollout of the Ghana Open Data Initiative (GODI)",
+      "Transform the Data Protection Commission into an Authority with regional presence to enforce compliance and expand outreach"
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Targets for national computing power in 2027 and 2035, plus national data centres and better internet.",
+     "page": 13,
+     "quote": [
+      "Increase Ghana’s total compute infrastructure to 10²¹ FLOPS (Floating Point Operations Per Second) by 2027",
+      "ensuring we have 10²⁵ FLOPS total capacity by 2035."
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Make the GI-KACE centre the national AI research hub, and offer grants and tax breaks for AI research.",
+     "page": 74,
+     "quote": [
+      "Introduce R&D tax incentives for companies developing AI",
+      "Launch AI research grants for universities"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Ethics hubs in universities, and tools to audit and certify AI systems for bias and errors.",
+     "page": 57,
+     "quote": [
+      "Develop and deploy legal and technical tools for auditing and certifying AI systems to reduce risks like bias and hallucinations.",
+      "Establish AI Ethics Hubs in universities."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Light, guideline-based rules first. Compulsory insurance for high-risk AI would be considered.",
+     "page": 57,
+     "quote": [
+      "apply a soft guideline-based regulatory approach to avoid stifling innovation."
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Bring renewable energy into the digital infrastructure plan. Page 72 adds climate-smart farming research.",
+     "page": 52,
+     "quote": [
+      "Enhance digital infrastructure through improved connectivity, renewable energy integration, and affordable compute access."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "A National AI Fund starting at 5 billion cedis and growing to 15 billion. Page 57 puts the start at $500 million.",
+     "page": 14,
+     "quote": [
+      "Establish Ghana’s National AI Fund, with seed capital of 5 billion Ghanian cedis and scaled to a 15 billion, and a funding prioritization committee to support innovative, inclusive, and sustainable AI projects."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A new, independent Responsible AI Authority in the first year. Pages 57 and 79 describe a National AI Office instead.",
+     "page": 15,
+     "quote": [
+      "The report concludes with a recommendation that a Responsible AI Authority (RAI Authority) be established within the first year to lead the execution of the Ghana National AI Strategy.",
+      "The RAI Authority will be established as an independent, well-resourced institution tasked with driving implementation."
+     ]
+    }
+   }
+  },
+  "Kenya": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Priority uses under consideration: a maternal health chatbot in local dialects and a wider disease advisory system.",
+     "page": 83,
+     "quote": [
+      "a maternal health chatbot in local dialects to provide accurate pregnancy and childbirth information, and an expanded disease advisory system building on existing platforms."
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Priority uses include turning farm data into audio in local languages, and AI advice on fertilizer.",
+     "page": 83,
+     "quote": [
+      "translating existing data into farmer-friendly audio formats in local languages and developing AI-powered fertilizer recommendation systems."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "AI and data science in school lessons at all levels, a train-the-trainers programme, and common AI courses in colleges and universities.",
+     "page": 76,
+     "quote": [
+      "Integrate AI and data science education into school curricula at all levels",
+      "Develop and implement common courses on AI in tertiary education"
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Review employment and labour law with AI in mind. No retraining programme for displaced workers was found in the action tables.",
+     "page": 79,
+     "quote": [
+      "Review relevant legislation (employment and labour relations, intellectual property, computer misuse and crimes, etc.) to reflect the demands of AI and other emerging technology"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "Priority uses include audio for farmers in local languages, a health chatbot in local dialects and multilingual public service chatbots.",
+     "page": 83,
+     "quote": [
+      "a maternal health chatbot in local dialects",
+      "farmer-friendly audio formats in local languages",
+      "multilingual chatbots and virtual assistants to improve service delivery"
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "A framework to include women, people with disabilities and other underrepresented groups in AI.",
+     "page": 82,
+     "quote": [
+      "Implement a framework for inclusivity in AI including gender mainstreaming and representation of persons with disabilities (PWDs) and other underrepresented groups"
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "A national data policy, a Data Governance Office in the ministry, and stronger rules on keeping data in the country.",
+     "page": 72,
+     "quote": [
+      "Develop a national data policy and strategy informed by best practices",
+      "Enhance data residency requirements and ensure compliance with national data laws"
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Three AI-ready data centres within five years, stronger high-performance computing and wider broadband.",
+     "page": 69,
+     "quote": [
+      "Build three TIA 942 (ANSI standard) AI-capable data centres within 5 years",
+      "Enhance High Performance Computing (HPC) clusters"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Innovation hubs, start-up incubators, and a toolkit with free cloud credits for 500 AI start-ups.",
+     "page": 75,
+     "quote": [
+      "Create collaborative AI innovation hubs",
+      "free cloud credits and development tools to 500 AI startups"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Compulsory ethics checks for AI used by public bodies, and a way for citizens to report concerns about AI.",
+     "page": 81,
+     "quote": [
+      "Establish a mandatory ethical impact assessment process for AI technologies for public sector",
+      "Develop a complaints and redress mechanism for citizens to report AI-related concerns"
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Start with light rules and sandboxes, then write an AI and Other Emerging Technologies Act as AI matures.",
+     "page": 79,
+     "quote": [
+      "Proactively implement a soft regulatory framework for AI",
+      "As AI matures in Kenya, develop an AI and Other Emerging"
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Raise the share of green energy that powers AI data centres.",
+     "page": 70,
+     "quote": [
+      "enhance the ratio of green energy",
+      "% of green energy powering data centres"
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "A national AI innovation fund, drawn from the 2% of GDP meant for research, and training for at least 1,000 investors.",
+     "page": 80,
+     "quote": [
+      "Create a national AI and emerging tech innovation fund (from the R&D 2% of GDP in NRF) to provide grants and financial support in AI development"
+     ],
+     "reported": {
+      "text": "At the launch, news reports put the cost at KSh 152 billion or more by 2030.",
+      "url": "https://www.citizen.digital/news/kenya-launches-national-ai-strategy-with-ksh152b-implementation-budget-n359983"
+     }
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "An AI task force inside a proposed Data Governance Office. No single body named to run the whole strategy was found.",
+     "page": 72,
+     "quote": [
+      "Establish an AI-task force within the proposed Data Governance Office"
+     ]
+    }
+   }
+  },
+  "Lesotho": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Use AI in diagnosis, personalised medicine and the analysis of health data.",
+     "page": 24,
+     "quote": [
+      "Use AI to support healthcare services, such as diagnostics, personalised medicine, and health data analysis to improve patient care."
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Use AI in precision farming, crop monitoring and pest control.",
+     "page": 24,
+     "quote": [
+      "Implement AI technologies for precision farming, crop monitoring, and pest control to boost agricultural productivity."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "AI courses in secondary schools and universities, and training for officials.",
+     "page": 18,
+     "quote": [
+      "Offer training for policymakers and public officials on AI technologies and their implications.",
+      "introduce AI-focused courses in secondary schools and universities to build foundational knowledge in data science, machine learning, and AI ethics."
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Update labour laws for automation, with retraining for workers. Page 24 adds rules on using AI in hiring.",
+     "page": 23,
+     "quote": [
+      "Amend labour laws to account for changes in the job market due to AI automation, ensuring workers have support through retraining and upskilling programs."
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "Asks for language resources in Sesotho, siPhuthi and isiXhosa, and for a custodian to look after these languages. Page 38 adds training content in local languages for workers.",
+     "page": 15,
+     "quote": [
+      "Data availability and language resources in Sesotho and in minority languages such as siPhuthi and isiXhosa.",
+      "There is an urgent need for a designated custodian to oversee the preservation and development of these languages"
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "AI lessons that reach rural students, and support for women, girls, minorities and people with disabilities to take part.",
+     "page": 33,
+     "quote": [
+      "Ensure AI education resources are accessible to students in underserved and rural areas.",
+      "Encourage participation from underrepresented groups, including women and girls, minorities"
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Shared open data with names removed, under data privacy rules.",
+     "page": 23,
+     "quote": [
+      "Promote an open data environment where anonymised datasets can be shared and accessed for training AI models while ensuring data privacy."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Local data centres, wider broadband and access to high-performance computing.",
+     "page": 48,
+     "quote": [
+      "Develop local data centres to support data storage and processing needs, ensuring data sovereignty and faster processing capabilities."
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Innovation labs where start-ups and researchers can test AI, with funding for prototypes.",
+     "page": 55,
+     "quote": [
+      "Create spaces where startups and researchers can experiment with AI technologies, offering funding and resources for prototype development."
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Independent ethics boards to monitor how AI is used. Page 59 adds risk checks for high-risk AI.",
+     "page": 57,
+     "quote": [
+      "Establish independent ethics boards to monitor AI deployments and ensure they adhere to ethical standards."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "A comprehensive AI law that defines AI and sets out who is responsible for what.",
+     "page": 23,
+     "quote": [
+      "Introduce a comprehensive AI legislation that defines AI, sets the scope for regulation, and outlines the responsibilities of developers, businesses, and government bodies in the AI ecosystem."
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Use AI in environmental monitoring, conservation and sustainable cities.",
+     "page": 24,
+     "quote": [
+      "Use AI to support environmental monitoring, conservation efforts, and sustainable urban development."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "Government grants, incentives and venture capital for AI start-ups. No total budget was found.",
+     "page": 24,
+     "quote": [
+      "Establish government grants, incentives, and venture capital programs to encourage AI startups and innovation."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "The ICT ministry (MICSTI) writes AI policy, and a Chief Digital Officer oversees AI development and rules.",
+     "page": 21,
+     "quote": [
+      "The Ministry of Information, Communications, Science, Technology, and Innovation (MICSTI) is responsible for formulating AI-related policies in Lesotho",
+      "A Chief Digital Officer will oversee AI development, coordination, regulation and ethical standards"
+     ]
+    }
+   }
+  },
+  "Libya": {
+   "note": "Libya's strategy is in Arabic. The summaries were written from the Arabic text.",
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Use AI for early diagnosis of diseases such as diabetes and cancer.",
+     "page": 21,
+     "quote": [
+      "استخدام الذكاء الاصطناعي في التشخيص المبكر للأمراض (السكري، السرطان)."
+     ]
+    },
+    "farming": {
+     "level": "mention",
+     "text": "Names agriculture among the sectors for AI, with no farming project of its own.",
+     "page": 11,
+     "quote": [
+      "والصناعة، والزراعة، والخدمات العامة لتعزيز الأداء وتحسين جودة الخدمات."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "A national AI academy, training for 10,000 government staff by 2030, and AI lessons in schools and universities.",
+     "page": 19,
+     "quote": [
+      "تدريب 10,000 موظف حكومي في المهارات الرقمية بحلول 2030.",
+      "إدراج مقررات الذكاء الاصطناعي والأخلاقيات الرقمية في المناهج المدرسية والجامعية."
+     ]
+    },
+    "jobs": {
+     "level": "mention",
+     "text": "Treats AI used in hiring as high risk and open to review. No plan for workers who lose jobs was found.",
+     "page": 14,
+     "quote": [
+      "كما يسهم في دعم مراجعة التطبيقات العالية المخاطر، مثل المراقبة والتوظيف."
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "An Arabic voice assistant for public services, possibly in Libyan dialect.",
+     "page": 20,
+     "quote": [
+      "تطوير مساعد صوتي باللغة العربية وربما باللهجة الليبية للخدمات الحكومية"
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Young people and civil society join the strategy committees. No steps for women or people with disabilities were found.",
+     "page": 23,
+     "quote": [
+      "إشراك القطاع الخاص والمجتمع المدني والشباب"
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "A data protection and privacy law by 2026, inspired by the EU's GDPR and UNESCO advice.",
+     "page": 14,
+     "quote": [
+      "إصدار وتحديث قانون حماية البيانات والخصوصية بحلول 2026"
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "A Libyan national cloud. Page 16 adds high-performance computing centres built with telecom companies.",
+     "page": 17,
+     "quote": [
+      "إطلاق السحابة السيادية الليبية"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Set up 100 AI start-ups by 2030. Page 19 adds a national incubator, and page 21 adds research grants.",
+     "page": 10,
+     "quote": [
+      "تأسيس 100 شركة ناشئة وطنية متخصصة في الذكاء الاصطناعي"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "A national AI ethics committee, and a ban on AI for discrimination or unlawful mass surveillance.",
+     "page": 14,
+     "quote": [
+      "منع استخدام الذكاء الاصطناعي في المراقبة الجماعية غير القانونية أو التمييز"
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "A sandbox to test AI in finance by 2027. The main new law planned is on data protection (page 14).",
+     "page": 21,
+     "quote": [
+      "إطلاق الحاضنة التنظيمية"
+     ]
+    },
+    "climate": {
+     "level": "mention",
+     "text": "Names energy as a sector for later, after pilot projects in the four priority sectors.",
+     "page": 4,
+     "quote": [
+      "التوسع لبقية القطاعات مثل الأمن الوطني والطاقة"
+     ]
+    },
+    "money": {
+     "level": "mention",
+     "text": "Lists limited funding as an obstacle and suggests funds and partnerships. No budget figure was found.",
+     "page": 25,
+     "quote": [
+      "تفعيل صناديق تمويل وشراكات مع"
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "An interim national committee under the Council of Ministers, leading to a national AI authority, and a Chief AI Officer.",
+     "page": 13,
+     "quote": [
+      "إنشاء اللجنة الوطنية للذكاء الاصطناعي"
+     ]
+    }
+   }
+  },
+  "Mauritania": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Three projects: finding disease early in scans, following chronic illness, and care at a distance.",
+     "page": 24,
+     "quote": [
+      "early disease detection through the analysis of medical images",
+      "a system for monitoring and predicting chronic diseases",
+      "telemedicine and remote care"
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Smart water management for the Senegal River, crop yield forecasts and early detection of plant disease.",
+     "page": 28,
+     "quote": [
+      "implementation of a smart water management system for the Senegal River.",
+      "to accurately predict crop yields.",
+      "a customized AI system is being developed for the early detection of plant diseases."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "More AI courses up to master's level, and training with certificates for public staff.",
+     "page": 15,
+     "quote": [
+      "Increasing the number of AI courses at various academic levels (post-secondary, Bachelor's, and Master's) to meet the growing demand for qualified professionals in these fields.",
+      "Organizing training and certification programs in the public sector to enable public sector professionals to acquire skills in AI and Data Science and remain competitive in the job market."
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Job fairs and company internships to help people trained in AI find work. Nothing on displaced workers was found.",
+     "page": 15,
+     "quote": [
+      "Organization of recruitment forums and specific job fairs to connect individuals trained in AI and Data Science with potential employers and facilitate their professional integration.",
+      "Implementation of corporate internship programs to foster the acquisition of practical skills and provide learners with the opportunity to apply their knowledge in a professional environment."
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "A project to translate Hassaniya, Pulaar, Soninke and Wolof into Arabic and French.",
+     "page": 27,
+     "quote": [
+      "facilitate translation between national dialects (Hassaniya, Pulaar, Soninke and Wolof) into Arabic and French."
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Student and expert exchanges that focus on including girls, women and rural regions.",
+     "page": 17,
+     "quote": [
+      "academic exchanges to facilitate the sharing of knowledge and the development of diversified expertise in AI on a global scale, with a focus on including girls, women, and rural regions."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Rules for collecting and sharing data safely, including rules that require anonymous data sharing.",
+     "page": 18,
+     "quote": [
+      "Provide regulatory frameworks that mandate data sharing in an anonymous manner."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "A Tier 3 data centre, two more internet exchange points and a 5G pilot.",
+     "page": 20,
+     "quote": [
+      "Create of a Datacenter Tier 3 and create a 2nd and 3rd internet exchange point.",
+      "Launch 5G pilot project"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "AI centres of excellence, an Artificial Intelligence Institute, and grants for research projects.",
+     "page": 16,
+     "quote": [
+      "Create centers of excellence in AI R&D",
+      "Grants and incentives for AI technology funds to financially support research and innovation projects in AI.",
+      "Establish an Artificial Intelligence Institute"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Train staff to protect personal data, and help write shared international standards on AI ethics.",
+     "page": 21,
+     "quote": [
+      "Training employees in privacy management practices"
+     ]
+    },
+    "law": {
+     "level": "mention",
+     "text": "Aims to work with other countries on AI rules. No AI law of its own was found.",
+     "page": 21,
+     "quote": [
+      "Strengthening cooperation in AI regulation"
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Use AI to get more from combined wind and solar power, cut emissions and manage gas fields.",
+     "page": 34,
+     "quote": [
+      "optimizing gas reservoir management and deploying wind-solar hybrid energy, supported by artificial intelligence.",
+      "helping to reduce greenhouse gas emissions."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "Grants and incentives for research and start-ups. No budget figure was found.",
+     "page": 16,
+     "quote": [
+      "Grants and incentives for AI technology funds to financially support research and innovation projects in AI."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A sub-committee of the Supreme Council for Digitalization follows the strategy and approves sector plans.",
+     "page": 37,
+     "quote": [
+      "A sub-committee of the Supreme Council for Digitalization will be established to monitor activities related to the National AI Strategy.",
+      "validating sectoral action plans"
+     ]
+    }
+   }
+  },
+  "Mauritius": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Shared, secure data for health and other priority sectors. Page 35 adds centres of excellence that include health.",
+     "page": 30,
+     "quote": [
+      "Establish Sectoral Data Spaces through creation of secure and interoperable dataset environments for priority sectors such as health, finance, tourism, environment, energy and agriculture."
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "AI centres of excellence in priority areas that include agriculture. Page 30 adds shared data for agriculture.",
+     "page": 35,
+     "quote": [
+      "Create specialised regional AI Centres of Excellence (CoEs) that will operate under aegis of the MITCI in priority areas such as health, financial services, agriculture, climate resilience, cybersecurity and creative industries to serve as hubs."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "Train and certify teachers and bring AI ideas into lessons from early learning on. Page 40 adds compulsory AI modules in higher education.",
+     "page": 38,
+     "quote": [
+      "Build capacity in education by training and certifying teachers and integrating AI concepts into classroom practices from early learning onwards"
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Easy ways to retrain for employees in public and private jobs.",
+     "page": 38,
+     "quote": [
+      "Strengthen workforce and sectoral readiness offering accessible reskilling pathways for employees across both public and private sectors"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "AI learning materials in several languages, for all reading levels. Page 64 names Kreol, English and French.",
+     "page": 47,
+     "quote": [
+      "Materials will be available in multiple languages and adapted for all literacy levels."
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "AI lessons that respond to gender and are accessible for people with disabilities. Page 35 adds mobile labs for remote areas.",
+     "page": 39,
+     "quote": [
+      "AI4AI will integrate gender responsive content and accessible design for persons living with disabilities"
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "An open data platform for citizens, companies and researchers, under a national data framework.",
+     "page": 30,
+     "quote": [
+      "Implement an open data platform that will expand and modernise the nation’s open-data capabilities to provide accessible, high-value public datasets to citizens, businesses, researchers and innovators."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "A national computing and cloud service, with shared access to graphics processors (GPUs) for public bodies, universities and companies.",
+     "page": 29,
+     "quote": [
+      "Mauritius will need to establish a National AI Compute and Cloud infrastructure, providing shared access to high-performance computing (HPC), Graphics Processing Unit (GPU) clusters and cloud resources that enable AI workloads across government, academia and industry."
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Incubators and accelerators for AI start-ups. Page 31 adds an AI technology park.",
+     "page": 35,
+     "quote": [
+      "Promote AI Incubators and Accelerators with structured programmes to support start-ups from ideation through product development to scale-up"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Adopts ethical pillars such as transparency, fairness and human oversight. Page 54 adds guidelines for using AI.",
+     "page": 53,
+     "quote": [
+      "Mauritius adopts the following ethical pillars"
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "A core framework that sector regulators build on, instead of one AI act right away. Page 33 adds test zones (sandboxes).",
+     "page": 51,
+     "quote": [
+      "Rather than immediately enacting a single, rigid AI Act, Mauritius should establish a core enabling framework anchored in constitutional rights, proportionality and good governance that empowers sector regulators (such as the FSC, HEC, Bank of Mauritius, ICTA and the Data Protection Commissioner) to issue context-specific guidelines and codes of practice."
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Energy-saving data centres that run on renewable power.",
+     "page": 29,
+     "quote": [
+      "Promote green computing through energy-efficient and renewable-powered data centres."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "A national AI innovation fund. Page 61 looks to development banks and the UN for support. No total budget was found.",
+     "page": 35,
+     "quote": [
+      "Introduce a national AI Innovation Fund using financial instruments to support prototype development, research translation, commercialisation and the internationalisation of high-potential AI ventures."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A government AI Unit coordinates and oversees the work. Page 54 plans a National AI Council.",
+     "page": 15,
+     "quote": [
+      "an AI Unit has been established to support coordination, oversight and to guide the progressive operationalisation of this strategy"
+     ]
+    }
+   }
+  },
+  "Nigeria": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "mention",
+     "text": "Names healthcare among the sectors for flagship projects and adoption plans, with no health project of its own.",
+     "page": 38,
+     "quote": [
+      "Identify and spearhead strategic lighthouse projects showcasing the potential of AI across vital economic sectors (e.g., agriculture, healthcare, education, finance)"
+     ]
+    },
+    "farming": {
+     "level": "mention",
+     "text": "Names agriculture among the sectors for flagship projects and adoption plans, with no farming project of its own.",
+     "page": 38,
+     "quote": [
+      "Identify and spearhead strategic lighthouse projects showcasing the potential of AI across vital economic sectors (e.g., agriculture, healthcare, education, finance)"
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "A national AI skills programme with new lessons, teacher training and reskilling.",
+     "page": 41,
+     "quote": [
+      "Launch a comprehensive AI skills development programme, including curriculum reform, teacher training, and reskilling initiatives."
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Study which jobs AI may replace, then protect workers with retraining, tailored unemployment benefits and shorter hours.",
+     "page": 45,
+     "quote": [
+      "It will identify industries and job roles most susceptible to automation",
+      "protecting workers' rights through retraining programmes, tailored unemployment benefits, and policies encouraging job sharing and reduced work hours."
+     ]
+    },
+    "languages": {
+     "level": "none"
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Give AI skills to 70% of workers aged 16 to 35, including 50% of women and a good share of people with disabilities.",
+     "page": 35,
+     "quote": [
+      "Nigeria aims to reduce unemployment by five percentage points by equipping at least 70% of Nigeria’s young workforce (16-35 years, including 50% of women and a good representation of people living with disabilities) with AI-related skills and knowledge."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Shared data quality standards, and an Open Data Initiative between public and private bodies.",
+     "page": 40,
+     "quote": [
+      "Adopt globally recognised AI data quality standards across sectors.",
+      "Create an Open Data Initiative (ODI) to foster collaboration between public and private sectors."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "National high-performance computing centres open to researchers, start-ups and businesses, and support for local AI hardware.",
+     "page": 32,
+     "quote": [
+      "Establish national HPC centres with cutting-edge computing capabilities and facilitate access for researchers, startups and businesses working on AI projects.",
+      "Support the development of AI hardware (e.g. specialised chips) and software tools, with a preference for domestically produced solutions"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Start-up accelerators across the country, AI centres of excellence and a yearly national AI conference.",
+     "page": 37,
+     "quote": [
+      "Establish Deep Tech AI Accelerators across Nigeria",
+      "Create AI Centres of Excellence",
+      "This annual conference will provide a platform for knowledge sharing"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "A national AI ethics expert group or commission, national ethics principles and a tool to assess projects.",
+     "page": 44,
+     "quote": [
+      "Create a High-Level AI Ethics Expert Group (AIEEG)/National AI Ethics Commission",
+      "a structured approach for evaluating the ethical implications of AI projects before deployment."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Reform existing laws to deal with the legal and ethical risks of AI, including workers' rights. No stand-alone AI act is named.",
+     "page": 45,
+     "quote": [
+      "Implement legislative reforms",
+      "This initiative will identify and address emerging legal and ethical challenges AI poses."
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "A Green AI Challenge with grants for tools that tackle climate change, waste and energy use.",
+     "page": 43,
+     "quote": [
+      "Establish a national competition where developers create AI solutions that address environmental challenges (like climate change, waste management, or sustainable resource utilisation) and smart city initiatives."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "An AI research and development fund. No budget figure was found.",
+     "page": 41,
+     "quote": [
+      "create an AI Research and Development Fund (AI-R&D Fund) to facilitate the research and development of AI in Nigeria."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A new independent body would oversee the AI principles and settle disputes. The IT agency NITDA promotes the system.",
+     "page": 46,
+     "quote": [
+      "This independent body will oversee the implementation of the National AI Principles, ensure compliance with ethical standards, and mediate potential disputes.",
+      "AI Governance Regulatory System promoted by NITDA"
+     ]
+    }
+   }
+  },
+  "Rwanda": {
+   "note": "Rwanda's published file is a 23-page summary of a longer policy, so the full policy may say more.",
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "mention",
+     "text": "Names healthcare as one of five flagship sectors for AI. The action plan lists no health project.",
+     "page": 8,
+     "quote": [
+      "These sectors were identified through the consultation process as flagship sectors where AI adoption can result in high rewards."
+     ]
+    },
+    "farming": {
+     "level": "mention",
+     "text": "Names agriculture as one of five flagship sectors for AI. The action plan lists no farming project.",
+     "page": 8,
+     "quote": [
+      "These sectors were identified through the consultation process as flagship sectors where AI adoption can result in high rewards."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "Add AI and data lessons to primary and secondary schools, train teachers, and set up tech labs in schools.",
+     "page": 12,
+     "quote": [
+      "Establish National Tech Labs Program to create and staff tech labs in schools"
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Tax relief and grants for employers who retrain staff, and an industry-led apprenticeship programme.",
+     "page": 10,
+     "quote": [
+      "Implement a Tax Relief and Grants program for employers to upskill and reskill their employees",
+      "Establish and develop a framework for an industry-led Apprenticeship program"
+     ]
+    },
+    "languages": {
+     "level": "none"
+    },
+    "inclusion": {
+     "level": "mention",
+     "text": "The vision calls for inclusive AI, but no steps for women, people with disabilities or rural areas were found.",
+     "page": 4,
+     "quote": [
+      "Building on the mission of the Vision 2050, Smart Rwanda Master Plan and other key national plans and policies, it equips Rwanda to harness AI for sustainable and inclusive growth."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "A task force to write data governance rules and standards for sharing data safely.",
+     "page": 7,
+     "quote": [
+      "The Government will set up a multi-sectoral task force to develop data governance frameworks and protocols with standards for sharing data ethically, responsibly and securely and provide guidance for the public sector to migrate data to digital format and improve AI-readiness of public data."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Study a continent-wide AI hub, set aside land for data centres and upgrade internet capacity.",
+     "page": 15,
+     "quote": [
+      "Conduct a feasibility study on the creation of a continental AI Hub in Rwanda",
+      "Upgrade Rwanda's internet throughput"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Technical help for start-up incubators, a fund to invest in AI start-ups, and a programme linking industry with researchers.",
+     "page": 20,
+     "quote": [
+      "Establish a Technical Assistance Facility to support industry-led incubators focused on AI startups"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Promote Rwanda's AI ethics guidelines, give digital offices in ministries ethics duties, and update the guidelines every three years.",
+     "page": 21,
+     "quote": [
+      "Update and release new versions of the guidelines (once every 3 years)"
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Regulators test AI projects in a controlled setting (a sandbox) and discuss guidelines for each sector. No new AI law is listed.",
+     "page": 21,
+     "quote": [
+      "Initiate regulatory sandbox projects"
+     ]
+    },
+    "climate": {
+     "level": "none"
+    },
+    "money": {
+     "level": "plan",
+     "text": "A shared risk fund to support AI projects in ministries and agencies. No amounts are given in this file.",
+     "page": 18,
+     "quote": [
+      "Establish a shared risk fund for AI development projects in ministries and agencies"
+     ],
+     "reported": {
+      "text": "In May 2023 a news report put the cost at 76.5 million US dollars over five years.",
+      "url": "https://www.newtimes.co.rw/article/7202/news/technology/rwanda-needs-76m-to-implement-new-ai-policy"
+     }
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A Responsible AI Office inside the ICT ministry (MINICT), set up in the first year, leads the work.",
+     "page": 9,
+     "quote": [
+      "The National AI Policy includes the recommendation to establish a Responsible AI Office (RAI Office) during the first year of this policy, housed within MINICT."
+     ]
+    }
+   }
+  },
+  "Senegal": {
+   "note": "Senegal's file is a 20-page summary dated September 2023, in French. The full strategy may say more.",
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "none"
+    },
+    "farming": {
+     "level": "none"
+    },
+    "skills": {
+     "level": "plan",
+     "text": "Train nearly 90,000 people in data science and AI by 2028, from school to continuing training.",
+     "page": 6,
+     "quote": [
+      "l’objectif quantitatif proposé est de former près de 90 000 Sénégalais.e.s en SD et IA à l’horizon 2028."
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Continuing AI training for people already in work, run with the national training fund (3FPT).",
+     "page": 7,
+     "quote": [
+      "Mettre en place avec le Fonds de Financement de la Formation Professionnelle et Technique (3FPT) des programmes type de formation continue sur l’IA des personnes actives"
+     ]
+    },
+    "languages": {
+     "level": "none"
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "A national awareness and training programme for citizens, region by region, with local groups. Page 7 names young women.",
+     "page": 12,
+     "quote": [
+      "Mettre en place en collaboration avec l’écosystème IA un programme national de sensibilisation/formation des citoyens aux usages numériques et à l’IA, par région"
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "A shared data store that brings together public and private data for each sector.",
+     "page": 9,
+     "quote": [
+      "Créer un data Lake agrégeant des données publiques et privées, nationales et sous-régionales/ régionales, organisé par secteur cible"
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "AI services in public data centres, with simple and affordable access to them and to the supercomputer.",
+     "page": 9,
+     "quote": [
+      "intégrer une couche applicative de services IA dans les datacenters publics, opérationnaliser l’accès simple et abordable à ces datacenters et au supercalculateur"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "A national research centre in data science and AI. Page 9 adds an AI campus and an incubator.",
+     "page": 8,
+     "quote": [
+      "Créer un centre/institut national de recherche en science des données et IA"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "A national ethics committee with members from civil society, universities, companies and public bodies.",
+     "page": 15,
+     "quote": [
+      "Mettre en place un Comité national d’éthique et de conseil pluridisciplinaires (société civile, consommateurs, organismes public et privés, universitaires...)"
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Balanced and flexible rules on AI. Page 15 adds a regulator for new technologies and a test zone (sandbox).",
+     "page": 14,
+     "quote": [
+      "Élaborer une réglementation équilibrée et flexible sur l’IA"
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Promote AI that uses less data, energy and equipment, and add its impact to the environment code.",
+     "page": 15,
+     "quote": [
+      "Promouvoir les IA et infrastructures numériques frugales",
+      "Intégrer la question de l’impact environnemental de l’IA dans le code de l’environnement."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "A public AI fund inside the Startup Act fund, and a private fund with a state guarantee. No amounts were found.",
+     "page": 9,
+     "quote": [
+      "Mettre en place un fonds public IA dans le cadre du fonds du Startup Act, dédié au soutien de l’innovation en science des données et IA"
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A steering body that works across government. The summary does not name it.",
+     "page": 15,
+     "quote": [
+      "Mettre en place un pilotage transversal de la stratégie IA doté de l’expertise technique requise"
+     ]
+    }
+   }
+  },
+  "Tanzania": {
+   "note": "Tanzania's file is a draft dated 31 July 2025. The approved version may differ.",
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Lists uses such as early detection of malaria, tuberculosis and cervical cancer, and forecasts of outbreaks.",
+     "page": 61,
+     "quote": [
+      "AI predicting possible diagnosis of particular reported outbreak and communicated to decision maker for urgent remedial action",
+      "AI-powered diagnostic systems for early detection of diseases like malaria, tuberculosis, and cervical cancer"
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Lists uses such as crop and poultry disease checks from farmers' photos, and advice on fertilizers.",
+     "page": 65,
+     "quote": [
+      "Use of AI to provide farmers with advice on fertilizers, tools, and disease management",
+      "Use AI-based apps to diagnose poultry or crop diseases where farmers upload photos of symptoms and receive real-time advice, medication guidance, and supplier contacts"
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "AI lessons from early childhood to university level, and AI training for teachers.",
+     "page": 63,
+     "quote": [
+      "Curriculum integration at all levels from early childhood development to tertiary level education on AI including critical thinking, data literacy and ethics",
+      "Upskilling of educators in AI"
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Continuous learning programmes to retrain the current workforce.",
+     "page": 44,
+     "quote": [
+      "Develop specialized training and continuous learning programs in AI to transform the existing workforce"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "Support AI that is trained on Swahili and understands it.",
+     "page": 46,
+     "quote": [
+      "Promote the development and deployment of AI systems that are trained on and capable of understanding the Swahili language."
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Digital literacy programmes, and a push for diverse groups to help build and use AI.",
+     "page": 46,
+     "quote": [
+      "Promote representation and participation of diverse groups in AI systems development and usage"
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "Data governance rules for each sector, more digital data and stronger national control of data.",
+     "page": 46,
+     "quote": [
+      "Create sector-specific data governance mechanisms to support AI development and application",
+      "Boost data sovereignty",
+      "Promote digitization of data and establishment of interoperable data platforms"
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "High-performance computing, wider broadband and 5G, and cheaper access to computing power.",
+     "page": 42,
+     "quote": [
+      "Tanzania still requires a multidimensional infrastructure investment approach to establish advanced computing resources (like GPUs, data centers from Tier 3 to Tier 4), robust connectivity (5G, fiber, and satellite)",
+      "Enable cost-effective access to computing resources for AI stakeholders"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "AI innovation hubs, more research funding and a one-stop centre for innovators.",
+     "page": 45,
+     "quote": [
+      "Establish AI innovation hubs",
+      "Strengthen funding schemes for scaling up and commercialization of AI solutions",
+      "Establish a one-stop centre to enable fiduciary services provision for AI innovators, researchers, and entrepreneurs."
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Standards for trustworthy AI, and ways for people to report harm caused by AI.",
+     "page": 43,
+     "quote": [
+      "Establish standards that guide the development and deployment of inclusive and trustworthy AI systems",
+      "Establish sectoral redressal mechanisms that will allow users to report AI-related harms."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Review policies and laws so AI can be used in production and services, and set up a regulatory sandbox.",
+     "page": 48,
+     "quote": [
+      "Review of policy, legal, and regulatory frameworks to support the deployment of AI solutions in production and services delivery",
+      "Establish a sectoral regulatory sandbox for AI solutions."
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Lists models that forecast climate change, to help farmers and communities adapt.",
+     "page": 64,
+     "quote": [
+      "Gathering and analyzing climate data to develop reliable models that forecast climate changes, helping farmers and communities adapt and implement strategies to mitigate adverse impacts."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "Stronger funding schemes to grow AI solutions. No budget figure was found, and page 55 lists funding as a risk.",
+     "page": 45,
+     "quote": [
+      "Strengthen funding schemes for scaling up and commercialization of AI solutions"
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "The ICT ministry coordinates, working with a new Tanzania AI Observatory.",
+     "page": 50,
+     "quote": [
+      "The role of the Ministry of Communication and Information Technology (MCIT) is to provide administrative and coordination activities."
+     ]
+    }
+   }
+  },
+  "Zambia": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "mention",
+     "text": "Names healthcare as a priority sector for pilot projects, with no health project of its own.",
+     "page": 35,
+     "quote": [
+      "Identify priority sectors for AI integration: agriculture, healthcare, mining, education, finance, and public services.",
+      "Implement pilot projects and scale successful initiatives."
+     ]
+    },
+    "farming": {
+     "level": "mention",
+     "text": "Names agriculture as a priority sector for pilot projects, with no farming project of its own.",
+     "page": 35,
+     "quote": [
+      "Identify priority sectors for AI integration: agriculture, healthcare, mining, education, finance, and public services.",
+      "Implement pilot projects and scale successful initiatives."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "AI degree programmes with scholarships, and training for professionals run with industry.",
+     "page": 47,
+     "quote": [
+      "Introduce specialized AI degree programs",
+      "Offer scholarships and incentives",
+      "Partner with industry for program delivery"
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "Continuous learning programmes for people already in work. Page 31 adds reskilling and social support for those who lose jobs.",
+     "page": 35,
+     "quote": [
+      "Implement continuous learning programs for the existing workforce."
+     ]
+    },
+    "languages": {
+     "level": "none"
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Encourage more girls and underrepresented groups to study science and technology.",
+     "page": 35,
+     "quote": [
+      "Promote STEM education and encourage participation, especially among girls and underrepresented groups."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "National data stores with common rules, and data sharing between institutions.",
+     "page": 47,
+     "quote": [
+      "Encourage data sharing among institutions",
+      "Accessible and secure data repositories"
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Improve data centres and cloud services in the second year, after planning upgrades in the first.",
+     "page": 47,
+     "quote": [
+      "Operational cloud data centres established"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "Fund AI research, set up centres of excellence and support start-ups and innovation hubs.",
+     "page": 35,
+     "quote": [
+      "Fund AI research projects and establish Centres of Excellence.",
+      "Support innovation hubs, incubators, and accelerators to catalyse investment in AI startups"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Ethics committees to monitor how AI is used.",
+     "page": 35,
+     "quote": [
+      "Set up ethics committees to monitor AI applications and ensure adherence to ethical standards."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "Finish and adopt a National AI Policy in the first year. Page 25 suggests the telecom regulator could also regulate AI.",
+     "page": 46,
+     "quote": [
+      "Finalize and Enact National AI Policy"
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Use AI to manage natural resources and support work on climate change.",
+     "page": 34,
+     "quote": [
+      "Leverage AI for efficient resource management and environmental conservation.",
+      "Support initiatives aimed at climate change mitigation and adaptation."
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "Government money for AI, incentives for private investors and donor support. No budget figure was found.",
+     "page": 41,
+     "quote": [
+      "Allocate government budget resources specifically for AI initiatives, to catalyse AI adoption in strategic sectors."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A National AI Council advises the government. Page 39 says the science ministry leads across the economy.",
+     "page": 38,
+     "quote": [
+      "The National AI Council will serve as the central advisory body to the government on all matters related to AI."
+     ]
+    }
+   }
+  },
+  "Zimbabwe": {
+   "read_on": "2026-12-23",
+   "entries": {
+    "health": {
+     "level": "plan",
+     "text": "Use AI for finding disease, remote care, public health monitoring and mental health support.",
+     "page": 26,
+     "quote": [
+      "AI will support disease detection, enhance remote healthcare capabilities, improve public health monitoring, streamline supply chains and expand access to mental health support."
+     ]
+    },
+    "farming": {
+     "level": "plan",
+     "text": "Satellites, drones and sensors for crops and irrigation, phone apps that spot crop disease, and live market prices.",
+     "page": 26,
+     "quote": [
+      "Precision agriculture systems using satellites, drones and IoT sensors will optimise crop, irrigation and fertiliser management through real-time insights.",
+      "AI-powered diagnostics will detect crop diseases and pests early via image analysis, with mobile applications offering instant treatment guidance.",
+      "Market intelligence tools will deliver real-time prices, demand forecasts and sales timing advice."
+     ]
+    },
+    "skills": {
+     "level": "plan",
+     "text": "AI lessons at every level of education, and two national AI centres of excellence by 2028.",
+     "page": 22,
+     "quote": [
+      "integrate AI and data literacy at all educational levels.",
+      "Zimbabwe will establish two National AI Centres of Excellence by 2028"
+     ]
+    },
+    "jobs": {
+     "level": "plan",
+     "text": "A national upskilling platform, AI academies for each sector and short certificates for workers.",
+     "page": 39,
+     "quote": [
+      "Create sector-specific AI academies (AgriTech, MiningTech, Public Sector)",
+      "Develop industry-recognized microcredentials and certifications"
+     ]
+    },
+    "languages": {
+     "level": "plan",
+     "text": "Research on language technology in local languages. Page 43 adds a public campaign in local-language media.",
+     "page": 34,
+     "quote": [
+      "Natural Language Processing in local languages"
+     ]
+    },
+    "inclusion": {
+     "level": "plan",
+     "text": "Compulsory accessibility standards for people with disabilities, gender impact checks and fairness for rural areas.",
+     "page": 31,
+     "quote": [
+      "Mandatory accessibility standards for people with disabilities.",
+      "Gender equality measures for balanced development teams and gender impact assessments.",
+      "Rural-urban equity measures to ensure AI benefits reach all communities."
+     ]
+    },
+    "data": {
+     "level": "plan",
+     "text": "An independent National Data Agency for data protection and sharing. Page 29 adds an open data initiative.",
+     "page": 30,
+     "quote": [
+      "An autonomous National Data Agency will regulate data protection and data sharing, while an AI Ethics Board will set ethical guidelines."
+     ]
+    },
+    "computing": {
+     "level": "plan",
+     "text": "Expand the national supercomputing centre, upgrade data centres and extend fibre and mobile internet.",
+     "page": 24,
+     "quote": [
+      "Zimbabwe has already established a Centre for High Performance Computing",
+      "data centre infrastructure which will be upgraded to Tier IV-standard data centres",
+      "There is need therefore to expand fibre backbone, invest in mobile broadband networks"
+     ]
+    },
+    "research": {
+     "level": "plan",
+     "text": "A national AI research agenda, competitive grants, and offices that help bring research to market.",
+     "page": 34,
+     "quote": [
+      "defining a National AI Research Agenda",
+      "a competitive grant scheme via the National Research Fund is proposed for AI projects",
+      "AI Technology Transfer Offices will be bolstered within universities"
+     ]
+    },
+    "ethics": {
+     "level": "plan",
+     "text": "Ethics based on Ubuntu, compulsory bias tests for high-stakes uses, and human oversight.",
+     "page": 31,
+     "quote": [
+      "Ubuntu-Centred AI Ethics",
+      "Ethical AI guidelines will focus on fairness, transparency, accountability, and human oversight.",
+      "Mandatory bias testing and mitigation for high-stakes applications."
+     ]
+    },
+    "law": {
+     "level": "plan",
+     "text": "A National AI Act and a revised Data Protection Act in the first phase, 2025 to 2027.",
+     "page": 33,
+     "quote": [
+      "Foundation Building (2025-2027)",
+      "developing the National AI Act and revising the Data Protection Act."
+     ]
+    },
+    "climate": {
+     "level": "plan",
+     "text": "Environmental checks for large AI projects, and compulsory carbon reporting for AI operations.",
+     "page": 32,
+     "quote": [
+      "Zimbabwe will require environmental impact assessments for large-scale AI deployments",
+      "Carbon footprint monitoring and reporting will be mandatory for AI operations"
+     ]
+    },
+    "money": {
+     "level": "plan",
+     "text": "A fund that matches private investment in AI start-ups. Page 25 adds an infrastructure fund. No amounts were found.",
+     "page": 43,
+     "quote": [
+      "A co-investment fund matching private investment in certified AI start-ups."
+     ]
+    },
+    "incharge": {
+     "level": "plan",
+     "text": "A National AI Council sets direction, and an AI Strategy Implementation Office carries out the work.",
+     "page": 44,
+     "quote": [
+      "The National AI Council (The Strategic Mind), the AI Strategy Implementation Office (The Operational Heart) and the Technical Working Groups (The Expert Hands)."
+     ]
+    }
+   }
+  }
+ }
+}
