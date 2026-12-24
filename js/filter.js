@@ -12,7 +12,10 @@ const SORTS = {
 };
 
 const nameText = c => searchable(`${c.country} ${ALIASES[c.country] || ""}`);
-const allText = c => searchable(`${c.country} ${ALIASES[c.country] || ""} ${c.title} ${c.event} ${c.notes}`);
+const allText = c => searchable(`${c.country} ${ALIASES[c.country] || ""} ${c.title} ${c.event} ${c.notes} ${(c.ai_laws || []).map(l => l.name).join(" ")}`);
+
+/** The map layers that the loaded data can support. */
+export const layersFor = countries => LAYERS.filter(l => !l.needs || countries.some(c => c[l.needs]));
 
 /** The topics whose summary for this country contains the search words. */
 export function matchingTopics(country, query, topics) {

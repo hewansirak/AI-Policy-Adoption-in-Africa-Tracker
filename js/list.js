@@ -1,7 +1,6 @@
 // The searchable list of countries.
-import { LAYERS } from "./config.js";
 import { escapeHtml, formatDate, searchable, slugify, toCsv } from "./format.js";
-import { filterCountries, matchingTopics } from "./filter.js";
+import { filterCountries, layersFor, matchingTopics } from "./filter.js";
 import { $, addOptions, copy, countryButton, documentTitle, isUnverified, statusChip } from "./ui.js";
 import { countryRows, offerCsv } from "./downloads.js";
 
@@ -27,8 +26,7 @@ function row(c, query, topics) {
 /** Returns the filters, so they can be saved and changed from the map. "onGroup" hears about a new group. */
 export function setUpList(countries, topics, { saved, onGroup }) {
   let shown = [], showAll = false;
-  const layers = countries.some(c => c.data_law) ? LAYERS : LAYERS.slice(0, 1);
-  $("group").insertAdjacentHTML("beforeend", layers.map(l =>
+  $("group").insertAdjacentHTML("beforeend", layersFor(countries).map(l =>
     `<optgroup label="${escapeHtml(l.name)}">${l.groups.map(g => `<option value="${l.id}:${escapeHtml(g.name)}">${escapeHtml(g.name)}</option>`).join("")}</optgroup>`).join(""));
   addOptions("region", [...new Set(countries.map(c => c.subregion))].sort());
   addOptions("year", [...new Set(countries.map(c => c.key_date.slice(0, 4)).filter(Boolean))].sort().reverse());

@@ -1,8 +1,9 @@
 // Loads the data and starts each part of the page.
-import { AGREEMENTS, CHECKS, CORRECTIONS_URL, LEVELS, RESULTS, STATUSES } from "./config.js";
+import { AGREEMENTS, AI_LAWS, CHECKS, CORRECTIONS_URL, LEVELS, RESULTS, STATUSES } from "./config.js";
 import { formatDate, linkify, safeLink, slugify } from "./format.js";
 import { today } from "./dates.js";
-import { commitmentRows, countryRows, offerCsv, topicRows } from "./downloads.js";
+import { withAiLaws } from "./ailaws.js";
+import { aiLawRows, commitmentRows, countryRows, offerCsv, topicRows } from "./downloads.js";
 import { setUpCommitments } from "./commitments.js";
 import { setUpCompare } from "./compare.js";
 import { setUpCountryPanel } from "./country.js";
@@ -21,7 +22,7 @@ async function load(name, optional) {
   throw new Error(`Could not load ${name}`);
 }
 
-function fillMethod({ countries, topics, commitments, day }) {
+function fillMethod({ countries, topics, commitments, aiLaws, day }) {
   const disputed = countries.filter(c => c.trackers_disagree === "Yes");
   const meanings = (labels, picture) => labels.map(l => `<dt>${picture(l)}${l.name}</dt><dd>${l.meaning}</dd>`).join("");
   $("dispute-title").textContent = `Sources disagree on ${disputed.length} countries`;
@@ -29,6 +30,7 @@ function fillMethod({ countries, topics, commitments, day }) {
   $("status-meanings").innerHTML = meanings(STATUSES, s => swatch(s.colour));
   $("level-meanings").innerHTML = meanings(Object.values(LEVELS), l => mark(l.mark));
   $("result-meanings").innerHTML = meanings(Object.entries(RESULTS).filter(([id]) => id !== "unchecked").map(([, r]) => r), r => mark(r.mark));
+  $("ai-law-meanings").innerHTML = meanings(Object.values(AI_LAWS), s => swatch(s.colour));
   $("check-meanings").innerHTML = CHECKS.map(c => `<dt>${c.name}: ${countries.filter(x => x.check_level === c.name).length}</dt><dd>${c.unverified ? "Not yet verified. " : ""}${c.meaning}</dd>`).join("");
   $("agreement-sources").innerHTML = AGREEMENTS.map(a => `<dt>${a.name}</dt><dd>${a.note} ${a.sources.map(([name, url]) => `<a href="${url}">${name}</a>`).join(", ")}.</dd>`).join("");
   $("updated").textContent = `Last updated ${formatDate(countries.map(c => c.last_checked).sort().pop())}.`;
@@ -37,15 +39,16 @@ function fillMethod({ countries, topics, commitments, day }) {
   $("second-check").textContent = `A second check has confirmed ${countries.length - waiting.length} of ${countries.length} country statuses.${waiting.length <= 3 ? ` Waiting for a second source: ${waiting.join(", ")}.` : ""} Open the source before you rely on a fact.`;
   if (safeLink(CORRECTIONS_URL)) { $("correct").href = CORRECTIONS_URL; $("correct").hidden = false; }
   offerCsv($("get-countries"), "african-ai-policies.csv", () => countryRows(countries));
+  if (aiLaws) offerCsv($("get-ai-laws"), "african-ai-bills-and-laws.csv", () => aiLawRows(aiLaws));
   if (topics) offerCsv($("get-topics"), "african-ai-policy-topics.csv", () => topicRows(topics, countries));
   if (commitments) offerCsv($("get-commitments"), "african-ai-commitments.csv", () => commitmentRows(commitments, topics, countries, day));
 }
 
-function start({ countries: records, shapes, context, texts, changes, topics, commitments }, saved) {
+function start({ countries: records, shapes, context, texts, changes, topics, commitments, "ai-laws": aiLaws }, saved) {
   const day = today();
   const extra = Object.fromEntries((context || []).map(c => [c.country, c]));
-  const countries = records.map(c => ({ ...c, ...extra[c.country], text: texts?.find(t => t.country === c.country) }));
-  const data = { countries, shapes, changes, topics, commitments: topics && commitments, day };
+  const countries = withAiLaws(records.map(c => ({ ...c, ...extra[c.country], text: texts?.find(t => t.country === c.country) })), aiLaws);
+  const data = { countries, shapes, changes, topics, commitments: topics && commitments, aiLaws, day };
 
   // The map and the list share one choice of group, such as "Published".
   let list, back;
@@ -76,7 +79,7 @@ function start({ countries: records, shapes, context, texts, changes, topics, co
 }
 
 try {
-  const names = ["countries", "shapes", "context", "texts", "changes", "topics", "commitments"];
+  const names = ["countries", "shapes", "context", "texts", "changes", "topics", "commitments", "ai-laws"];
   const loaded = await Promise.all(names.map(name => load(name, !["countries", "shapes"].includes(name))));
   const data = Object.fromEntries(names.map((name, i) => [name, loaded[i]]));
   const hot = window.claude?.hot;

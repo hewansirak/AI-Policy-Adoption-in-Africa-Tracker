@@ -27,6 +27,14 @@ export const CHECKS = [
   { name: "Other tracker only", meaning: "The status rests on another tracker.", unverified: true },
 ];
 
+// Bills and laws about AI itself, furthest first. The keys must match "stage" in data/ai-laws.json.
+export const AI_LAWS = {
+  law: { name: "Law in force", colour: "--s1", meaning: "A law about AI was adopted and published." },
+  bill: { name: "Bill or draft text", colour: "--s2", meaning: "A text was submitted to parliament, approved by the cabinet, or published or presented as a draft." },
+  planned: { name: "Planned or being written", colour: "--s4", meaning: "The government, or the national AI policy, says that one is being prepared or will be." },
+  none: { name: "None found", colour: "--s6", meaning: "Nothing was found in public sources. That is not proof that nothing exists." },
+};
+
 // Data protection laws. The keys must match "data_law" in data/context.json.
 export const LAWS = { law: "Law adopted", bill: "Bill or draft", none: "None found" };
 
@@ -81,22 +89,24 @@ const ELECTRICITY = [
   { name: "Under 40%", from: 0, colour: "--s6" },
   { name: "No figure", from: -1, colour: "--s0" },
 ];
-const agreementLayer = a => ({ id: a.id, name: a.short, groups: [{ name: a.yes, colour: "--s1" }, { name: a.no, colour: "--s6" }], of: c => (c[a.id] ? a.yes : a.no), note: a.note });
+const agreementLayer = a => ({ id: a.id, needs: "data_law", name: a.short, groups: [{ name: a.yes, colour: "--s1" }, { name: a.no, colour: "--s6" }], of: c => (c[a.id] ? a.yes : a.no), note: a.note });
 
 // What the map can show. "of" gives the group a country belongs to, and "tell" says more than the group name.
+// "needs" is the field a layer is made from. The layer is left out when that field was not loaded.
 export const LAYERS = [
   { id: "status", name: "AI policy status", groups: STATUSES, of: c => c.status, note: "" },
-  { id: "law", name: "Data protection law", groups: three(LAWS), of: c => LAWS[c.data_law], note: "Mostly from the list kept by Africa Data Protection, a non-profit, with newer laws and bills added in December 2026." },
-  { id: "convention", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. This is the African Union's list of 2 February 2026. Steps taken since then are not shown." },
+  { id: "ailaw", needs: "ai_stage", name: "AI bills and laws", groups: Object.values(AI_LAWS), of: c => AI_LAWS[c.ai_stage].name, note: "Bills, drafts and plans for laws about AI, found in public sources in December 2026. No AI law in force was found. The list may not be complete. Open a country to read more." },
+  { id: "law", needs: "data_law", name: "Data protection law", groups: three(LAWS), of: c => LAWS[c.data_law], note: "Mostly from the list kept by Africa Data Protection, a non-profit, with newer laws and bills added in December 2026." },
+  { id: "convention", needs: "data_law", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. This is the African Union's list of 2 February 2026. Steps taken since then are not shown." },
   ...AGREEMENTS.map(agreementLayer),
-  { id: "internet", name: "Internet use", groups: INTERNET, of: c => INTERNET.find(g => (c.internet === null ? -1 : Math.round(c.internet)) >= g.from)?.name, tell: c => (c.internet === null ? "No figure" : `${Math.round(c.internet)}% in ${c.internet_year}`), note: "Share of people who use the internet. World Bank, latest year for each country." },
-  { id: "electricity", name: "Access to electricity", groups: ELECTRICITY, of: c => ELECTRICITY.find(g => (c.electricity === null ? -1 : Math.round(c.electricity)) >= g.from)?.name, tell: c => (c.electricity === null ? "No figure" : `${Math.round(c.electricity)}% in ${c.electricity_year}`), note: "Share of people with electricity. World Bank, latest year for each country." },
+  { id: "internet", needs: "data_law", name: "Internet use", groups: INTERNET, of: c => INTERNET.find(g => (c.internet === null ? -1 : Math.round(c.internet)) >= g.from)?.name, tell: c => (c.internet === null ? "No figure" : `${Math.round(c.internet)}% in ${c.internet_year}`), note: "Share of people who use the internet. World Bank, latest year for each country." },
+  { id: "electricity", needs: "data_law", name: "Access to electricity", groups: ELECTRICITY, of: c => ELECTRICITY.find(g => (c.electricity === null ? -1 : Math.round(c.electricity)) >= g.from)?.name, tell: c => (c.electricity === null ? "No figure" : `${Math.round(c.electricity)}% in ${c.electricity_year}`), note: "Share of people with electricity. World Bank, latest year for each country." },
 ];
 
 // The headings in the map menu, and the layers under each.
 export const LAYER_MENU = [
   ["AI policy", ["status"]],
-  ["Laws and agreements", ["law", "convention", ...AGREEMENTS.map(a => a.id)]],
+  ["Laws and agreements", ["ailaw", "law", "convention", ...AGREEMENTS.map(a => a.id)]],
   ["Country figures", ["internet", "electricity"]],
 ];
 

@@ -1,10 +1,14 @@
 // The data as CSV files.
-import { LEVELS, RESULTS } from "./config.js";
+import { AI_LAWS, LEVELS, RESULTS } from "./config.js";
 import { toCsv } from "./format.js";
 import { resultOf } from "./dates.js";
 import { flash } from "./ui.js";
 
-export const countryRows = countries => countries.map(({ text, ...c }) => ({ ...c, text_kind: text?.kind }));
+export const countryRows = countries => countries.map(({ text, ai_laws, ai_stage, ...c }) => ({ ...c, text_kind: text?.kind, ai_law_stage: AI_LAWS[ai_stage]?.name }));
+
+export const aiLawRows = laws => laws.map(l => ({
+  country: l.country, name: l.name, stage: AI_LAWS[l.stage].name, date: l.date, what_was_found: l.text, sources: l.sources.map(s => s.url).join(" "), last_checked: l.last_checked,
+}));
 
 export const topicRows = ({ topics, policies }, countries) => Object.entries(policies).flatMap(([name, policy]) =>
   topics.map(t => {

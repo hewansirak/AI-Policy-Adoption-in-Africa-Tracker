@@ -1,7 +1,8 @@
 // The first screen: the map and its legend, the key findings, and what is new and next.
-import { LAYERS, LAYER_MENU } from "./config.js";
+import { LAYER_MENU } from "./config.js";
 import { comingUp, findings, publishedByYear } from "./findings.js";
 import { dueBy } from "./dates.js";
+import { layersFor } from "./filter.js";
 import { escapeHtml, formatDate, plural, safeLink, slugify } from "./format.js";
 import { colourMap, drawMap, setUpTooltip } from "./map.js";
 import { $, addOptions, countryButton, mark, swatch } from "./ui.js";
@@ -11,7 +12,7 @@ const FIRST_CHANGES = 6, NEXT = 6;
 /** Returns "pick", which shows a group such as "law:Bill or draft" on the map. "onPick" hears about choices made here. */
 export function setUpOverview({ countries, shapes, changes, topics, commitments, day, onPick }) {
   const known = new Set(countries.map(c => c.country));
-  const layers = countries.some(c => c.data_law) ? LAYERS : LAYERS.slice(0, 1);
+  const layers = layersFor(countries);
   let layer = layers[0], picked = "";
 
   $("headline").textContent = `${countries.filter(c => c.status === "Published").length} of ${countries.length} African countries have published a national AI policy`;

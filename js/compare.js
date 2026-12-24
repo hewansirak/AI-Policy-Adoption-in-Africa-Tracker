@@ -1,5 +1,5 @@
 // Two or three countries side by side.
-import { AGREEMENTS, CONVENTION, FIGURES, LAWS, LEVELS } from "./config.js";
+import { AGREEMENTS, AI_LAWS, CONVENTION, FIGURES, LAWS, LEVELS } from "./config.js";
 import { escapeHtml, formatDate, formatPeople, linkify, plural, safeLink, slugify } from "./format.js";
 import { splitSlugs } from "./router.js";
 import { $, countryButton, documentTitle, isUnverified, statusChip, topicEntry } from "./ui.js";
@@ -18,6 +18,7 @@ const ROWS = [
   ["Checked", c => (isUnverified(c) ? "Not yet verified" : escapeHtml(c.check_level))],
   ["Good to know", c => linkify(c.notes) || soft("Nothing to add")],
 ];
+const AI_RULE = ["AI bills and laws", c => (c.ai_laws.length ? c.ai_laws.map(l => `${escapeHtml(l.name)}<br>${soft(AI_LAWS[l.stage].name)}`).join("<br>") : soft(AI_LAWS.none.name))];
 const RULES = [
   ["Data protection law", c => `${LAWS[c.data_law]}${c.data_law_name ? `<br>${soft(escapeHtml(c.data_law_name))}` : ""}`],
   ["African Union data convention", c => CONVENTION[c.malabo]],
@@ -55,7 +56,7 @@ export function setUpCompare(countries, topics, commitments) {
     const parts = [
       ["The policy", [...ROWS, ...(commitments ? [["Commitments with a target date", promised]] : [])]],
       ["What each policy says", topics && chosen.some(c => topics.policies[c.country]) ? topics.topics.map(t => [t.name, c => topicCell(c, t, topics)]) : []],
-      ["Laws and agreements", known ? RULES : []],
+      ["Laws and agreements", [...(chosen.every(c => c.ai_laws) ? [AI_RULE] : []), ...(known ? RULES : [])]],
       ["Country figures", known ? NUMBERS : []],
     ].filter(([, rows]) => rows.length);
     $("compare-table").innerHTML =

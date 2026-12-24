@@ -1,5 +1,6 @@
 // The panel with everything about one country. Its address is #country-name.
-import { AGREEMENTS, CHECKS, CONVENTION, CONVENTION_LIST, FIGURES, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
+import { AGREEMENTS, AI_LAWS, CHECKS, CONVENTION, CONVENTION_LIST, FIGURES, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
+import { aiLawList } from "./ailaws.js";
 import { dueBy } from "./dates.js";
 import { citation, escapeHtml, formatDate, formatPeople, linkify, pageLink, safeLink, slugify } from "./format.js";
 import { resultText } from "./commitments.js";
@@ -12,10 +13,12 @@ const fact = (name, value) => `<div><dt>${name}</dt><dd>${value}</dd></div>`;
 const inYear = year => ` <span class="soft">(${year})</span>`;
 
 function rules(c) {
-  if (!c.data_law) return "";
+  const aiLaws = c.ai_laws?.length ? aiLawList(c.ai_laws) : "";
+  if (!c.data_law) return aiLaws;
   const name = escapeHtml(c.data_law_name), link = safeLink(c.data_law_url);
   const law = name ? (link ? `<a href="${link}">${name}</a>` : name) : LAWS[c.data_law];
-  return `<dl class="facts">
+  return `${aiLaws}<dl class="facts">
+    ${c.ai_laws && !aiLaws ? fact("AI bills and laws", AI_LAWS.none.name) : ""}
     ${fact("Data protection law", `${law}${c.data_law_authority ? `<br><span class="soft">${escapeHtml(c.data_law_authority)}</span>` : ""}`)}
     ${fact("African Union data convention", `${CONVENTION[c.malabo]}${c.malabo_date ? inYear(formatDate(c.malabo_date)) : ""}<br><span class="soft">African Union list of ${formatDate(CONVENTION_LIST)}</span>`)}
     ${AGREEMENTS.map(a => fact(a.name, c[a.id] ? a.yes : a.no)).join("")}
