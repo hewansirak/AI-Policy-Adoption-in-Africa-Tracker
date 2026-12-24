@@ -4,14 +4,14 @@
   "country": "Rwanda",
   "topic": "incharge",
   "commitment": "Set up a Responsible AI Office in the ICT ministry",
-  "due": "2024-04",
-  "due_text": "First year of the policy, approved in April 2023",
+  "due": "2024-04-20",
+  "due_text": "First year of the policy, approved on 20 April 2023",
   "page": 9,
   "quote": [
    "establish a Responsible AI Office (RAI Office) during the first year of this policy, housed within MINICT."
   ],
   "result": "partly",
-  "found": "Cabinet approved a National Artificial Intelligence Agency on 8 June 2026, and its leaders were named in October 2026. Lawyers Hub says an office was set up in the ministry before that, without a date.",
+  "found": "Cabinet approved a National Artificial Intelligence Agency on 8 June 2026, and three of its leaders were named in October 2026. Lawyers Hub lists a Responsible AI Office in the ministry, without a date.",
   "evidence": [
    {
     "title": "The New Times, 8 June 2026",
@@ -26,7 +26,7 @@
     "url": "https://www.aipolicy.africa/country-profiles/rwanda"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "zambia-council",
@@ -52,7 +52,7 @@
     "url": "https://www.levellers.ai/what-is/ai-regulation-zambia"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "zambia-policy",
@@ -67,14 +67,14 @@
    "Officially adopted National AI Policy"
   ],
   "result": "norecord",
-  "found": "A UNESCO readiness report approved in December 2026 is meant to guide the next strategy.",
+  "found": "A UNESCO readiness report validated in December 2026 is meant to guide the next strategy.",
   "evidence": [
    {
     "title": "Ecofin Agency, 16 December 2026",
     "url": "https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "zambia-degrees",
@@ -89,14 +89,14 @@
    "Offer scholarships and incentives"
   ],
   "result": "partly",
-  "found": "The Zambia University College of Technology announced a degree in data science and AI in August 2026. Nothing was found online about the scholarships.",
+  "found": "The Zambia University College of Technology published a degree in data science and AI in August 2026. Nothing was found online about the scholarships.",
   "evidence": [
    {
     "title": "Zambia University College of Technology, 25 August 2026",
     "url": "https://zut.ac.zm/news-story/bachelor-of-science-in-data-science-and-artificial-intelligence"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "libya-data-law",
@@ -110,18 +110,18 @@
    "إصدار وتحديث قانون حماية البيانات والخصوصية بحلول 2026"
   ],
   "result": "notdue",
-  "found": "A House committee began discussing a data protection chapter in November 2026.",
+  "found": "A House committee discussed the data protection chapter of a digital sovereignty law on 15 November 2026.",
   "evidence": [
    {
-    "title": "Data Landscapers: data protection news",
-    "url": "https://corpus.data-landscapers.io/topics/gov-protect/gov-protect-monthly.html"
+    "title": "Libyan News Agency, 15 November 2026",
+    "url": "https://lana.gov.ly/post.php?id=370100&lang=ar"
    },
    {
     "title": "Levellers: Libya, 22 December 2026",
     "url": "https://www.levellers.ai/what-is/ai-regulation-libya"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "libya-sandbox",
@@ -216,7 +216,7 @@
     "url": "https://www.heraldonline.co.zw/new-digital-regulatory-committee-to-guide-zimbabwes-ai-development/"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "zimbabwe-challenge",
@@ -237,7 +237,7 @@
     "url": "https://techafricanews.com/2026/06/04/zimbabwe-launches-national-ai-strategy-and-grand-challenge-to-drive-innovation/"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "zimbabwe-universities",
@@ -258,7 +258,7 @@
     "url": "https://www.ecofinagency.com/news-digital/1012-61708-zimbabwe-launches-national-ai-institute-to-reduce-reliance-on-foreign-technology"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "zimbabwe-flagships",
@@ -351,7 +351,7 @@
     "url": "https://sgg.gouv.bj/cm/2023-11-08/"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "benin-sandbox",
@@ -376,7 +376,7 @@
     "url": "https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "benin-text",
@@ -401,7 +401,7 @@
     "url": "https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "senegal-cluster",
@@ -422,7 +422,7 @@
     "url": "https://www.osiris.sn/le-senegal-se-dote-d-un-hub-pour-transformer-les-projets-d-ia-en-applications.html"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "senegal-ethics",
@@ -444,7 +444,7 @@
     "url": "https://www.aipolicy.africa/country-profiles/senegal"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "senegal-training",
@@ -473,7 +473,7 @@
    "Launch AI courses: 2026 Q1"
   ],
   "result": "partly",
-  "found": "An AI skills programme for young people began in June 2026. A review in November 2026 found AI content in digital skills labs, but not yet in school lessons.",
+  "found": "An AI skills programme under the Prime Minister’s youth initiative was launched by June 2026. A review in November 2026 found AI content in digital skills labs, and no change recorded yet in school lessons.",
   "evidence": [
    {
     "title": "Government of Lesotho, June 2026",
@@ -484,7 +484,7 @@
     "url": "https://corpus.data-landscapers.io/reports/LSO/LSO-progress-2026-11-09.pdf"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "lesotho-officials",
@@ -569,14 +569,14 @@
    "a Responsible AI Authority (RAI Authority) be established within the first year"
   ],
   "result": "notdue",
-  "found": "In November 2026, Citi Newsroom listed it as a next step.",
+  "found": "In November 2026, Citi Newsroom described its formal setup as a step to come.",
   "evidence": [
    {
     "title": "Citi Newsroom, 17 November 2026",
     "url": "https://www.citinewsroom.com/2026/11/sam-georges-digital-agenda-what-ghana-is-building-and-what-it-still-has-to-deliver/"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "ghana-computing",
@@ -639,7 +639,7 @@
     "url": "https://www.citinewsroom.com/2026/11/sam-georges-digital-agenda-what-ghana-is-building-and-what-it-still-has-to-deliver/"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "ghana-unicorns",
@@ -702,7 +702,7 @@
   "country": "Egypt",
   "topic": "inclusion",
   "commitment": "Have 36% of the public use AI products in daily life",
-  "due": "2030-01-16",
+  "due": "2030-01",
   "due_text": "5 years, counted from January 2025",
   "page": 13,
   "quote": [
@@ -730,7 +730,7 @@
     "url": "https://english.ahram.org.eg/News/583196.aspx"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "egypt-companies",
@@ -744,14 +744,14 @@
    "Enable and support the establishment 250+ successful AI companies in Egypt."
   ],
   "result": "notdue",
-  "found": "The technology minister repeated the target in November 2026.",
+  "found": "The technology minister repeated the target in November 2026, speaking of startups.",
   "evidence": [
    {
     "title": "Ahram Online, 23 November 2026",
     "url": "https://english.ahram.org.eg/News/583196.aspx"
    }
   ],
-  "last_checked": "2026-12-23"
+  "last_checked": "2026-12-24"
  },
  {
   "id": "egypt-gdp",
