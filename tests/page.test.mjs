@@ -41,7 +41,7 @@ after(async () => { await browser?.close(); server?.close(); });
 test("the first screen matches the data", async () => {
   assert.equal(await page.textContent("#headline"), `${published.length} of 55 African countries have published a national AI policy`);
   assert.equal(await page.locator("#map .country").count(), 55);
-  assert.equal(await page.locator("#findings > li").count(), 4);
+  assert.equal(await page.locator("#findings > li").count(), 5);
   assert.equal(await page.locator("#years button").count(), published.length);
   await page.click("#more-changes");
   assert.equal(await page.locator("#change-list li").count(), changes.length);

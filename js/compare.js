@@ -1,5 +1,5 @@
 // Two or three countries side by side.
-import { CONVENTION, LAWS, LEVELS } from "./config.js";
+import { AGREEMENTS, CONVENTION, FIGURES, LAWS, LEVELS } from "./config.js";
 import { escapeHtml, formatDate, formatPeople, linkify, plural, safeLink, slugify } from "./format.js";
 import { splitSlugs } from "./router.js";
 import { $, countryButton, documentTitle, isUnverified, statusChip, topicEntry } from "./ui.js";
@@ -23,6 +23,8 @@ const CONTEXT = [
   ["Internet use", c => (c.internet === null ? soft("No figure") : `${Math.round(c.internet)}% of people in ${c.internet_year}`)],
   ["Data protection law", c => `${LAWS[c.data_law]}${c.data_law_name ? `<br>${soft(escapeHtml(c.data_law_name))}` : ""}`],
   ["African Union data convention", c => CONVENTION[c.malabo]],
+  ...FIGURES.map(f => [f.name, c => (c[f.id] == null ? soft("No figure") : `${f.say(c[f.id])} in ${c[`${f.id}_year`]}`)]),
+  ...AGREEMENTS.map(a => [a.name, c => (c[a.id] ? a.yes : soft(a.no))]),
 ];
 
 function topicCell(country, topic, topics) {

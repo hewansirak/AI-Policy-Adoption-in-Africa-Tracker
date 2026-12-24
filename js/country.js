@@ -1,5 +1,5 @@
 // The panel with everything about one country. Its address is #country-name.
-import { CHECKS, CONVENTION, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
+import { AGREEMENTS, CHECKS, CONVENTION, FIGURES, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
 import { dueBy } from "./dates.js";
 import { citation, escapeHtml, formatDate, formatPeople, linkify, pageLink, safeLink, slugify } from "./format.js";
 import { resultText } from "./commitments.js";
@@ -16,7 +16,9 @@ function facts(c) {
     <div><dt>Internet use</dt><dd>${c.internet === null ? "No figure" : `${Math.round(c.internet)}% of people <span class="soft">(${c.internet_year})</span>`}</dd></div>
     <div><dt>Data protection law</dt><dd>${law}${c.data_law_authority ? `<br><span class="soft">${escapeHtml(c.data_law_authority)}</span>` : ""}</dd></div>
     <div><dt>African Union data convention</dt><dd>${CONVENTION[c.malabo]}${c.malabo_date ? ` <span class="soft">(${formatDate(c.malabo_date)})</span>` : ""}</dd></div>
-  </dl>`;
+    ${FIGURES.map(f => `<div><dt>${f.name}</dt><dd>${c[f.id] == null ? "No figure" : `${f.say(c[f.id])} <span class="soft">(${c[`${f.id}_year`]})</span>`}</dd></div>`).join("")}
+  </dl>
+  <div><h3>International AI agreements</h3><dl class="covers">${AGREEMENTS.map(a => `<dt>${a.name}</dt><dd>${c[a.id] ? a.yes : `<span class="soft">${a.no}</span>`}</dd>`).join("")}</dl></div>`;
 }
 
 function promises(country, commitments, day) {

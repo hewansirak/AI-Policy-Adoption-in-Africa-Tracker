@@ -64,6 +64,17 @@ function dataLaws(countries) {
   };
 }
 
+function agreements(countries) {
+  const count = id => countries.filter(c => c[id]).length;
+  return {
+    title: `${count("kigali")} of ${countries.length} countries are listed as signatories of the Africa Declaration on AI`,
+    text: `${count("delhi")} endorsed the New Delhi Declaration of 2026, and ${count("waico")} signed as founding members of the World AI Cooperation Organization.`,
+    marks: sorted(countries.map(c => (c.kigali ? "full" : "empty"))),
+    legend: "One square per country. Filled: listed with the Africa Declaration. Empty: not listed.",
+    link: { address: "#overview", layer: "kigali", text: "See it on the map" },
+  };
+}
+
 /** The findings that the loaded data can support. */
 export function findings({ countries, topics, commitments }, day) {
   const context = countries.some(c => c.data_law);
@@ -72,6 +83,7 @@ export function findings({ countries, topics, commitments }, day) {
     topics && attention(topics),
     commitments?.length && followUp(commitments, day),
     context && dataLaws(countries),
+    context && agreements(countries),
   ].filter(Boolean);
 }
 

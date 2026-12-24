@@ -10,6 +10,7 @@ Other trackers often contradict each other. This one shows, for every country, w
 
 ## What it does
 
+- **More for each country.** World Bank figures on electricity, mobile, broadband, literacy, higher education and research, and which countries are listed with three international AI agreements.
 - **Map and list.** 55 countries by policy status, data protection law, internet use or the African Union's data convention. Search ignores accents and knows other names, such as Ivory Coast or RDC.
 - **Topics.** What 16 policies say on 14 topics, such as health, jobs and African languages. Every summary has the policy's own words under it and a link to the page.
 - **Commitments.** 44 commitments with a target date, from 11 policies, and what public sources show about the ones whose date has passed.

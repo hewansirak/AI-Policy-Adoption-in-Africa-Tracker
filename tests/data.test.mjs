@@ -89,6 +89,14 @@ test("due dates cover the whole year or month", () => {
   assert.ok(toCheckAgain(data, "2036-01-01").length > toCheckAgain(data, "2027-01-01").length);
 });
 
+test("the agreements and figures match what was collected", () => {
+  const signed = id => countries.filter(c => c[id]).length;
+  assert.deepEqual(["kigali", "delhi", "waico"].map(signed), [49, 12, 14]);
+  const sahrawi = countries.find(c => c.country === "Sahrawi Republic");
+  assert.deepEqual([sahrawi.population, sahrawi.electricity, sahrawi.kigali], [null, null, false]);
+  assert.ok(countries.every(c => c.country === "Sahrawi Republic" || c.electricity > 0));
+});
+
 test("the key findings add up", () => {
   const published = countries.filter(c => c.status === "Published");
   const [reach, topic, commitments, laws] = findings({ ...data, countries }, "2026-12-24");

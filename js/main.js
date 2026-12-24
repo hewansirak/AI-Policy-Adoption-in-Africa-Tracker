@@ -1,5 +1,5 @@
 // Loads the data and starts each part of the page.
-import { CHECKS, CORRECTIONS_URL, LEVELS, RESULTS, STATUSES } from "./config.js";
+import { AGREEMENTS, CHECKS, CORRECTIONS_URL, LEVELS, RESULTS, STATUSES } from "./config.js";
 import { formatDate, linkify, safeLink, slugify } from "./format.js";
 import { today } from "./dates.js";
 import { commitmentRows, countryRows, offerCsv, topicRows } from "./downloads.js";
@@ -30,6 +30,7 @@ function fillMethod({ countries, topics, commitments, day }) {
   $("level-meanings").innerHTML = meanings(Object.values(LEVELS), l => mark(l.mark));
   $("result-meanings").innerHTML = meanings(Object.entries(RESULTS).filter(([id]) => id !== "unchecked").map(([, r]) => r), r => mark(r.mark));
   $("check-meanings").innerHTML = CHECKS.map(c => `<dt>${c.name}: ${countries.filter(x => x.check_level === c.name).length}</dt><dd>${c.unverified ? "Not yet verified. " : ""}${c.meaning}</dd>`).join("");
+  $("agreement-sources").innerHTML = AGREEMENTS.map(a => `<dt>${a.name}</dt><dd>${a.note} ${a.sources.map(([name, url]) => `<a href="${url}">${name}</a>`).join(", ")}.</dd>`).join("");
   $("updated").textContent = `Last updated ${formatDate(countries.map(c => c.last_checked).sort().pop())}.`;
   if (safeLink(CORRECTIONS_URL)) { $("correct").href = CORRECTIONS_URL; $("correct").hidden = false; }
   offerCsv($("get-countries"), "african-ai-policies.csv", () => countryRows(countries));

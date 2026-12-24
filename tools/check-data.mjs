@@ -1,7 +1,7 @@
 // Checks the data before you publish. Run: npm run check
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
-import { CHECKS, CONVENTION, KINDS, LAWS, LEVELS, RESULTS, STATUSES } from "../js/config.js";
+import { AGREEMENTS, CHECKS, CONVENTION, FIGURES, KINDS, LAWS, LEVELS, RESULTS, STATUSES } from "../js/config.js";
 import { lastDay, resultOf, today } from "../js/dates.js";
 
 const isDate = text => /^\d{4}(-\d\d(-\d\d)?)?$/.test(text) && !Number.isNaN(Date.parse(text));
@@ -41,6 +41,10 @@ function checkContext({ countries, context }, report) {
     // A figure may be missing altogether, as it is where the World Bank publishes none.
     if (c.population !== null && !(c.population > 0 && c.population_year > 2000)) report(country, "no population or year");
     if (c.internet !== null && !(isShare(c.internet) && c.internet_year > 2000)) report(country, "no internet use or year");
+    for (const { id } of FIGURES) {
+      if (c[id] !== null && !(c[id] >= 0 && c[`${id}_year`] > 2000)) report(country, `bad figure or year for ${id}`);
+    }
+    for (const { id } of AGREEMENTS) if (typeof c[id] !== "boolean") report(country, `${id} must be true or false`);
     if (!LAWS[c.data_law]) report(country, `unknown data law status "${c.data_law}"`);
     if (c.data_law !== "none" && (!c.data_law_name || !isLink(c.data_law_url))) report(country, "a data law or bill needs a name and a link");
     if (!CONVENTION[c.malabo]) report(country, `unknown convention status "${c.malabo}"`);
