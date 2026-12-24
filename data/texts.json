@@ -1,0 +1,164 @@
+[
+ {
+  "id": "benin",
+  "country": "Benin",
+  "language": "French",
+  "kind": "Published policy",
+  "pages": 68,
+  "words": 15671,
+  "sha256": "ea8e6529ca961b02312a87444be45609545bf2827080957cfd266ef86f24bac1"
+ },
+ {
+  "id": "cote-d-ivoire",
+  "country": "Côte d'Ivoire",
+  "language": "French",
+  "kind": "Published policy",
+  "pages": 71,
+  "words": 14596,
+  "sha256": "9578f10b121a0c9ee9784a3d702f5e0e2bcf75479549812b3c429031d6bf597b"
+ },
+ {
+  "id": "egypt",
+  "country": "Egypt",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 52,
+  "words": 23599,
+  "sha256": "4e5739e811831c8da71e9a649f9709302939833e03fbbd026123455a441e2060"
+ },
+ {
+  "id": "ethiopia",
+  "country": "Ethiopia",
+  "language": "Amharic and English",
+  "kind": "Published policy",
+  "pages": 78,
+  "words": 15357,
+  "sha256": "c1b26449e2019c784b8e574faa36005c078a16e06b9eb507459af11a95ff9264"
+ },
+ {
+  "id": "ghana",
+  "country": "Ghana",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 84,
+  "words": 18884,
+  "sha256": "7c2856022e5c04ee3591b7a2f8b799f249137bc00115ce104fedf69c38dbae29"
+ },
+ {
+  "id": "kenya",
+  "country": "Kenya",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 91,
+  "words": 23875,
+  "sha256": "55e33e3ebf2c78bb8024bae1229fa7d557e32eeb81726021f5d163a637e3b145"
+ },
+ {
+  "id": "lesotho",
+  "country": "Lesotho",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 70,
+  "words": 13035,
+  "sha256": "a15ce458c0c16bee9e68f050c872b7406132586a800210b881c116fdf1648fad"
+ },
+ {
+  "id": "libya",
+  "country": "Libya",
+  "language": "Arabic",
+  "kind": "Published policy",
+  "pages": 50,
+  "words": 12624,
+  "sha256": "40c32222e7000a509d6e3f8538cb51f630b67fb90a1d331f7eb8b6f30c2b56c0"
+ },
+ {
+  "id": "mauritania",
+  "country": "Mauritania",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 63,
+  "words": 10349,
+  "sha256": "2af0f0af24407976a59f31451596156231f8c0c82e7f1470920f6e1bf8a44858"
+ },
+ {
+  "id": "mauritius",
+  "country": "Mauritius",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 74,
+  "words": 15054,
+  "sha256": "cb64dadffe0c835bf8e94eb0a1adc49f88efb30ac9858b6c0fba5bbc7a7b1915"
+ },
+ {
+  "id": "mozambique",
+  "country": "Mozambique",
+  "language": "Portuguese",
+  "kind": "Draft",
+  "pages": 133,
+  "words": 29525,
+  "sha256": "5fb59af0f55aea2fd5c680039123d1a4ac5b85678cc80e9862c0e3e5eb445754"
+ },
+ {
+  "id": "nigeria",
+  "country": "Nigeria",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 81,
+  "words": 21787,
+  "sha256": "9682e8bb00c8fad1e1c65ef44e4d56f15105160b229240866481bd50d7a3c623"
+ },
+ {
+  "id": "rwanda",
+  "country": "Rwanda",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 23,
+  "words": 4567,
+  "sha256": "7930abf6ada6af6cfac5402a4598b4909826364c3d4bf5b692f81fa4389251ca"
+ },
+ {
+  "id": "senegal",
+  "country": "Senegal",
+  "language": "French",
+  "kind": "Summary",
+  "pages": 20,
+  "words": 7394,
+  "sha256": "79db43f6abb9cd0640928c3768da667bd4b7429d5848f963d3b98c0a0a08e8fd"
+ },
+ {
+  "id": "south-africa",
+  "country": "South Africa",
+  "language": "English",
+  "kind": "Withdrawn draft",
+  "pages": 86,
+  "words": 21759,
+  "sha256": "b1c5ca6d4438ec602761526317bfd73fe75abe06f2aecc1bc15627d52807a70b"
+ },
+ {
+  "id": "tanzania",
+  "country": "Tanzania",
+  "language": "English",
+  "kind": "Draft",
+  "pages": 70,
+  "words": 19473,
+  "sha256": "111ecd47a429736f0e49472000fc2639804447860373087c60b334b62406aa09"
+ },
+ {
+  "id": "zambia",
+  "country": "Zambia",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 60,
+  "words": 12192,
+  "sha256": "d3ee7f96a937fc9d312aa6ef4fc0d9225c484c14c27a5417050ee8e87f519963"
+ },
+ {
+  "id": "zimbabwe",
+  "country": "Zimbabwe",
+  "language": "English",
+  "kind": "Published policy",
+  "pages": 73,
+  "words": 20536,
+  "sha256": "1b2cd69b0305e398eb0b3efbbe68d777c3bbc5d59be5b3d7d69f92d1b726f13c"
+ }
+]
