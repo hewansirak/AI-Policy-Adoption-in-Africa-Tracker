@@ -32,7 +32,8 @@ export const CHECKS = [
 export const LAWS = { law: "Law adopted", bill: "Bill or draft", none: "None found" };
 
 // The African Union's data protection convention. The keys must match "malabo" in data/context.json.
-export const CONVENTION = { ratified: "Ratified", signed: "Signed, not ratified", none: "Not signed" };
+export const CONVENTION = { ratified: "Ratified", signed: "Signed, not ratified", none: "Not on the list" };
+export const CONVENTION_LIST = "2026-02-02";
 
 const INTERNET = [
   { name: "80% or more", from: 80, colour: "--s1" },
@@ -87,7 +88,7 @@ const agreementLayer = a => ({ id: a.id, name: a.short, groups: [{ name: a.yes, 
 export const LAYERS = [
   { id: "status", name: "AI policy status", groups: STATUSES, of: c => c.status, note: "" },
   { id: "law", name: "Data protection law", groups: three(LAWS), of: c => LAWS[c.data_law], note: "Mostly from the list kept by Africa Data Protection, a non-profit, with newer laws and bills added in December 2026." },
-  { id: "convention", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. African Union list of 2 February 2026." },
+  { id: "convention", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. This is the African Union's list of 2 February 2026. Steps taken since then are not shown." },
   ...AGREEMENTS.map(agreementLayer),
   { id: "internet", name: "Internet use", groups: INTERNET, of: c => INTERNET.find(g => (c.internet === null ? -1 : Math.round(c.internet)) >= g.from)?.name, tell: c => (c.internet === null ? "No figure" : `${Math.round(c.internet)}% in ${c.internet_year}`), note: "Share of people who use the internet. World Bank, latest year for each country." },
   { id: "electricity", name: "Access to electricity", groups: ELECTRICITY, of: c => ELECTRICITY.find(g => (c.electricity === null ? -1 : Math.round(c.electricity)) >= g.from)?.name, tell: c => (c.electricity === null ? "No figure" : `${Math.round(c.electricity)}% in ${c.electricity_year}`), note: "Share of people with electricity. World Bank, latest year for each country." },

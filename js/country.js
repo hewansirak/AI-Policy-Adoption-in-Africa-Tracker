@@ -1,5 +1,5 @@
 // The panel with everything about one country. Its address is #country-name.
-import { AGREEMENTS, CHECKS, CONVENTION, FIGURES, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
+import { AGREEMENTS, CHECKS, CONVENTION, CONVENTION_LIST, FIGURES, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
 import { dueBy } from "./dates.js";
 import { citation, escapeHtml, formatDate, formatPeople, linkify, pageLink, safeLink, slugify } from "./format.js";
 import { resultText } from "./commitments.js";
@@ -17,7 +17,7 @@ function rules(c) {
   const law = name ? (link ? `<a href="${link}">${name}</a>` : name) : LAWS[c.data_law];
   return `<dl class="facts">
     ${fact("Data protection law", `${law}${c.data_law_authority ? `<br><span class="soft">${escapeHtml(c.data_law_authority)}</span>` : ""}`)}
-    ${fact("African Union data convention", `${CONVENTION[c.malabo]}${c.malabo_date ? inYear(formatDate(c.malabo_date)) : ""}`)}
+    ${fact("African Union data convention", `${CONVENTION[c.malabo]}${c.malabo_date ? inYear(formatDate(c.malabo_date)) : ""}<br><span class="soft">African Union list of ${formatDate(CONVENTION_LIST)}</span>`)}
     ${AGREEMENTS.map(a => fact(a.name, c[a.id] ? a.yes : a.no)).join("")}
   </dl>`;
 }
