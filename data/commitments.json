@@ -33,8 +33,8 @@
   "country": "Zambia",
   "topic": "incharge",
   "commitment": "Form the National AI Council",
-  "due": "2025-03-02",
-  "due_text": "First 100 days after the launch on 22 November 2024",
+  "due": "2025-03-01",
+  "due_text": "First 100 days after the launch on 21 November 2024",
   "page": 45,
   "quote": [
    "Form the National AI Council",
@@ -59,7 +59,7 @@
   "country": "Zambia",
   "topic": "law",
   "commitment": "Finish and adopt a National AI Policy",
-  "due": "2025-11-22",
+  "due": "2025-11-21",
   "due_text": "First year",
   "page": 46,
   "quote": [
@@ -81,7 +81,7 @@
   "country": "Zambia",
   "topic": "skills",
   "commitment": "Start specialised AI degrees, with scholarships",
-  "due": "2026-11-22",
+  "due": "2026-11-21",
   "due_text": "Second year",
   "page": 47,
   "quote": [
@@ -198,8 +198,8 @@
   "country": "Zimbabwe",
   "topic": "incharge",
   "commitment": "Appoint the National AI Council and hold its first meeting",
-  "due": "2026-06-22",
-  "due_text": "First 100 days after the launch on 14 March 2026",
+  "due": "2026-06-21",
+  "due_text": "First 100 days after the launch on 13 March 2026",
   "page": 46,
   "quote": [
    "Official appointment and first inaugural meeting of the National AI Council (NAIC)."
@@ -223,7 +223,7 @@
   "country": "Zimbabwe",
   "topic": "research",
   "commitment": "Launch the AI Grand Challenge, a national contest",
-  "due": "2026-06-22",
+  "due": "2026-06-21",
   "due_text": "First 100 days",
   "page": 46,
   "quote": [
@@ -244,7 +244,7 @@
   "country": "Zimbabwe",
   "topic": "skills",
   "commitment": "Sign agreements with two universities to become AI centres of excellence",
-  "due": "2026-06-22",
+  "due": "2026-06-21",
   "due_text": "First 100 days",
   "page": 46,
   "quote": [
@@ -265,7 +265,7 @@
   "country": "Zimbabwe",
   "topic": "incharge",
   "commitment": "Launch five flagship AI projects",
-  "due": "2027-09-14",
+  "due": "2027-09-13",
   "due_text": "First 18 months",
   "page": 42,
   "quote": [

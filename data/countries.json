@@ -338,7 +338,7 @@
   "key_date": "2026-04-24",
   "event": "Launched by the President.",
   "policy_text_url": "https://moc.gov.gh/documents/9/National-Artificial-Intelligence-Strategy.pdf",
-  "source_url": "https://moc.gov.gh/2026/04/24/ghana-launches-national-ai-strategy-to-drive-digital-transformation-and-economic-growth/",
+  "source_url": "https://moc.gov.gh/news-notices/ghana-launches-national-ai-strategy-to-drive-digital-transformation-and-economic-growth/",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
   "notes": "The text is dated December 2025, before the launch.",
@@ -800,13 +800,13 @@
   "status": "Published",
   "title": "National Artificial Intelligence Strategy",
   "years": "2024-2026",
-  "key_date": "2024-11-22",
+  "key_date": "2024-11-21",
   "event": "Launched by the technology minister.",
   "policy_text_url": "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobje3ol-Zambia-Ai-Strategy-Book-option-2.pdf",
-  "source_url": "https://www.mots.gov.zm/wp-content/uploads/2025/02/Zambia-Ai-Strategy-Book-option-2.pdf",
+  "source_url": "https://efficacynews.africa/2024/11/22/zambia-unveils-ai-strategy-to-drive-economic-transformation-and-job-creation/",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The cover says 2024 to 2026 but the page headers say 2025 to 2027. The launch date comes from Lawyers Hub. The policy link opens the copy kept by OECD.AI. A UNESCO readiness report validated on 15 December 2026 is meant to guide the next strategy (https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy).",
+  "notes": "The cover says 2024 to 2026 but the page headers say 2025 to 2027. The policy link opens the copy kept by OECD.AI. A UNESCO readiness report validated on 15 December 2026 is meant to guide the next strategy (https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy).",
   "last_checked": "2026-12-23"
  },
  {
@@ -815,13 +815,13 @@
   "status": "Published",
   "title": "Zimbabwe National Artificial Intelligence Strategy",
   "years": "2026-2030",
-  "key_date": "2026-03-14",
-  "event": "Launched by the ICT minister.",
+  "key_date": "2026-03-13",
+  "event": "Launched by the President at the New Parliament Building.",
   "policy_text_url": "https://www.veritaszim.net/sites/veritas_d/files/Zimbabwe%20National%20Artificial%20Intelligence%20Strategy.pdf",
-  "source_url": "https://www.veritaszim.net/sites/veritas_d/files/Zimbabwe%20National%20Artificial%20Intelligence%20Strategy.pdf",
+  "source_url": "https://zimbabwe.un.org/en/311859-zimbabwe-unveils-2026%E2%80%932030-ai-strategy-advance-inclusive-digital-transformation",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The launch date comes from Lawyers Hub. The copy is hosted by Veritas, not the ministry. Cabinet approved a separate National AI Charter on 17 November 2026 (https://www.heraldonline.co.zw/towards-human-centric-transparent-ethical-deployment-of-ai/). The members of a National Digital Regulatory Committee were named in December 2026 (https://www.heraldonline.co.zw/new-digital-regulatory-committee-to-guide-zimbabwes-ai-development/).",
+  "notes": "The copy is hosted by Veritas, not the ministry. Cabinet approved a separate National AI Charter on 17 November 2026 (https://www.heraldonline.co.zw/towards-human-centric-transparent-ethical-deployment-of-ai/). The members of a National Digital Regulatory Committee were named in December 2026 (https://www.heraldonline.co.zw/new-digital-regulatory-committee-to-guide-zimbabwes-ai-development/).",
   "last_checked": "2026-12-23"
  }
 ]
