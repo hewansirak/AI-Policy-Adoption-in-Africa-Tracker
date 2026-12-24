@@ -12,7 +12,7 @@ const FILE = new URL("../data/link-status.json", import.meta.url);
 const TIMEOUT = 30_000, AT_ONCE = 6;
 
 /** Every link in the data, with the country it belongs to. A link that is used twice is opened once. */
-export function collectLinks({ countries, context, changes, topics, commitments }) {
+export function collectLinks({ countries, context, changes, topics, commitments, "ai-laws": laws }) {
   const links = new Map();
   const add = (url, country, policy = false) => { if (url && !links.get(url)?.policy) links.set(url, { country, policy }); };
   for (const c of countries) {
@@ -24,6 +24,7 @@ export function collectLinks({ countries, context, changes, topics, commitments 
   for (const c of changes) add(c.source_url, c.country);
   for (const [name, policy] of Object.entries(topics.policies)) for (const entry of Object.values(policy.entries)) add(entry.reported?.url, name);
   for (const c of commitments) for (const e of c.evidence || []) add(e.url, c.country);
+  for (const l of laws) for (const s of l.sources) add(s.url, l.country);
   return links;
 }
 

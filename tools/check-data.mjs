@@ -1,7 +1,7 @@
 // Checks the data before you publish. Run: npm run check
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
-import { AGREEMENTS, CHECKS, CONVENTION, FIGURES, KINDS, LAWS, LEVELS, RESULTS, STATUSES } from "../js/config.js";
+import { AGREEMENTS, AI_LAWS, CHECKS, CONVENTION, FIGURES, KINDS, LAWS, LEVELS, RESULTS, STATUSES } from "../js/config.js";
 import { lastDay, resultOf, today } from "../js/dates.js";
 
 const isDate = text => /^\d{4}(-\d\d(-\d\d)?)?$/.test(text) && !Number.isNaN(Date.parse(text));
@@ -99,6 +99,17 @@ function checkCommitments({ commitments, topics, texts }, report) {
   }
 }
 
+function checkAiLaws({ countries, "ai-laws": laws }, report) {
+  for (const l of laws) {
+    const bad = text => report(l.country, `AI bill or law "${l.name}" ${text}`);
+    if (!countries.some(c => c.country === l.country)) bad("is for an unknown country");
+    if (!AI_LAWS[l.stage] || l.stage === "none") bad(`has an unknown stage "${l.stage}"`);
+    if (!l.name || !l.text) bad("needs a name and what was found");
+    if (!isDate(l.date) || !isFullDate(l.last_checked) || l.date > l.last_checked) bad("needs a date that is not after the last check");
+    if (!l.sources?.length || l.sources.some(s => !s.title || !isLink(s.url))) bad("needs a source with a title and link");
+  }
+}
+
 /** Returns a list of problems. An empty list means the data is fine. */
 export function findProblems(data) {
   const problems = [], report = (where, text) => problems.push(`${where}: ${text}`);
@@ -107,6 +118,7 @@ export function findProblems(data) {
   checkTexts(data, report);
   checkTopics(data, report);
   checkCommitments(data, report);
+  checkAiLaws(data, report);
   return problems;
 }
 
@@ -115,14 +127,14 @@ export const toCheckAgain = ({ commitments }, day = today()) => commitments.filt
 
 export function readData() {
   const read = name => JSON.parse(fs.readFileSync(new URL(`../data/${name}.json`, import.meta.url), "utf8"));
-  const names = ["countries", "shapes", "context", "changes", "topics", "commitments"];
+  const names = ["countries", "shapes", "context", "changes", "topics", "commitments", "ai-laws"];
   const texts = read("texts").map(t => ({ ...t, content: read(`text/${t.id}`) }));
   return { ...Object.fromEntries(names.map(name => [name, read(name)])), texts };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const data = readData(), problems = findProblems(data), again = toCheckAgain(data);
-  console.log(problems.length ? problems.join("\n") : `All ${data.countries.length} countries, ${data.commitments.length} commitments and ${data.texts.length} texts pass.`);
+  console.log(problems.length ? problems.join("\n") : `All ${data.countries.length} countries, ${data.commitments.length} commitments, ${data["ai-laws"].length} AI bills and laws and ${data.texts.length} texts pass.`);
   if (again.length) console.log(`\nNow due, please check again:\n${again.map(c => `- ${c.country}: ${c.commitment} (${c.due})`).join("\n")}`);
   process.exitCode = problems.length ? 1 : 0;
 }
