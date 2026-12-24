@@ -39,8 +39,8 @@ before(async () => {
 after(async () => { await browser?.close(); server?.close(); });
 
 test("the first screen matches the data", async () => {
-  assert.equal(await page.textContent("#headline"), `${published.length} of 54 African countries have published a national AI policy`);
-  assert.equal(await page.locator("#map .country").count(), 54);
+  assert.equal(await page.textContent("#headline"), `${published.length} of 55 African countries have published a national AI policy`);
+  assert.equal(await page.locator("#map .country").count(), 55);
   assert.equal(await page.locator("#findings > li").count(), 4);
   assert.equal(await page.locator("#years button").count(), published.length);
   await page.click("#more-changes");
@@ -65,7 +65,7 @@ test("the map legend also filters the list", async () => {
   assert.equal(await page.textContent("#rows button"), "South Africa");
   await page.click("#reset");
   assert.equal(await page.locator("#map .faded").count(), 0);
-  assert.equal(await count(), "All 54 countries");
+  assert.equal(await count(), "All 55 countries");
 });
 
 test("the map can show other facts", async () => {
@@ -74,22 +74,22 @@ test("the map can show other facts", async () => {
   assert.equal(await page.locator('#map [data-country="kenya"].country').getAttribute("aria-label"), "Kenya: Law adopted");
   const shown = await page.locator("#keys button").evaluateAll(list => Object.fromEntries(list.map(b => [b.dataset.group, Number(b.querySelector("b").textContent)])));
   assert.equal(shown["Law adopted"], context.filter(c => c.data_law === "law").length);
-  assert.equal(Object.values(shown).reduce((a, b) => a + b), 54);
+  assert.equal(Object.values(shown).reduce((a, b) => a + b), 55);
   await page.selectOption("#layer", "status");
 });
 
 test("the list can be searched and shown in full", async () => {
   await go("countries");
   await page.fill("#query", "swaziland");
-  assert.equal(await count(), "1 of 54 countries");
+  assert.equal(await count(), "1 of 55 countries");
   await page.fill("#query", "zzzz");
   assert.ok(await page.isVisible("#none"));
   await page.click("#reset");
   await page.selectOption("#group", "law:None found");
-  assert.equal(await count(), `${context.filter(c => c.data_law === "none").length} of 54 countries`);
+  assert.equal(await count(), `${context.filter(c => c.data_law === "none").length} of 55 countries`);
   await page.click("#reset");
   await page.click("#more");
-  assert.equal(await page.locator("#rows tr").count(), 54);
+  assert.equal(await page.locator("#rows tr").count(), 55);
 });
 
 test("every country opens from its own address", async () => {
@@ -108,16 +108,6 @@ test("closing a country goes back to the view behind it", async () => {
   await openPanel("Kenya");
   await page.click("#close");
   await page.waitForFunction(() => location.hash === "#topics-health" && document.activeElement.dataset.country === "kenya");
-});
-
-test("Western Sahara opens from the map and the list without being counted", async () => {
-  await page.goto(`${url}#western-sahara`);
-  await page.waitForSelector("#country[open]");
-  assert.equal(await page.textContent("#country-name"), "Western Sahara");
-  assert.match(await page.textContent("#country"), /No AI policy or strategy was found/);
-  await page.click("#close");
-  assert.equal(await page.locator("#map .territory").count(), 1);
-  assert.equal(await page.locator("#map .country").count(), 54);
 });
 
 test("the map works with the keyboard and the menu", async () => {
@@ -226,7 +216,7 @@ test("compare follows its address", async () => {
 
 test("the downloads have every record and keep accents", async () => {
   await go("method");
-  const files = { "get-countries": 54, "get-topics": policies.length * topics.topics.length, "get-commitments": commitments.length };
+  const files = { "get-countries": 55, "get-topics": policies.length * topics.topics.length, "get-commitments": commitments.length };
   for (const [id, rows] of Object.entries(files)) {
     const [download] = await Promise.all([page.waitForEvent("download"), page.click(`#${id}`)]);
     const text = await fs.readFile(await download.path(), "utf8");
@@ -257,7 +247,7 @@ test("the page still works when the extra files are missing", async () => {
   await basic.waitForSelector("#country[open]");
   await basic.keyboard.press("Escape");
   assert.deepEqual(await basic.locator("nav .scroll a:visible").allTextContents(), ["Overview", "Countries", "Compare", "Method"]);
-  assert.equal(await basic.locator("#map .country").count(), 54);
+  assert.equal(await basic.locator("#map .country").count(), 55);
   await basic.close();
 });
 

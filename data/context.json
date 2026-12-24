@@ -520,6 +520,19 @@
   "malabo_date": "2019-11-14"
  },
  {
+  "country": "Sahrawi Republic",
+  "population": null,
+  "population_year": null,
+  "internet": null,
+  "internet_year": null,
+  "data_law": "none",
+  "data_law_name": "",
+  "data_law_authority": "",
+  "data_law_url": "https://dataprotection.africa/sahrawi-arab-democratic-republic/",
+  "malabo": "none",
+  "malabo_date": ""
+ },
+ {
   "country": "São Tomé and Príncipe",
   "population": 240254,
   "population_year": 2025,

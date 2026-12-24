@@ -11,7 +11,7 @@ const isShare = number => number >= 0 && number <= 100;
 
 function checkCountries({ countries, shapes, changes = [] }, report) {
   const names = countries.map(c => c.country);
-  if (countries.length !== 54) report("Countries", `expected 54, found ${countries.length}`);
+  if (countries.length !== 55) report("Countries", `expected 55, found ${countries.length}`);
   if (new Set(names).size !== names.length) report("Countries", "one appears twice");
 
   for (const c of countries) {
@@ -38,8 +38,9 @@ function checkContext({ countries, context }, report) {
   for (const { country } of countries) {
     const c = context.find(x => x.country === country);
     if (!c) { report(country, "no figures in context.json"); continue; }
-    if (!(c.population > 0) || !(c.population_year > 2000)) report(country, "no population or year");
-    if (!isShare(c.internet) || !(c.internet_year > 2000)) report(country, "no internet use or year");
+    // A figure may be missing altogether, as it is where the World Bank publishes none.
+    if (c.population !== null && !(c.population > 0 && c.population_year > 2000)) report(country, "no population or year");
+    if (c.internet !== null && !(isShare(c.internet) && c.internet_year > 2000)) report(country, "no internet use or year");
     if (!LAWS[c.data_law]) report(country, `unknown data law status "${c.data_law}"`);
     if (c.data_law !== "none" && (!c.data_law_name || !isLink(c.data_law_url))) report(country, "a data law or bill needs a name and a link");
     if (!CONVENTION[c.malabo]) report(country, `unknown convention status "${c.malabo}"`);

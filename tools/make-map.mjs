@@ -8,8 +8,8 @@ import { merge } from "topojson-client";
 import { presimplify, quantile, simplify } from "topojson-simplify";
 
 const read = path => JSON.parse(fs.readFileSync(new URL(path, import.meta.url), "utf8"));
-const SIZE = 640, MARGIN = 8, WESTERN_SAHARA = "Western Sahara";
-const names = [...read("../data/countries.json").map(c => c.country), WESTERN_SAHARA];
+const SIZE = 640, MARGIN = 8, WESTERN_SAHARA = "Sahrawi Republic";
+const names = read("../data/countries.json").map(c => c.country);
 
 // Names in Natural Earth that differ from the ones used here.
 const RENAME = {

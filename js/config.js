@@ -40,6 +40,7 @@ const INTERNET = [
   { name: "40 to 59%", from: 40, colour: "--s3" },
   { name: "20 to 39%", from: 20, colour: "--s4" },
   { name: "Under 20%", from: 0, colour: "--s6" },
+  { name: "No figure", from: -1, colour: "--s5" },
 ];
 
 const three = names => Object.values(names).map((name, i) => ({ name, colour: ["--s1", "--s3", "--s6"][i] }));
@@ -48,7 +49,7 @@ const three = names => Object.values(names).map((name, i) => ({ name, colour: ["
 export const LAYERS = [
   { id: "status", name: "AI policy status", groups: STATUSES, of: c => c.status, note: "" },
   { id: "law", name: "Data protection law", groups: three(LAWS), of: c => LAWS[c.data_law], note: "Mostly from the list kept by Africa Data Protection, a non-profit, with newer laws and bills added in December 2026." },
-  { id: "internet", name: "Internet use", groups: INTERNET, of: c => INTERNET.find(g => Math.round(c.internet) >= g.from)?.name, tell: c => `${Math.round(c.internet)}% in ${c.internet_year}`, note: "Share of people who use the internet. World Bank, latest year for each country." },
+  { id: "internet", name: "Internet use", groups: INTERNET, of: c => INTERNET.find(g => (c.internet === null ? -1 : Math.round(c.internet)) >= g.from)?.name, tell: c => (c.internet === null ? "No figure" : `${Math.round(c.internet)}% in ${c.internet_year}`), note: "Share of people who use the internet. World Bank, latest year for each country." },
   { id: "convention", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. African Union list of 8 July 2024." },
 ];
 
@@ -100,6 +101,7 @@ export const ALIASES = {
   "Mauritius": "Maurice",
   "Morocco": "Maroc",
   "Mozambique": "Moçambique",
+  "Sahrawi Republic": "Western Sahara SADR Sahrawi Arab Democratic Republic",
   "Senegal": "Sénégal",
   "South Africa": "RSA",
   "Tunisia": "Tunisie",

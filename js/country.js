@@ -3,7 +3,6 @@ import { CHECKS, CONVENTION, KINDS, LAWS, LEVELS, SITE_URL } from "./config.js";
 import { dueBy } from "./dates.js";
 import { citation, escapeHtml, formatDate, formatPeople, linkify, pageLink, safeLink, slugify } from "./format.js";
 import { resultText } from "./commitments.js";
-import { TERRITORY } from "./territory.js";
 import { $, copy, documentTitle, isUnverified, originalWords, statusChip, topicEntry } from "./ui.js";
 
 const part = (heading, body) => (body ? `<div><h3>${heading}</h3><p>${body}</p></div>` : "");
@@ -13,8 +12,8 @@ function facts(c) {
   const name = escapeHtml(c.data_law_name), link = safeLink(c.data_law_url);
   const law = name ? (link ? `<a href="${link}">${name}</a>` : name) : LAWS[c.data_law];
   return `<dl class="facts">
-    <div><dt>Population</dt><dd>${formatPeople(c.population)} <span class="soft">(${c.population_year})</span></dd></div>
-    <div><dt>Internet use</dt><dd>${Math.round(c.internet)}% of people <span class="soft">(${c.internet_year})</span></dd></div>
+    <div><dt>Population</dt><dd>${c.population ? `${formatPeople(c.population)} <span class="soft">(${c.population_year})</span>` : "No figure"}</dd></div>
+    <div><dt>Internet use</dt><dd>${c.internet === null ? "No figure" : `${Math.round(c.internet)}% of people <span class="soft">(${c.internet_year})</span>`}</dd></div>
     <div><dt>Data protection law</dt><dd>${law}${c.data_law_authority ? `<br><span class="soft">${escapeHtml(c.data_law_authority)}</span>` : ""}</dd></div>
     <div><dt>African Union data convention</dt><dd>${CONVENTION[c.malabo]}${c.malabo_date ? ` <span class="soft">(${formatDate(c.malabo_date)})</span>` : ""}</dd></div>
   </dl>`;
@@ -43,23 +42,7 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
   const dialog = $("country");
   let opener = null, shown = "";
 
-  const present = () => {
-    $("close").onclick = () => dialog.close();
-    if (!dialog.open) dialog.showModal();
-    dialog.scrollTop = 0;
-  };
-
-  const openTerritory = () => {
-    shown = TERRITORY.slug;
-    dialog.innerHTML = `
-      <div class="dialog-head"><div><h2 id="country-name">${TERRITORY.name}</h2></div><button class="button" id="close">Close</button></div>
-      <div class="dialog-body">${TERRITORY.parts.map(([heading, body]) => part(heading, body)).join("")}</div>`;
-    present();
-    return TERRITORY.name;
-  };
-
   const open = slug => {
-    if (slug === TERRITORY.slug) return openTerritory();
     const country = countries.find(c => slugify(c.country) === slug);
     const text = safeLink(country.policy_text_url), source = safeLink(country.source_url);
     const kind = KINDS[country.text?.kind];
@@ -80,9 +63,11 @@ export function setUpCountryPanel(countries, { topics, commitments, day, onClose
         ${coverage(country, topics)}
         <div class="links"><button class="button" id="cite">Copy citation</button><a href="#compare-${slug}">Compare with others</a></div>
       </div>`;
-    present();
+    $("close").onclick = () => dialog.close();
     $("cite").onclick = event => copy(event.currentTarget, citation(country, SITE_URL), "Citation copied");
     if (country.text) $("search-this").onclick = () => onSearch(slug);
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
     return country.country;
   };
 

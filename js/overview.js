@@ -5,7 +5,6 @@ import { dueBy } from "./dates.js";
 import { escapeHtml, formatDate, plural, safeLink, slugify } from "./format.js";
 import { colourMap, drawMap, setUpTooltip } from "./map.js";
 import { $, addOptions, countryButton, mark, swatch } from "./ui.js";
-import { TERRITORY } from "./territory.js";
 
 const FIRST_CHANGES = 6, NEXT = 6;
 
@@ -16,7 +15,7 @@ export function setUpOverview({ countries, shapes, changes, topics, commitments,
   let layer = layers[0], picked = "";
 
   $("headline").textContent = `${countries.filter(c => c.status === "Published").length} of ${countries.length} African countries have published a national AI policy`;
-  addOptions("jump", [...countries.map(c => c.country), TERRITORY.name].sort((a, b) => a.localeCompare(b, "en")).map(name => ({ value: slugify(name), name })));
+  addOptions("jump", countries.map(c => c.country).sort((a, b) => a.localeCompare(b, "en")).map(name => ({ value: slugify(name), name })));
   addOptions("layer", layers.map(l => ({ value: l.id, name: l.name })));
   $("layer").parentElement.hidden = layers.length < 2;
   drawMap(shapes, countries);

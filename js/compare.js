@@ -19,8 +19,8 @@ const ROWS = [
   ["Good to know", c => linkify(c.notes) || soft("Nothing to add")],
 ];
 const CONTEXT = [
-  ["Population", c => `${formatPeople(c.population)} in ${c.population_year}`],
-  ["Internet use", c => `${Math.round(c.internet)}% of people in ${c.internet_year}`],
+  ["Population", c => (c.population ? `${formatPeople(c.population)} in ${c.population_year}` : soft("No figure"))],
+  ["Internet use", c => (c.internet === null ? soft("No figure") : `${Math.round(c.internet)}% of people in ${c.internet_year}`)],
   ["Data protection law", c => `${LAWS[c.data_law]}${c.data_law_name ? `<br>${soft(escapeHtml(c.data_law_name))}` : ""}`],
   ["African Union data convention", c => CONVENTION[c.malabo]],
 ];

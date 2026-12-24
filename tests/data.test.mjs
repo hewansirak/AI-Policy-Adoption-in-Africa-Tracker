@@ -50,7 +50,7 @@ test("search ignores accents and knows other names", () => {
 });
 
 test("filters work alone and together", () => {
-  assert.equal(find({}).length, 54);
+  assert.equal(find({}).length, 55);
   assert.equal(find({ group: "status:Published" }).length, countries.filter(c => c.status === "Published").length);
   assert.equal(find({ group: "law:Law adopted" }).length, countries.filter(c => c.data_law === "law").length);
   assert.ok(find({ group: "status:Published", region: "East" }).includes("Kenya"));
@@ -94,7 +94,7 @@ test("the key findings add up", () => {
   const [reach, topic, commitments, laws] = findings({ ...data, countries }, "2026-12-24");
   const share = published.reduce((n, c) => n + c.population, 0) / countries.reduce((n, c) => n + c.population, 0);
   assert.match(reach.title, new RegExp(`^${Math.round(share * 100)}% of Africans`));
-  assert.equal(reach.marks.length, 54);
+  assert.equal(reach.marks.length, 55);
   assert.equal(topic.marks.length, Object.keys(data.topics.policies).length);
   assert.equal(commitments.marks.length, data.commitments.length);
   assert.match(commitments.title, /^2030 is the year to watch/);
@@ -144,7 +144,7 @@ test("dates, numbers, lists, citations and CSV read well", () => {
   assert.equal(listWords(["a", "b", "c"]), "a, b and c");
   assert.equal(listWords(["data and privacy", "law", "jobs"]), "data and privacy, law, and jobs");
   assert.equal(slugify("São Tomé and Príncipe"), "sao-tome-and-principe");
-  assert.equal(new Set(countries.map(c => slugify(c.country))).size, 54);
+  assert.equal(new Set(countries.map(c => slugify(c.country))).size, 55);
   assert.equal(citation({ country: "Kenya", status: "Published", last_checked: "2026-12-23" }, "https://a.org/"), `"Kenya." African AI policy tracker. Status: Published. Last checked 23 December 2026. https://a.org/#kenya`);
   assert.equal(toCsv([{ a: 'say "hi"', b: "x,y" }]), 'a,b\n"say ""hi""","x,y"');
 });
