@@ -1,0 +1,784 @@
+[
+ {
+  "id": "rwanda-office",
+  "country": "Rwanda",
+  "topic": "incharge",
+  "commitment": "Set up a Responsible AI Office in the ICT ministry",
+  "due": "2024-04",
+  "due_text": "First year of the policy, approved in April 2023",
+  "page": 9,
+  "quote": [
+   "establish a Responsible AI Office (RAI Office) during the first year of this policy, housed within MINICT."
+  ],
+  "result": "partly",
+  "found": "Cabinet approved a National Artificial Intelligence Agency on 8 June 2026, and its leaders were named in October 2026. Lawyers Hub says an office was set up in the ministry before that, without a date.",
+  "evidence": [
+   {
+    "title": "The New Times, 8 June 2026",
+    "url": "https://www.newtimes.co.rw/article/36357/news/technology/govt-to-set-up-national-artificial-intelligence-agency/amp"
+   },
+   {
+    "title": "AllAfrica, 28 October 2026",
+    "url": "https://allafrica.com/stories/202610280327.html"
+   },
+   {
+    "title": "Lawyers Hub: Rwanda",
+    "url": "https://www.aipolicy.africa/country-profiles/rwanda"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zambia-council",
+  "country": "Zambia",
+  "topic": "incharge",
+  "commitment": "Form the National AI Council",
+  "due": "2025-03-02",
+  "due_text": "First 100 days after the launch on 22 November 2024",
+  "page": 45,
+  "quote": [
+   "Form the National AI Council",
+   "Council members appointed"
+  ],
+  "result": "norecord",
+  "found": "In December 2026, Ecofin Agency described the council as still to be set up, citing a review from November.",
+  "evidence": [
+   {
+    "title": "Ecofin Agency, 16 December 2026",
+    "url": "https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy"
+   },
+   {
+    "title": "Levellers: Zambia, 21 December 2026",
+    "url": "https://www.levellers.ai/what-is/ai-regulation-zambia"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zambia-policy",
+  "country": "Zambia",
+  "topic": "law",
+  "commitment": "Finish and adopt a National AI Policy",
+  "due": "2025-11-22",
+  "due_text": "First year",
+  "page": 46,
+  "quote": [
+   "Finalize and Enact National AI Policy",
+   "Officially adopted National AI Policy"
+  ],
+  "result": "norecord",
+  "found": "A UNESCO readiness report approved in December 2026 is meant to guide the next strategy.",
+  "evidence": [
+   {
+    "title": "Ecofin Agency, 16 December 2026",
+    "url": "https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zambia-degrees",
+  "country": "Zambia",
+  "topic": "skills",
+  "commitment": "Start specialised AI degrees, with scholarships",
+  "due": "2026-11-22",
+  "due_text": "Second year",
+  "page": 47,
+  "quote": [
+   "Introduce specialized AI degree programs",
+   "Offer scholarships and incentives"
+  ],
+  "result": "partly",
+  "found": "The Zambia University College of Technology announced a degree in data science and AI in August 2026. Nothing was found online about the scholarships.",
+  "evidence": [
+   {
+    "title": "Zambia University College of Technology, 25 August 2026",
+    "url": "https://zut.ac.zm/news-story/bachelor-of-science-in-data-science-and-artificial-intelligence"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "libya-data-law",
+  "country": "Libya",
+  "topic": "data",
+  "commitment": "Issue a data protection and privacy law",
+  "due": "2026",
+  "due_text": "By 2026",
+  "page": 14,
+  "quote": [
+   "إصدار وتحديث قانون حماية البيانات والخصوصية بحلول 2026"
+  ],
+  "result": "notdue",
+  "found": "A House committee began discussing a data protection chapter in November 2026.",
+  "evidence": [
+   {
+    "title": "Data Landscapers: data protection news",
+    "url": "https://corpus.data-landscapers.io/topics/gov-protect/gov-protect-monthly.html"
+   },
+   {
+    "title": "Levellers: Libya, 22 December 2026",
+    "url": "https://www.levellers.ai/what-is/ai-regulation-libya"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "libya-sandbox",
+  "country": "Libya",
+  "topic": "law",
+  "commitment": "Open a sandbox to test AI in finance",
+  "due": "2027",
+  "due_text": "2027",
+  "page": 21,
+  "quote": [
+   "إطلاق الحاضنة التنظيمية"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "libya-academy",
+  "country": "Libya",
+  "topic": "skills",
+  "commitment": "Open a national AI academy",
+  "due": "2028",
+  "due_text": "2028",
+  "page": 19,
+  "quote": [
+   "إطلاق أكاديمية وطنية للذكاء الاصطناعي"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "libya-staff",
+  "country": "Libya",
+  "topic": "skills",
+  "commitment": "Train 10,000 government staff in digital skills",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 19,
+  "quote": [
+   "تدريب 10,000 موظف حكومي في المهارات الرقمية بحلول 2030."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "libya-startups",
+  "country": "Libya",
+  "topic": "research",
+  "commitment": "Help set up 100 AI start-ups",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 10,
+  "quote": [
+   "تأسيس 100 شركة ناشئة وطنية متخصصة في الذكاء الاصطناعي"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "libya-government",
+  "country": "Libya",
+  "topic": "computing",
+  "commitment": "Have 80% of government bodies use AI in their own work",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 10,
+  "quote": [
+   "الوصول إلى 80% من الجهات الحكومية التي تستخدم تكنولوجيا الذكاء الاصطناعي في عملياتها الداخلية."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-council",
+  "country": "Zimbabwe",
+  "topic": "incharge",
+  "commitment": "Appoint the National AI Council and hold its first meeting",
+  "due": "2026-06-22",
+  "due_text": "First 100 days after the launch on 14 March 2026",
+  "page": 46,
+  "quote": [
+   "Official appointment and first inaugural meeting of the National AI Council (NAIC)."
+  ],
+  "result": "norecord",
+  "found": "Another body in the strategy, the National Digital Regulatory Committee, got its 12 members in December 2026.",
+  "evidence": [
+   {
+    "title": "Business Times, 11 June 2026",
+    "url": "https://businesstimes.co.zw/strategy-without-statute-a-reading-of-zimbabwes-national-ai-strategy/"
+   },
+   {
+    "title": "The Herald, 16 December 2026",
+    "url": "https://www.heraldonline.co.zw/new-digital-regulatory-committee-to-guide-zimbabwes-ai-development/"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-challenge",
+  "country": "Zimbabwe",
+  "topic": "research",
+  "commitment": "Launch the AI Grand Challenge, a national contest",
+  "due": "2026-06-22",
+  "due_text": "First 100 days",
+  "page": 46,
+  "quote": [
+   "Official launch of The Zimbabwean AI Grand Challenge (Year 1: Food Security)."
+  ],
+  "result": "done",
+  "found": "The government launched the AI Grand Challenge in Harare. It was reported on 4 June 2026.",
+  "evidence": [
+   {
+    "title": "TechAfrica News, 4 June 2026",
+    "url": "https://techafricanews.com/2026/06/04/zimbabwe-launches-national-ai-strategy-and-grand-challenge-to-drive-innovation/"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-universities",
+  "country": "Zimbabwe",
+  "topic": "skills",
+  "commitment": "Sign agreements with two universities to become AI centres of excellence",
+  "due": "2026-06-22",
+  "due_text": "First 100 days",
+  "page": 46,
+  "quote": [
+   "Memorandum of Understanding (MOU) signed with at least two leading national universities to become inaugural AI Centres of Excellence."
+  ],
+  "result": "partly",
+  "found": "The Zimbabwe Artificial Intelligence Institute opened on 9 December 2026 as a national centre of excellence. Agreements with two universities were not found online.",
+  "evidence": [
+   {
+    "title": "Ecofin Agency, 10 December 2026",
+    "url": "https://www.ecofinagency.com/news-digital/1012-61708-zimbabwe-launches-national-ai-institute-to-reduce-reliance-on-foreign-technology"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-flagships",
+  "country": "Zimbabwe",
+  "topic": "incharge",
+  "commitment": "Launch five flagship AI projects",
+  "due": "2027-09-14",
+  "due_text": "First 18 months",
+  "page": 42,
+  "quote": [
+   "Zimbabwe will launch five bold, interconnected flagship initiatives within the first 18 months of this strategy’s adoption."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-act",
+  "country": "Zimbabwe",
+  "topic": "law",
+  "commitment": "Write a National AI Act and revise the Data Protection Act",
+  "due": "2027",
+  "due_text": "2025 to 2027",
+  "page": 33,
+  "quote": [
+   "Foundation Building (2025-2027)",
+   "developing the National AI Act and revising the Data Protection Act."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-teachers",
+  "country": "Zimbabwe",
+  "topic": "skills",
+  "commitment": "Train the first 1,000 master AI teachers",
+  "due": "2027",
+  "due_text": "By the end of 2027",
+  "page": 47,
+  "quote": [
+   "has trained its first cohort of 1,000 Master AI Teachers."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-centres",
+  "country": "Zimbabwe",
+  "topic": "research",
+  "commitment": "Set up two national AI centres of excellence",
+  "due": "2028",
+  "due_text": "By 2028",
+  "page": 22,
+  "quote": [
+   "Zimbabwe will establish two National AI Centres of Excellence by 2028"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "zimbabwe-schools",
+  "country": "Zimbabwe",
+  "topic": "skills",
+  "commitment": "Teach the AI and data curriculum in 80% of schools",
+  "due": "2030",
+  "due_text": "By the end of 2030",
+  "page": 48,
+  "quote": [
+   "curriculum is now standard in 80% of schools nationwide."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "benin-studies",
+  "country": "Benin",
+  "topic": "money",
+  "commitment": "Finish the technical and financial studies for the strategy",
+  "due": "2023-06-18",
+  "due_text": "1 month to set up the team, then 4 months, counted from adoption on 18 January 2023",
+  "page": 25,
+  "quote": [
+   "Il s’agit de mener des études de faisabilité technique et économique",
+   "Durée 4 mois"
+  ],
+  "result": "partly",
+  "found": "On 8 November 2023 the Council of Ministers approved hiring a firm for the studies. The finished studies were not found online.",
+  "evidence": [
+   {
+    "title": "Council of Ministers of Benin, 8 November 2023",
+    "url": "https://sgg.gouv.bj/cm/2023-11-08/"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "benin-sandbox",
+  "country": "Benin",
+  "topic": "law",
+  "commitment": "Open a controlled environment for testing AI",
+  "due": "2023-07-18",
+  "due_text": "6 months, counted from adoption",
+  "page": 35,
+  "quote": [
+   "Environnement contrôlé mis en place et opérationnel. Durée 6 mois"
+  ],
+  "result": "norecord",
+  "found": "A legal review in August 2026 found no regulatory sandbox for AI yet. A mid-term evaluation of the strategy is planned for 27 February 2027.",
+  "evidence": [
+   {
+    "title": "Maathis, 18 August 2026",
+    "url": "https://www.maathis.com/blog/intelligence-artificielle-benin-enjeux-juridiques"
+   },
+   {
+    "title": "Benin Web TV, 12 December 2026",
+    "url": "https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "benin-text",
+  "country": "Benin",
+  "topic": "ethics",
+  "commitment": "Adopt a legal text on AI ethics and responsibility",
+  "due": "2024-01-18",
+  "due_text": "12 months, counted from adoption",
+  "page": 35,
+  "quote": [
+   "Texte adopté Durée 12 mois"
+  ],
+  "result": "norecord",
+  "found": "A legal review in August 2026 found no binding text on AI yet. A mid-term evaluation of the strategy is planned for 27 February 2027.",
+  "evidence": [
+   {
+    "title": "Maathis, 18 August 2026",
+    "url": "https://www.maathis.com/blog/intelligence-artificielle-benin-enjeux-juridiques"
+   },
+   {
+    "title": "Benin Web TV, 12 December 2026",
+    "url": "https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "senegal-cluster",
+  "country": "Senegal",
+  "topic": "research",
+  "commitment": "Set up a national AI cluster, Cluster Sénégal IA",
+  "due": "2025",
+  "due_text": "By the end of 2025",
+  "page": 10,
+  "quote": [
+   "Constituer le Cluster Sénégal IA d’ici fin 2025"
+  ],
+  "result": "partly",
+  "found": "The government and the Gates Foundation launched the Senegal AI Scaling Hub in October 2026. Nothing was found under the name Cluster Sénégal IA.",
+  "evidence": [
+   {
+    "title": "Osiris, 30 October 2026",
+    "url": "https://www.osiris.sn/le-senegal-se-dote-d-un-hub-pour-transformer-les-projets-d-ia-en-applications.html"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "senegal-ethics",
+  "country": "Senegal",
+  "topic": "ethics",
+  "commitment": "Set up an AI regulator and a national ethics committee",
+  "due": "2025",
+  "due_text": "2025, in the 15-month roadmap",
+  "page": 17,
+  "quote": [
+   "Créer l’instance de régulation de l’IA",
+   "Comité national d’éthique et de conseil"
+  ],
+  "result": "norecord",
+  "found": "The country profile by Lawyers Hub does not confirm a dedicated AI body yet.",
+  "evidence": [
+   {
+    "title": "Lawyers Hub: Senegal",
+    "url": "https://www.aipolicy.africa/country-profiles/senegal"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "senegal-training",
+  "country": "Senegal",
+  "topic": "skills",
+  "commitment": "Train nearly 90,000 people in data science and AI",
+  "due": "2028",
+  "due_text": "By 2028",
+  "page": 6,
+  "quote": [
+   "l’objectif quantitatif proposé est de former près de 90 000 Sénégalais.e.s en SD et IA à l’horizon 2028."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "lesotho-courses",
+  "country": "Lesotho",
+  "topic": "skills",
+  "commitment": "Start AI courses in secondary schools and universities",
+  "due": "2026-03",
+  "due_text": "First quarter of 2026",
+  "page": 30,
+  "quote": [
+   "introduce AI-focused courses in secondary schools and universities",
+   "Launch AI courses: 2026 Q1"
+  ],
+  "result": "partly",
+  "found": "An AI skills programme for young people began in June 2026. A review in November 2026 found AI content in digital skills labs, but not yet in school lessons.",
+  "evidence": [
+   {
+    "title": "Government of Lesotho, June 2026",
+    "url": "https://www.gov.ls/youth/artificial-intelligence-skills-development-program-launched-under-sebabatso-initiative/"
+   },
+   {
+    "title": "Data Landscapers: Lesotho, 9 November 2026",
+    "url": "https://corpus.data-landscapers.io/reports/LSO/LSO-progress-2026-11-09.pdf"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "lesotho-officials",
+  "country": "Lesotho",
+  "topic": "skills",
+  "commitment": "Train all policymakers and public officials",
+  "due": "2028",
+  "due_text": "By 2028",
+  "page": 68,
+  "quote": [
+   "Trained policymakers and public officials (all policymakers and public officials ) 0 100 % 100%"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "lesotho-bodies",
+  "country": "Lesotho",
+  "topic": "incharge",
+  "commitment": "Set up three bodies to govern AI",
+  "due": "2028",
+  "due_text": "By 2028",
+  "page": 68,
+  "quote": [
+   "AI governance establishment (AI policy maker, AI coordinator, Data and AI Committee) 0 3 3"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "lesotho-fund",
+  "country": "Lesotho",
+  "topic": "money",
+  "commitment": "Open an innovation fund",
+  "due": "2028",
+  "due_text": "By 2028",
+  "page": 68,
+  "quote": [
+   "Innovation fund (establish and increase funding) 0 1 (20%) 1 (50%)"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "lesotho-curricula",
+  "country": "Lesotho",
+  "topic": "skills",
+  "commitment": "Update all school curricula",
+  "due": "2030",
+  "due_text": "5 by 2028, all by 2030",
+  "page": 68,
+  "quote": [
+   "Updated school curricula 0 5 All"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "lesotho-sandbox",
+  "country": "Lesotho",
+  "topic": "law",
+  "commitment": "Open a regulatory sandbox and a research hub",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 68,
+  "quote": [
+   "Regulatory sandbox 0 0 1",
+   "R&D hubs 0 0 1"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "ghana-authority",
+  "country": "Ghana",
+  "topic": "incharge",
+  "commitment": "Set up a Responsible AI Authority",
+  "due": "2027-04-24",
+  "due_text": "First year after the launch on 24 April 2026",
+  "page": 15,
+  "quote": [
+   "a Responsible AI Authority (RAI Authority) be established within the first year"
+  ],
+  "result": "notdue",
+  "found": "In November 2026, Citi Newsroom listed it as a next step.",
+  "evidence": [
+   {
+    "title": "Citi Newsroom, 17 November 2026",
+    "url": "https://www.citinewsroom.com/2026/11/sam-georges-digital-agenda-what-ghana-is-building-and-what-it-still-has-to-deliver/"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "ghana-computing",
+  "country": "Ghana",
+  "topic": "computing",
+  "commitment": "Raise national computing power to 10²¹ FLOPS",
+  "due": "2027",
+  "due_text": "By 2027",
+  "page": 13,
+  "quote": [
+   "Increase Ghana’s total compute infrastructure to 10²¹ FLOPS (Floating Point Operations Per Second) by 2027"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "ghana-data",
+  "country": "Ghana",
+  "topic": "data",
+  "commitment": "Build Ghanaian data sets of 1 trillion tokens (pieces of text)",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 14,
+  "quote": [
+   "By 2030, we should have 1 trillion tokens worth of Ghanaian datasets."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "ghana-investment",
+  "country": "Ghana",
+  "topic": "money",
+  "commitment": "Bring 80 billion cedis of investment into Ghanaian AI companies",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 14,
+  "quote": [
+   "total investment of 80 billion Ghanaian cedis in Ghanaian AI companies by 2030."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "ghana-youth",
+  "country": "Ghana",
+  "topic": "skills",
+  "commitment": "Train over 1 million young people in AI",
+  "due": "2033",
+  "due_text": "By 2033",
+  "page": 38,
+  "quote": [
+   "aims to train over 1,000,000 AI-ready youth by 2033."
+  ],
+  "result": "notdue",
+  "found": "A national coding programme that also teaches AI had 141,954 registered accounts by 2 August 2026.",
+  "evidence": [
+   {
+    "title": "Citi Newsroom, 17 November 2026",
+    "url": "https://www.citinewsroom.com/2026/11/sam-georges-digital-agenda-what-ghana-is-building-and-what-it-still-has-to-deliver/"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "ghana-unicorns",
+  "country": "Ghana",
+  "topic": "research",
+  "commitment": "Produce 10 AI companies worth over a billion US dollars each",
+  "due": "2035",
+  "due_text": "By 2035",
+  "page": 68,
+  "quote": [
+   "Ghana should produce 10 Ghanaian AI unicorns by 2035."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "kenya-data-centres",
+  "country": "Kenya",
+  "topic": "computing",
+  "commitment": "Build three AI-ready data centres",
+  "due": "2030-03-27",
+  "due_text": "Within 5 years of the launch on 27 March 2025",
+  "page": 69,
+  "quote": [
+   "Build three TIA 942 (ANSI standard) AI-capable data centres within 5 years"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "kenya-chips",
+  "country": "Kenya",
+  "topic": "computing",
+  "commitment": "Open a factory for AI chips",
+  "due": "2030-03-27",
+  "due_text": "Within five years",
+  "page": 70,
+  "quote": [
+   "Establish a national semiconductor manufacturing facility to produce AI-specific chips domestically within five years"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "kenya-partnerships",
+  "country": "Kenya",
+  "topic": "computing",
+  "commitment": "Start two public-private AI projects",
+  "due": "2030-03-27",
+  "due_text": "In the next 5 years",
+  "page": 71,
+  "quote": [
+   "2 PPP projects in the next 5 years"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "egypt-public",
+  "country": "Egypt",
+  "topic": "inclusion",
+  "commitment": "Have 36% of the public use AI products in daily life",
+  "due": "2030-01-16",
+  "due_text": "5 years, counted from January 2025",
+  "page": 13,
+  "quote": [
+   "36% of the general public will have access to AI and AI-powered products in their daily lives in 5 years"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "egypt-experts",
+  "country": "Egypt",
+  "topic": "skills",
+  "commitment": "Double the number of AI professionals to 30,000",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 13,
+  "quote": [
+   "The number of AI professionals/experts is expected to double to 30,000 by 2030."
+  ],
+  "result": "notdue",
+  "found": "The technology minister repeated the target in November 2026.",
+  "evidence": [
+   {
+    "title": "Ahram Online, 23 November 2026",
+    "url": "https://english.ahram.org.eg/News/583196.aspx"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "egypt-companies",
+  "country": "Egypt",
+  "topic": "research",
+  "commitment": "Reach more than 250 AI companies",
+  "due": "2030",
+  "due_text": "Roadmap for 2025 to 2030",
+  "page": 46,
+  "quote": [
+   "Enable and support the establishment 250+ successful AI companies in Egypt."
+  ],
+  "result": "notdue",
+  "found": "The technology minister repeated the target in November 2026.",
+  "evidence": [
+   {
+    "title": "Ahram Online, 23 November 2026",
+    "url": "https://english.ahram.org.eg/News/583196.aspx"
+   }
+  ],
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "egypt-gdp",
+  "country": "Egypt",
+  "topic": "money",
+  "commitment": "Raise the ICT sector's share of the economy to 7.7%",
+  "due": "2030",
+  "due_text": "By 2030",
+  "page": 13,
+  "quote": [
+   "By 2030, the ICT sector can contribute to Egypt’s GDP by 7.7%"
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ },
+ {
+  "id": "cote-d-ivoire-youth",
+  "country": "Côte d'Ivoire",
+  "topic": "skills",
+  "commitment": "Train 5,000 young people in AI",
+  "due": "2030-03-13",
+  "due_text": "In five years, counted from the launch on 13 March 2025",
+  "page": 58,
+  "quote": [
+   "Former 5 000 jeunes aux compétences IA dans les cinq prochaines années via des programmes ciblés."
+  ],
+  "result": "notdue",
+  "last_checked": "2026-12-23"
+ }
+]
