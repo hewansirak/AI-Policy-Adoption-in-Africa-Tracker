@@ -5,31 +5,31 @@
   "status": "Awaiting final approval",
   "title": "National AI strategy (no formal title found)",
   "years": "",
-  "key_date": "2026-05-25",
-  "event": "Validated at a government meeting; still needed Council of Ministers adoption.",
+  "key_date": "2026-08-05",
+  "event": "Validated at a government meeting on 25 May 2026. The higher education minister led a first meeting on putting it in place on 5 August. Adoption by the Council of Ministers was not found.",
   "policy_text_url": "",
   "source_url": "https://www.itmag.dz/2026/05/26/transition-numerique-et-modernisation-de-letat-br-le-gouvernement-valide-la-strategie-ia-et-le-portail-unique-dzair-digital-services/",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
   "notes": "aipolicytracker.org lists a 2025 strategy as in place; local press says final adoption was still pending. In August 2026 the state news agency described a national AI plan as already being carried out (https://www.aps.dz/en/algeria/education-technology/msg2mxxe-baddari-chairs-meeting-to-review-implementation-of-ai-national-strategic-plan).",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Angola",
   "subregion": "Southern",
   "status": "Draft or in development",
-  "title": "National AI Strategy for Public Services (in preparation)",
+  "title": "National AI Strategy (in development)",
   "years": "",
-  "key_date": "",
-  "event": "The state modernisation institute (IMA) says it is preparing it. No adoption date given.",
+  "key_date": "2026-12-12",
+  "event": "The telecommunications minister said Angola is preparing an AI strategy and an AI law.",
   "policy_text_url": "",
-  "source_url": "https://ima.gov.ao/web/noticias/angola-aposta-na-inteligencia-artificial-para-transformar-os-servicos-publicos",
-  "check_level": "Government page opened",
+  "source_url": "https://www.aicep.com/angola-esta-a-preparar-a-lei-e-a-estrategia-nacional-de-inteligencia-artificial-inacom-instituto-angolano-das-comunicacoes/",
+  "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
-  "notes": "It may cover public services only. A draft AI law was in public consultation in November 2025 (https://pti.ao/governo-apresenta-proposta-de-lei-sobre-inteligencia-artificial/).",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "In September 2025 the state modernisation institute (IMA) said it was preparing a strategy for public services (https://ima.gov.ao/web/noticias/angola-aposta-na-inteligencia-artificial-para-transformar-os-servicos-publicos). A draft AI law was in public consultation in November 2025 (https://pti.ao/governo-apresenta-proposta-de-lei-sobre-inteligencia-artificial/).",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Benin",
@@ -70,30 +70,30 @@
   "title": "National AI roadmap",
   "years": "2026-2030",
   "key_date": "2026-06-17",
-  "event": "Validated by stakeholders. No decree or Council of Ministers approval found.",
+  "event": "Validated on 17 June 2026. No decree or Council of Ministers approval found.",
   "policy_text_url": "",
   "source_url": "https://www.africadataprotection.org/burkina-faso-publication-de-la-strategie-nationale-d-intelligence-artificielle-2026-2030.pdf",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "The link holds a news article, not the roadmap itself.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Burundi",
   "subregion": "East",
   "status": "Awaiting final approval",
   "title": "National AI Strategy",
-  "years": "2025-2030",
+  "years": "to 2030",
   "key_date": "2026-04-22",
-  "event": "Validated at a national workshop.",
+  "event": "Validated at a national workshop in Bujumbura on 21 and 22 April 2026.",
   "policy_text_url": "",
   "source_url": "https://www.wearetech.africa/fr/fils/actualites/tech/burundi-une-strategie-nationale-de-l-ia-adossee-a-six-piliers",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
-  "notes": "Data Landscapers says adopted; Lawyers Hub says it still awaits cabinet adoption.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "Reports give 2025 or 2026 as the first year. Data Landscapers says adopted; Lawyers Hub says it still awaits cabinet adoption.",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Cabo Verde",
@@ -108,8 +108,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Cameroon",
@@ -118,14 +118,14 @@
   "title": "Stratégie Nationale de l'Intelligence Artificielle (SNIA)",
   "years": "",
   "key_date": "2025-07-07",
-  "event": "Presented by the posts and telecoms minister at CONIA 2025.",
+  "event": "Presented by the posts and telecoms minister at CONIA 2025, the national consultations on AI.",
   "policy_text_url": "",
-  "source_url": "https://oecd.ai/en/dashboards/policy-initiatives/cameroons-national-artificial-intelligence-strategy-snia",
+  "source_url": "https://osiris.sn/cameroun-minette-libom-li-likeng-devoile-le-contenu-de-la-strategie-nationale-d.html",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
-  "notes": "Lawyers Hub says adopted; OECD.AI says proposed or under development.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "Lawyers Hub says adopted; OECD.AI says proposed or under development (https://oecd.ai/en/dashboards/policy-initiatives/cameroons-national-artificial-intelligence-strategy-snia).",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Central African Republic",
@@ -140,8 +140,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "Lawyers Hub also found no national AI strategy or policy.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Chad",
@@ -156,8 +156,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Comoros",
@@ -172,8 +172,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "Lawyers Hub also found no national AI strategy or policy.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Congo (Republic)",
@@ -188,8 +188,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "The six months ended in November 2026. No report of a result was found by 23 December 2026.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Congo (Democratic Republic)",
@@ -198,14 +198,14 @@
   "title": "Stratégie Nationale de l'Intelligence Artificielle (SNIA)",
   "years": "to 2030",
   "key_date": "2026-08-04",
-  "event": "Validated at a government ceremony in Kinshasa. The next step named was adoption by the Council of Ministers.",
+  "event": "Validated at a government ceremony in Kinshasa, led by the digital economy minister. The next step named was adoption by the Council of Ministers.",
   "policy_text_url": "",
   "source_url": "https://www.unesco.org/fr/articles/la-rdc-se-dote-dune-strategie-nationale-pour-une-intelligence-artificielle-ethique-et-inclusive",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
   "notes": "iAfrica reported it as launched in October 2025 (https://iafrica.com/drc-launches-national-digital-plan-and-first-ai-strategy-to-become-regional-tech-hub-by-2030/); imiel.dev lists it as in development.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Côte d'Ivoire",
@@ -230,14 +230,14 @@
   "title": "Stratégie nationale d'IA (SNIA)",
   "years": "2026-2030",
   "key_date": "2026-09-03",
-  "event": "Main lines presented at the first national AI forum. No adoption reported.",
+  "event": "Main lines presented at a national AI forum. No adoption reported.",
   "policy_text_url": "",
   "source_url": "https://www.adi.dj/article/138866",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "An August article says the roadmap runs to 2032.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Egypt",
@@ -245,15 +245,15 @@
   "status": "Published",
   "title": "Egypt National Artificial Intelligence Strategy, Second Edition",
   "years": "2025-2030",
-  "key_date": "2025-01-16",
-  "event": "Second edition, issued by the National Council for AI.",
+  "key_date": "2025-01",
+  "event": "Second edition, issued by the National Council for AI in January 2025.",
   "policy_text_url": "https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf",
   "source_url": "https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The date comes from the file name and one other tracker, not the text. A first edition also exists.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "Reports of its release are dated 22 and 23 January 2025. A first edition also exists.",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Equatorial Guinea",
@@ -300,8 +300,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Ethiopia",
@@ -348,8 +348,8 @@
   "check_level": "Government page opened",
   "trackers_disagree": "No",
   "notes": "The Digital Economy Master Plan names the need for an AI strategy, according to Lawyers Hub.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Ghana",
@@ -380,8 +380,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
   "notes": "Lawyers Hub says validated but not formally adopted; imiel.dev says in development.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Guinea-Bissau",
@@ -396,8 +396,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "Two other trackers also list no AI strategy.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Kenya",
@@ -422,14 +422,14 @@
   "title": "Artificial Intelligence Policy",
   "years": "",
   "key_date": "2026-08-17",
-  "event": "Signed by the communications minister on 11 June 2026. The final text was posted on 17 August 2026.",
+  "event": "Signed by the communications minister in June 2026. The final text was posted on 17 August 2026.",
   "policy_text_url": "https://www.gov.ls/download/artificial-intelligence-policy-final-17-08-2026/",
   "source_url": "https://lestimes.com/?p=90715",
   "check_level": "Policy text opened",
   "trackers_disagree": "Yes",
   "notes": "The Lawyers Hub report says adopted, but its country profile still says draft. Work on a separate national AI strategy began in August 2026 (https://itweb.africa/article/lesotho-accelerate-ai-roadmap/6GxRKqYQ1gkqb3Wj).",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Liberia",
@@ -438,14 +438,14 @@
   "title": "",
   "years": "",
   "key_date": "2025-11",
-  "event": "The national digital strategy mentions AI but no AI strategy, in the part read.",
+  "event": "The national digital strategy mentions AI but no AI strategy.",
   "policy_text_url": "",
   "source_url": "https://mopt.gov.lr/wp-content/uploads/2025/11/Liberia-National-Digital-Strategy.pdf",
   "check_level": "Government page opened",
   "trackers_disagree": "No",
-  "notes": "The last pages of the digital strategy were not read.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "Later searches, up to 24 December 2026, found none either.",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Libya",
@@ -460,8 +460,8 @@
   "check_level": "Policy text opened",
   "trackers_disagree": "Yes",
   "notes": "The OECD.AI copy is in Arabic, dated December 2025 and covers 2025 to 2030, but the launch reports say 2026 to 2030. They may not be the same text. imiel.dev says in development.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Madagascar",
@@ -476,24 +476,24 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Malawi",
   "subregion": "Southern",
   "status": "Draft or in development",
   "title": "National AI Strategy (draft)",
-  "years": "2026-2031",
+  "years": "",
   "key_date": "2026-02",
-  "event": "Validation workshop held by the ICT ministry with UNDP. No adoption found since.",
+  "event": "Validation workshop held by the ICT ministry with UNDP. In August 2026 the strategy was reported as being finalised.",
   "policy_text_url": "",
   "source_url": "https://cajnewsafrica.com/2026/02/20/malawi-validates-ai-strategy-digital-transformation-policy/",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
-  "notes": "The years come from Lawyers Hub.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "A draft AI bill was also reported in August 2026 (https://itweb.africa/article/malawi-drafts-ai-bill-to-govern-public-sector-tech/PmxVE7KEOnpqQY85).",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Mali",
@@ -508,8 +508,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Mauritania",
@@ -555,9 +555,9 @@
   "source_url": "https://maroc.ma/fr/actualites/les-principales-avancees-de-la-feuille-de-route-maroc-ia-2030-presentees-rabat",
   "check_level": "Government page opened",
   "trackers_disagree": "Yes",
-  "notes": "Data Landscapers says the roadmap is not public yet. imiel.dev says adopted; aipolicytracker.org says in preparation. An AI law is planned for 2027 (https://ceadigilaw.org/en/blog/morocco-announces-an-artificial-intelligence-bill-for-2027/).",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "Data Landscapers says the roadmap is not public yet. imiel.dev says adopted; aipolicytracker.org says in preparation. A bill on AI is planned for 2027 (https://ceadigilaw.org/en/blog/morocco-announces-an-artificial-intelligence-bill-for-2027/).",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Mozambique",
@@ -571,7 +571,7 @@
   "source_url": "https://intic.gov.mz/consulta-publica-da-proposta-da-estrategia-nacional-de-inteligencia-artificial/",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The consultation opened on 4 May 2026 and was first due to close on 4 June (https://itweb.africa/article/mozambique-unveils-national-ai-strategy/LPwQ5Mlb1DpvNgkj). No report of adoption was found by 23 December 2026. The draft is a Word file in Portuguese.",
+  "notes": "The consultation opened on 4 May 2026 and was first due to close on 4 June (https://itweb.africa/article/mozambique-unveils-national-ai-strategy/LPwQ5Mlb1DpvNgkj). No report of adoption was found by 23 December 2026. The draft is a Word file in Portuguese. A decree of 17 April 2026 created the National Commission for Artificial Intelligence, an advisory body (https://lexafrica.com/2026/06/mozambique-ai-commission/).",
   "last_checked": "2026-12-23",
   "second_check": "2026-12-24"
  },
@@ -588,8 +588,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Niger",
@@ -598,14 +598,14 @@
   "title": "National AI and data strategy (planned)",
   "years": "",
   "key_date": "2025-07-29",
-  "event": "Government said it would prepare a strategy.",
+  "event": "The communications minister said the government would prepare a strategy.",
   "policy_text_url": "",
-  "source_url": "https://africa-ai-governance.info/explorer",
-  "check_level": "Other tracker only",
+  "source_url": "https://www.anp.ne/semaine-de-lia-et-des-technologies-geospatiales-le-gouvernement-entend-elaborer-une-strategie-nationale-dans-le-domaine-par-une-demarche-inclusive/",
+  "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
-  "notes": "The state news agency article could not be opened. A March 2026 report on the new digital policy mentions no AI strategy (https://fr.allafrica.com/stories/202603130475.html).",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "A March 2026 report on the new digital policy mentions no AI strategy (https://fr.allafrica.com/stories/202603130475.html).",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Nigeria",
@@ -629,15 +629,15 @@
   "status": "Published",
   "title": "The National Artificial Intelligence Policy for the Republic of Rwanda",
   "years": "",
-  "key_date": "2023-04",
+  "key_date": "2023-04-20",
   "event": "Approved by Cabinet.",
   "policy_text_url": "https://www.minict.gov.rw/fileadmin/user_upload/minict_user_upload/Documents/Policies/Artificial_Intelligence_Policy.pdf",
   "source_url": "https://www.minict.gov.rw/fileadmin/user_upload/minict_user_upload/Documents/Policies/Artificial_Intelligence_Policy.pdf",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The text is marked 2022; the approval month comes from Lawyers Hub. Cabinet approved a National AI Agency on 8 June 2026 (https://www.newtimes.co.rw/article/36357/news/technology/govt-to-set-up-national-artificial-intelligence-agency/amp).",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "The text is marked 2022; reports give the approval date (https://accesspartnership.com/access-alert-rwandan-government-approves-national-ai-policy). Cabinet approved a National AI Agency on 8 June 2026 (https://www.newtimes.co.rw/article/36357/news/technology/govt-to-set-up-national-artificial-intelligence-agency/amp).",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Sahrawi Republic",
@@ -646,14 +646,14 @@
   "title": "",
   "years": "",
   "key_date": "",
-  "event": "No national AI strategy or policy was found in a search on 24 December 2026.",
+  "event": "No national AI strategy or policy was found in two searches, the latest on 24 December 2026.",
   "policy_text_url": "",
   "source_url": "https://dataprotection.africa/sahrawi-arab-democratic-republic/",
   "check_level": "Other tracker only",
   "trackers_disagree": "No",
   "notes": "The Sahrawi Arab Democratic Republic is a member state of the African Union. The United Nations lists Western Sahara as a Non-Self-Governing Territory, and Morocco regards it as part of Morocco.",
   "last_checked": "2026-12-24",
-  "second_check": ""
+  "second_check": "2026-12-24"
  },
  {
   "country": "São Tomé and Príncipe",
@@ -668,8 +668,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Senegal",
@@ -684,8 +684,8 @@
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
   "notes": "The text opened is a 20-page summary; the full strategy was not found. The official portal also lists it (https://www.vie-publique.sn/documents/549/srategie-nationale-intelligence-artificielle). A 2024 report describes a version with 56 priority actions, which was not found either.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Seychelles",
@@ -699,9 +699,9 @@
   "source_url": "https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
-  "notes": "So new that Lawyers Hub still lists no strategy. It combines digital and AI policy. The Cabinet date comes from https://tech.africa/seychelles-digital-ai-strategy-cloud/.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "notes": "So new that Lawyers Hub still lists no strategy. It combines digital and AI policy. The State House page gives the Cabinet decision (https://www.statehouse.gov.sc/cabinet-decisions/7318/cabinet-business-wednesday-28-october-2026).",
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Sierra Leone",
@@ -716,8 +716,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
   "notes": "aipolicytracker.org lists a 2024 strategy as adopted, but links only to the ministry home page. The 2026 report supports in development.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Somalia",
@@ -732,8 +732,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "The Somali National AI Center held a round table on AI priorities in October 2026.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "South Africa",
@@ -764,8 +764,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "Lawyers Hub also found no national AI strategy or policy.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Sudan",
@@ -790,13 +790,13 @@
   "title": "National AI Strategic Framework",
   "years": "2026-2031",
   "key_date": "2026-09-29",
-  "event": "Awaiting approval, according to the ICT Commission.",
+  "event": "The ICT Commission was reported as saying that it still awaits approval.",
   "policy_text_url": "https://www.mawasiliano.go.tz/uploads/documents/sw-1753973562-Final%20Tanzania%20NAI%20Strategic%20Framework%20rev2%20wTC%20-%20AN%20Commented%20-%2031%20July%202025%20%284%29.pdf",
   "source_url": "https://corpus.data-landscapers.io/topics/tech-ai/tech-ai-monthly-2026-10-04.pdf",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The text opened is a July 2025 draft; the status comes from Data Landscapers.",
-  "last_checked": "2026-12-23",
+  "notes": "The text opened is a July 2025 draft. The status comes from Data Landscapers, which cites The Citizen, a Tanzanian newspaper.",
+  "last_checked": "2026-12-24",
   "second_check": ""
  },
  {
@@ -812,8 +812,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Tunisia",
@@ -828,8 +828,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
   "notes": "aipolicytracker.org lists a 2025 strategy as adopted, but links only to the ministry home page.",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Uganda",
@@ -844,8 +844,8 @@
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
   "notes": "An October 2026 report said it would go to Cabinet after a ministry review (https://www.ecofinagency.com/news-digital/3010-60322-uganda-looks-to-egypt-for-help-shaping-its-national-ai-strategy).",
-  "last_checked": "2026-12-23",
-  "second_check": ""
+  "last_checked": "2026-12-24",
+  "second_check": "2026-12-24"
  },
  {
   "country": "Zambia",
