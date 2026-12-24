@@ -18,13 +18,15 @@ const ROWS = [
   ["Checked", c => (isUnverified(c) ? "Not yet verified" : escapeHtml(c.check_level))],
   ["Good to know", c => linkify(c.notes) || soft("Nothing to add")],
 ];
-const CONTEXT = [
-  ["Population", c => (c.population ? `${formatPeople(c.population)} in ${c.population_year}` : soft("No figure"))],
-  ["Internet use", c => (c.internet === null ? soft("No figure") : `${Math.round(c.internet)}% of people in ${c.internet_year}`)],
+const RULES = [
   ["Data protection law", c => `${LAWS[c.data_law]}${c.data_law_name ? `<br>${soft(escapeHtml(c.data_law_name))}` : ""}`],
   ["African Union data convention", c => CONVENTION[c.malabo]],
-  ...FIGURES.map(f => [f.name, c => (c[f.id] == null ? soft("No figure") : `${f.say(c[f.id])} in ${c[`${f.id}_year`]}`)]),
   ...AGREEMENTS.map(a => [a.name, c => (c[a.id] ? a.yes : soft(a.no))]),
+];
+const NUMBERS = [
+  ["Population", c => (c.population ? `${formatPeople(c.population)} in ${c.population_year}` : soft("No figure"))],
+  ["Internet use", c => (c.internet === null ? soft("No figure") : `${Math.round(c.internet)}% of people in ${c.internet_year}`)],
+  ...FIGURES.map(f => [f.name, c => (c[f.id] == null ? soft("No figure") : `${f.say(c[f.id])} in ${c[`${f.id}_year`]}`)]),
 ];
 
 function topicCell(country, topic, topics) {
@@ -49,14 +51,16 @@ export function setUpCompare(countries, topics, commitments) {
   const draw = chosen => {
     const line = ([label, cell]) =>
       `<tr><th scope="row">${escapeHtml(label)}</th>${chosen.map(c => `<td data-l="${escapeHtml(c.country)}"><div>${cell(c)}</div></td>`).join("")}</tr>`;
-    const rows = [
-      ...ROWS,
-      ...(commitments ? [["Commitments with a target date", promised]] : []),
-      ...(chosen.every(c => c.data_law) ? CONTEXT : []),
-      ...(topics && chosen.some(c => topics.policies[c.country]) ? topics.topics.map(t => [t.name, c => topicCell(c, t, topics)]) : []),
-    ];
+    const known = chosen.every(c => c.data_law);
+    const parts = [
+      ["The policy", [...ROWS, ...(commitments ? [["Commitments with a target date", promised]] : [])]],
+      ["What each policy says", topics && chosen.some(c => topics.policies[c.country]) ? topics.topics.map(t => [t.name, c => topicCell(c, t, topics)]) : []],
+      ["Laws and agreements", known ? RULES : []],
+      ["Country figures", known ? NUMBERS : []],
+    ].filter(([, rows]) => rows.length);
     $("compare-table").innerHTML =
-      `<thead><tr><td></td>${chosen.map(c => `<th scope="col">${countryButton(c.country)}</th>`).join("")}</tr></thead><tbody>${rows.map(line).join("")}</tbody>`;
+      `<thead><tr><td></td>${chosen.map(c => `<th scope="col">${countryButton(c.country)}</th>`).join("")}</tr></thead>${parts.map(([heading, rows]) =>
+        `<tbody><tr class="part"><th colspan="${chosen.length + 1}" scope="colgroup">${heading}</th></tr>${rows.map(line).join("")}</tbody>`).join("")}`;
   };
 
   PICKERS.forEach(id => $(id).addEventListener("input", () => {
