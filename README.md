@@ -2,6 +2,8 @@
 
 Which of 54 African countries have a national AI policy, what each policy says and commits to, and the source behind every status.
 
+**Live site:** https://ai-policy-adoption-in-africa-tracke.vercel.app
+
 ![The map of Africa, coloured by how far each country's AI policy has got](docs/overview.png)
 
 Other trackers often contradict each other. This one shows, for every country, where the status comes from, how it was checked, when it was last checked, and where other sources say something different.
