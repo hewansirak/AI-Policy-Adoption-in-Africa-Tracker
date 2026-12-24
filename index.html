@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>African AI policy tracker</title>
+<meta name="claude:search" content="A tracker of national AI policies and strategies in 54 African countries, with a clickable blue map of Africa. It shows how far each country has got, what the policies say about health, farming, jobs, languages and more in their own words, which commitments have target dates, and data protection laws. People can search inside 18 policy documents, compare countries, filter the list and download the data. Also an AI strategy map or policy database.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Which African countries have a national AI policy, what each one says and commits to, and the source for every status.">
+<meta property="og:title" content="African AI policy tracker">
+<meta property="og:description" content="Which African countries have a national AI policy, what each one says and commits to, and the source for every status.">
+<meta name="theme-color" content="#131d78">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23131d78'/%3E%3Cpath d='M4 4h5l3 3-3 5H7L6 8 4 7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+
+<nav aria-label="Sections">
+  <a class="site-name" href="#overview">African AI policy tracker</a>
+  <div class="scroll">
+    <a href="#overview">Overview</a>
+    <a href="#countries">Countries</a>
+    <a href="#topics" data-needs="topics">Topics</a>
+    <a href="#commitments" data-needs="commitments">Commitments</a>
+    <a href="#search" data-needs="search">Search</a>
+    <a href="#compare">Compare</a>
+    <a href="#method">Method</a>
+  </div>
+</nav>
+
+<main id="content" tabindex="-1">
+<div data-view="overview">
+  <section class="hero band"><div class="inner">
+    <div class="intro">
+      <h1 id="headline" tabindex="-1">Which African countries have a national AI policy?</h1>
+      <p class="lead">Read what each policy says in its own words, what it commits to and by when, and the source behind every status.</p>
+      <noscript><p class="lead">This page needs JavaScript to show the data.</p></noscript>
+      <form id="start-search" data-needs="search"><label for="start-query">Search inside the policies</label>
+        <div class="field"><input id="start-query" type="search" placeholder="Try children or elections" autocomplete="off" required><button>Search</button></div></form>
+    </div>
+    <svg id="map" viewBox="0 0 640 640" role="group" aria-label="Map of Africa. Select a country to open it."></svg>
+    <div class="legend">
+      <div class="pair">
+        <label>Colour the map by<select id="layer"></select></label>
+        <label>Go to a country<select id="jump"><option value="">Choose a country</option></select></label>
+      </div>
+      <div class="keys" id="keys" role="group" aria-label="Show one group on the map"></div>
+      <p id="picked" role="status"></p>
+      <p class="small" id="layer-note"></p>
+      <p class="small">Striped: Western Sahara, a disputed territory that the sources used here do not cover. Shapes are simplified and do not express a view on borders.</p>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="inner">
+    <h2>Key findings</h2>
+    <ul class="findings" id="findings"></ul>
+  </div></section>
+
+  <section class="band tinted"><div class="inner">
+    <h2>Published policies, year by year</h2>
+    <p class="under">Counted by the date each one was approved, launched or posted. Egypt and Mauritius had earlier strategies, which are not counted here.</p>
+    <ol class="years" id="years"></ol>
+  </div></section>
+
+  <section class="band"><div class="inner news">
+    <div><h2>What changed recently</h2><ul class="dated" id="change-list"></ul><button class="button more" id="more-changes" hidden></button></div>
+    <div id="next"><h2>What comes next</h2><ul class="dated" id="next-list"></ul><p class="more"><a href="#commitments" id="all-next"></a></p></div>
+  </div></section>
+</div>
+
+<div data-view="countries" hidden>
+  <header class="head band"><div class="inner">
+    <h1 tabindex="-1">Find a country</h1>
+    <p class="lead">Search by name, document or topic. Open a country for its sources, commitments and the policy's own words.</p>
+  </div></header>
+  <section class="band"><div class="inner">
+    <div class="tools">
+      <label>Search<input id="query" type="search" placeholder="Try Kenya, Swahili or drones" autocomplete="off"></label>
+      <label>Show<select id="group"><option value="">All countries</option></select></label>
+      <label>Region<select id="region"><option value="">All regions</option></select></label>
+      <label>Latest date<select id="year"><option value="">Any year</option></select></label>
+      <label>Sort by<select id="sort"><option value="progress">Furthest along</option><option value="name">Country, A to Z</option><option value="newest">Newest date</option><option value="people">Most people</option></select></label>
+    </div>
+    <div class="row">
+      <label class="check"><input type="checkbox" id="disagree">Only where sources disagree</label>
+      <button class="button" id="reset">Clear filters</button>
+      <button class="button" id="download" hidden>Download CSV</button>
+      <button class="button" id="copy-csv">Copy as CSV</button>
+      <span id="count" role="status"></span>
+    </div>
+    <table class="stack list"><thead><tr><th>Country</th><th>Status</th><th>Document</th><th>Latest date</th><th>How it was checked</th></tr></thead><tbody id="rows"></tbody></table>
+    <p class="none" id="none" hidden>No country matches. Clear the filters to see all of them.</p>
+    <button class="button more" id="more" hidden></button>
+  </div></section>
+  <section class="band tinted"><div class="inner">
+    <h2 id="dispute-title">Where sources disagree</h2>
+    <p class="under">One source says a strategy is in place and another says it is not. Often one of the pages is just out of date.</p>
+    <div class="columns" id="dispute-list"></div>
+  </div></section>
+</div>
+
+<div data-view="topics" hidden>
+  <header class="head band"><div class="inner">
+    <h1 id="topics-title" tabindex="-1">What the policies say, topic by topic</h1>
+    <p class="lead">Choose a topic, or a square to go straight to one policy. Summaries were drafted with AI from the full documents, and the original words sit under each one.</p>
+  </div></header>
+  <section class="band"><div class="inner topics">
+    <div class="grid-box">
+      <table class="grid" id="topic-grid"></table>
+      <p class="small soft key"><span><i class="mark full"></i>Sets out action</span><span><i class="mark half"></i>Mentions it</span><span><i class="mark empty"></i>Not found</span></p>
+    </div>
+    <div class="topic-panel" id="topic-panel"></div>
+  </div></section>
+</div>
+
+<div data-view="commitments" hidden>
+  <header class="head band"><div class="inner">
+    <h1 id="commitments-title" tabindex="-1">Commitments with a target date</h1>
+    <p class="lead" id="commitments-lead"></p>
+    <ol class="due-years" id="commitment-years" aria-label="Commitments by target year"></ol>
+    <p class="small key"><span><i class="mark full"></i>Done</span><span><i class="mark half"></i>Partly done, or in another form</span><span><i class="mark empty"></i>No public update found</span><span><i class="mark later"></i>Still ahead</span></p>
+  </div></header>
+  <section class="band"><div class="inner">
+    <div class="tools two">
+      <label>Country<select id="commitment-country"><option value="">All countries</option></select></label>
+      <label>Result<select id="commitment-result"><option value="">All results</option></select></label>
+    </div>
+    <div class="row"><button class="button" id="commitment-download" hidden>Download CSV</button><span id="commitment-count" role="status"></span></div>
+    <p class="none" id="commitment-none" hidden>No commitment matches. Choose another country or result.</p>
+    <div id="commitment-list"></div>
+    <p class="under soft" id="commitments-others"></p>
+  </div></section>
+</div>
+
+<div data-view="search" hidden>
+  <header class="head band"><div class="inner">
+    <h1 tabindex="-1">Search inside the policies</h1>
+    <p class="lead" id="search-lead"></p>
+    <form class="text-search" id="text-search">
+      <label>Words to find<input id="text-query" type="search" placeholder="Try facial recognition" autocomplete="off"></label>
+      <label>Policy<select id="text-country"><option value="">All documents</option></select></label>
+      <button class="button">Search</button>
+    </form>
+    <div class="examples" id="examples" role="group" aria-label="Examples"></div>
+  </div></header>
+  <section class="band"><div class="inner">
+    <p id="text-status" role="status"></p>
+    <p class="small soft" id="text-also"></p>
+    <ul class="results" id="text-results"></ul>
+    <p class="small soft tips">Every word must be on the same page. Put quotation marks around an exact phrase. The text comes from the PDF files by script, so tables and pictures may be incomplete.</p>
+  </div></section>
+</div>
+
+<div data-view="compare" hidden>
+  <header class="head band"><div class="inner">
+    <h1 tabindex="-1">Compare countries</h1>
+    <p class="lead">The address changes with your choice, so you can send a comparison to someone.</p>
+    <div class="pickers">
+      <label>First country<select id="compare-1"></select></label>
+      <label>Second country<select id="compare-2"></select></label>
+      <label>Third country<select id="compare-3"></select></label>
+    </div>
+  </div></header>
+  <section class="band"><div class="inner"><table class="compare" id="compare-table"></table></div></section>
+</div>
+
+<div data-view="method" hidden>
+  <header class="head band"><div class="inner">
+    <h1 tabindex="-1">How this tracker works</h1>
+    <p class="lead">What the labels mean, how each fact was checked, what is missing, and where to get the data.</p>
+  </div></header>
+  <section class="band"><div class="inner how">
+    <div><h2>What each status means</h2><dl id="status-meanings"></dl></div>
+    <div><h2>How each country was checked</h2><dl id="check-meanings"></dl></div>
+    <div data-needs="topics"><h2>Topics</h2>
+      <p>Each document was read in full with AI, which drafted the summaries. A script then checked that every original quote is on the page it names. No outside expert has reviewed the summaries, so read the original words before you quote one.</p>
+      <dl id="level-meanings"></dl></div>
+    <div data-needs="commitments"><h2>Commitments</h2>
+      <p>A commitment is listed when the policy gives both a result that can be checked and a date. It is a selection, not every target. “First 100 days” and similar words are counted from the launch, and “by 2027” lasts until 31 December 2027. Public sources were searched for each one whose date has passed. The list helps readers follow the plans. It does not score governments.</p>
+      <dl id="result-meanings"></dl></div>
+    <div data-needs="search"><h2>Document search</h2>
+      <p>The text was taken from the published files by script. Headers and page numbers were removed, and words split across lines were joined. Page numbers count from the first page of the file. Mozambique's draft is a Word file, so its page numbers are approximate.</p>
+      <p>Some browsers, such as Safari on iPhone, open a PDF at its first page. The page number tells you where to go.</p></div>
+    <div><h2>Limits</h2><ul>
+      <li>This covers national AI strategies and policies. Digital strategies and AI bills appear only in notes.</li>
+      <li>Many statuses rest on news reports. Open the source before you quote one.</li>
+      <li>“None found” is not proof that no policy exists.</li>
+      <li>Three texts are not final policies: Mozambique and Tanzania are drafts, and South Africa's draft was withdrawn. Rwanda and Senegal published summaries.</li>
+      <li>The list has 54 countries. The African Union has 55 member states; the Sahrawi Republic is not covered by the sources used.</li>
+    </ul></div>
+    <div><h2>Get the data</h2>
+      <p>These are the same records the site uses. If you quote them, please name this tracker and the date.</p>
+      <div class="links"><button class="button" id="get-countries" hidden>Countries (CSV)</button><button class="button" id="get-topics" hidden>Topics (CSV)</button><button class="button" id="get-commitments" hidden>Commitments (CSV)</button></div></div>
+    <div><h2>Sources for the figures</h2><ul>
+      <li>Population and internet use: <a href="https://data.worldbank.org/indicator/IT.NET.USER.ZS">World Bank</a></li>
+      <li>Data protection laws: <a href="https://www.africadataprotection.org/en/laws.html">Africa Data Protection</a>, with newer laws linked on each country</li>
+      <li>Malabo Convention: <a href="https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION.pdf">African Union list of 8 July 2024</a></li>
+      <li>Map shapes: <a href="https://www.naturalearthdata.com/">Natural Earth</a></li>
+    </ul></div>
+    <div><h2>Other trackers and studies</h2><ul>
+      <li><a href="https://www.aipolicy.africa/country-profiles">Lawyers Hub country profiles</a>, also used for the regions</li>
+      <li><a href="https://aipolicytracker.org/ai-regulation-africa">AI Policy Tracker: Africa</a></li>
+      <li><a href="https://imiel.dev/explore/ai-in-africa-2026/">AI in Africa 2026</a> (imiel.dev)</li>
+      <li><a href="https://africa-ai-governance.info/explorer">Africa AI Governance Hub</a></li>
+      <li><a href="https://oecd.ai/en/dashboards/policy-initiatives">OECD.AI Policy Navigator</a></li>
+      <li><a href="https://corpus.data-landscapers.io/topics/gov-policy/gov-policy-monthly.html">Data Landscapers</a></li>
+      <li><a href="https://www.levellers.ai/">Levellers</a></li>
+      <li><a href="https://arxiv.org/abs/2612.30751">An Analysis of National AI Strategies in Africa</a>, by Abdullahi, Alayande and Adeleke (2026)</li>
+    </ul></div>
+  </div></section>
+</div>
+</main>
+
+<footer class="band"><div class="inner">
+  <p>Built from public sources only. It does not represent the views of any government or organisation, and it is not legal advice.</p>
+  <p class="small"><span id="updated"></span> <a id="correct" hidden>Suggest a correction</a></p>
+</div></footer>
+
+<dialog id="country" aria-labelledby="country-name"></dialog>
+<div class="tip" id="tip" hidden></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
