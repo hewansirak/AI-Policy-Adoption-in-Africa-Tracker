@@ -4,8 +4,9 @@ import fs from "node:fs";
 import http from "node:http";
 import test from "node:test";
 import { citation, escapeHtml, formatDate, formatPeople, linkify, listWords, pageLink, safeLink, slugify, toCsv, topicText } from "../js/format.js";
+import { withAiLaws } from "../js/ailaws.js";
 import { dueBy, lastDay, resultOf, today } from "../js/dates.js";
-import { filterCountries, inGroup, matchingTopics } from "../js/filter.js";
+import { filterCountries, inGroup, layersFor, matchingTopics } from "../js/filter.js";
 import { comingUp, findings, publishedByYear } from "../js/findings.js";
 import { parseAddress, splitSlugs } from "../js/router.js";
 import { fold, parseQuery, prepare, searchTexts } from "../js/textsearch.js";
@@ -13,7 +14,7 @@ import { findProblems, readData, toCheckAgain } from "../tools/check-data.mjs";
 import { checkLink, collectLinks, compare, toMarkdown } from "../tools/check-links.mjs";
 
 const data = readData();
-const countries = data.countries.map(c => ({ ...c, ...data.context.find(x => x.country === c.country) }));
+const countries = withAiLaws(data.countries.map(c => ({ ...c, ...data.context.find(x => x.country === c.country) })), data["ai-laws"]);
 const texts = data.texts.map(t => prepare(t, t.content));
 const everything = { query: "", group: "", region: "", year: "", sort: "progress", disagree: false };
 const find = change => filterCountries(countries, { ...everything, ...change }, data.topics).map(c => c.country);
@@ -33,11 +34,25 @@ test("bad records are caught", () => {
   broken.topics.policies.Ghana.entries.skills.quote = ["Words that are not in the policy"];
   broken.commitments[0].due = "2099";
   broken.commitments[1].id = broken.commitments[0].id;
+  broken["ai-laws"][0].sources = [];
+  broken["ai-laws"][1].stage = "none";
   const problems = findProblems(broken).join("\n");
   for (const text of [
     "no https source link", "no last-checked date", 'unknown status "Maybe"', "Kenya: published, but no link", "a recent change needs", "Kenya: no internet use",
-    "is not on page", "does not fit its due date", "an id appears twice",
+    "is not on page", "does not fit its due date", "an id appears twice", "needs a source with a title and link", 'unknown stage "none"',
   ]) assert.match(problems, new RegExp(text));
+});
+
+test("each country gets its own AI bills and laws, furthest first", () => {
+  const law = (country, stage) => ({ country, stage });
+  const [a, b] = withAiLaws([{ country: "A" }, { country: "B" }], [law("A", "planned"), law("A", "law"), law("A", "bill")]);
+  assert.deepEqual(a.ai_laws.map(l => l.stage), ["law", "bill", "planned"]);
+  assert.equal(a.ai_stage, "law");
+  assert.deepEqual([b.ai_laws, b.ai_stage], [[], "none"]);
+  // Without the file, the site must not say that nothing was found.
+  assert.equal(withAiLaws([{ country: "A" }], null)[0].ai_stage, undefined);
+  assert.deepEqual(layersFor([{ country: "A" }]).map(l => l.id), ["status"]);
+  assert.ok(find({ query: "Artificial Intelligence Bill, 2026" }).includes("Kenya"));
 });
 
 test("search ignores accents and knows other names", () => {
@@ -168,7 +183,7 @@ test("older browsers get the same light colours", () => {
 test("the link checker covers every kind of link", () => {
   const links = collectLinks(data);
   assert.equal([...links.values()].filter(l => l.policy).length, data.countries.filter(c => c.policy_text_url).length);
-  for (const url of [data.changes[0].source_url, data.context[0].data_law_url, data.commitments.find(c => c.evidence?.length).evidence[0].url]) assert.ok(links.has(url), url);
+  for (const url of [data.changes[0].source_url, data.context[0].data_law_url, data.commitments.find(c => c.evidence?.length).evidence[0].url, data["ai-laws"][0].sources[0].url]) assert.ok(links.has(url), url);
 });
 
 test("the link checker tells broken, changed and unclear apart", async () => {

@@ -8,7 +8,7 @@ import { VIEWS } from "../js/router.js";
 import { readData } from "../tools/check-data.mjs";
 import { serve } from "../tools/serve.mjs";
 
-const { countries, context, changes, topics, commitments, texts } = readData();
+const { countries, context, changes, topics, commitments, texts, "ai-laws": aiLaws } = readData();
 const published = countries.filter(c => c.status === "Published");
 const policies = Object.keys(topics.policies);
 let server, browser, page, url;
@@ -87,6 +87,22 @@ test("the map can show other facts", async () => {
   assert.equal(shown["Law adopted"], context.filter(c => c.data_law === "law").length);
   assert.equal(Object.values(shown).reduce((a, b) => a + b), 55);
   await page.selectOption("#layer", "status");
+});
+
+test("AI bills and laws are on the map, in the panel and in the comparison", async () => {
+  await page.selectOption("#layer", "ailaw");
+  assert.equal(await page.locator('#map [data-country="kenya"].country').getAttribute("aria-label"), "Kenya: Bill or draft text");
+  assert.equal(Number(await page.textContent('#keys [data-group="None found"] b')), 55 - new Set(aiLaws.map(l => l.country)).size);
+  await page.selectOption("#layer", "status");
+  await page.evaluate(() => (location.hash = "kenya"));
+  await openPanel("Kenya");
+  assert.match(await page.textContent("#part-rules"), /Artificial Intelligence Bill, 2026/);
+  await page.evaluate(() => (location.hash = "eritrea"));
+  await openPanel("Eritrea");
+  assert.match(await page.textContent("#part-rules"), /AI bills and lawsNone found/);
+  await page.evaluate(() => (location.hash = "compare-kenya-eritrea"));
+  await page.waitForFunction(() => !document.querySelector("#country").open);
+  assert.match(await page.textContent("#compare-table"), /AI bills and lawsArtificial Intelligence Bill, 2026/);
 });
 
 test("the list can be searched and shown in full", async () => {
@@ -248,7 +264,7 @@ test("compare follows its address", async () => {
 
 test("the downloads have every record and keep accents", async () => {
   await go("method");
-  const files = { "get-countries": 55, "get-topics": policies.length * topics.topics.length, "get-commitments": commitments.length };
+  const files = { "get-countries": 55, "get-topics": policies.length * topics.topics.length, "get-commitments": commitments.length, "get-ai-laws": aiLaws.length };
   for (const [id, rows] of Object.entries(files)) {
     const [download] = await Promise.all([page.waitForEvent("download"), page.click(`#${id}`)]);
     const text = await fs.readFile(await download.path(), "utf8");
@@ -274,7 +290,7 @@ test("nothing is wider than the screen on phones, tablets or computers", async (
 
 test("the page still works when the extra files are missing", async () => {
   const basic = await openPage();
-  await basic.route(/data\/(topics|commitments|texts|context|changes)\.json/, route => route.fulfill({ status: 404 }));
+  await basic.route(/data\/(topics|commitments|texts|context|changes|ai-laws)\.json/, route => route.fulfill({ status: 404 }));
   await basic.goto(`${url}#kenya`);
   await basic.waitForSelector("#country[open]");
   await basic.keyboard.press("Escape");
