@@ -6,7 +6,7 @@ export function drawMap(shapes, countries) {
   const covered = new Set(countries.map(c => c.country));
 
   const shape = s => {
-    if (!covered.has(s.name)) return `<path d="${s.d}" fill="url(#hatch)" stroke="var(--sea)"><title>${escapeHtml(s.name)}: not covered</title></path>`;
+    if (!covered.has(s.name)) return `<path d="${s.d}" fill="url(#hatch)" stroke="var(--bg)"><title>${escapeHtml(s.name)}: not covered</title></path>`;
     const attributes = `class="country${s.dot ? " island" : ""}" data-country="${slugify(s.name)}" tabindex="0" role="button"`;
     return s.dot ? `<circle cx="${s.x}" cy="${s.y}" r="7" ${attributes}/>` : `<path d="${s.d}" ${attributes}/>`;
   };
@@ -18,7 +18,7 @@ export function drawMap(shapes, countries) {
 
   const islandsLast = [...shapes].sort((a, b) => (a.dot || 0) - (b.dot || 0));
   $("map").innerHTML =
-    `<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></pattern></defs>` +
+    `<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="var(--soft)" stroke-opacity=".55" stroke-width="2"/></pattern></defs>` +
     shapes.map(target).join("") + islandsLast.map(shape).join("") + shapes.map(label).join("");
 }
 
@@ -31,8 +31,8 @@ export function colourMap(countries, layer, picked) {
     shape.style.fill = `var(${group?.colour})`;
     shape.setAttribute("aria-label", `${c.country}: ${name}`);
     shape.classList.toggle("faded", Boolean(picked) && picked !== name);
-    // White letters on the darkest colour, dark letters on the rest.
-    if (label) label.style.fill = group?.colour === "--s6" ? "#fff" : "#10163a";
+    // style.css names the letter colour for the strongest and palest colours. The rest take dark letters.
+    if (label) label.style.fill = `var(${group?.colour.replace("--", "--on-")}, #10163a)`;
   }
 }
 
