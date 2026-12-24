@@ -41,7 +41,7 @@ after(async () => { await browser?.close(); server?.close(); });
 test("the first screen matches the data", async () => {
   assert.equal(await page.textContent("#headline"), `${published.length} of 55 African countries have published a national AI policy`);
   assert.equal(await page.locator("#map .country").count(), 55);
-  assert.equal(await page.locator("#findings > li").count(), 5);
+  assert.equal(await page.locator("#findings > li").count(), 6);
   assert.equal(await page.locator("#years button").count(), published.length);
   await page.click("#more-changes");
   assert.equal(await page.locator("#change-list li").count(), changes.length);
@@ -108,6 +108,27 @@ test("closing a country goes back to the view behind it", async () => {
   await openPanel("Kenya");
   await page.click("#close");
   await page.waitForFunction(() => location.hash === "#topics-health" && document.activeElement.dataset.country === "kenya");
+});
+
+test("the map menu is grouped, and its names fit", async () => {
+  await go("overview");
+  assert.deepEqual(await page.locator("#layer optgroup").evaluateAll(list => list.map(g => g.label)), ["AI policy", "Laws and agreements", "Country figures"]);
+  const tooWide = await page.locator("#layer").evaluate(select => {
+    const pen = document.createElement("canvas").getContext("2d");
+    pen.font = getComputedStyle(select).font;
+    return [...select.options].map(o => o.text).filter(text => pen.measureText(text).width > select.clientWidth - 50);
+  });
+  assert.deepEqual(tooWide, []);
+});
+
+test("the buttons in a country's panel go to its parts", async () => {
+  await page.evaluate(() => (location.hash = "kenya"));
+  await openPanel("Kenya");
+  await page.click('[data-part="figures"]');
+  await page.waitForFunction(() => document.activeElement.id === "part-figures");
+  assert.match(await page.textContent("#part-figures"), /Access to electricity/);
+  await page.keyboard.press("Escape");
+  await page.waitForFunction(() => location.hash === "#overview");
 });
 
 test("the map works with the keyboard and the menu", async () => {
