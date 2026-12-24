@@ -1,0 +1,302 @@
+[
+ {
+  "country": "Angola",
+  "stage": "bill",
+  "name": "Proposta de Lei sobre a Inteligência Artificial (draft law on AI)",
+  "date": "2026-12-12",
+  "text": "The telecommunications ministry opened a public consultation on the draft in September 2025. In December 2026 the minister said the law was still being prepared.",
+  "sources": [
+   {
+    "title": "Expansão, 19 November 2025",
+    "url": "https://expansao.co.ao/angola/detalhe/lei-sobre-inteligencia-artificial-preve-multas-de-ate-1500-milhoes-kz-e-prisao-ate-12-anos-68260.html"
+   },
+   {
+    "title": "AICEP, 12 December 2026",
+    "url": "https://www.aicep.com/angola-esta-a-preparar-a-lei-e-a-estrategia-nacional-de-inteligencia-artificial-inacom-instituto-angolano-das-comunicacoes/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Benin",
+  "stage": "planned",
+  "name": "Legal text on AI ethics and responsibility",
+  "date": "2026-08-18",
+  "text": "The national strategy plans it. A legal review in August 2026 found that it was still being prepared.",
+  "sources": [
+   {
+    "title": "The policy, page 35",
+    "url": "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umogx60d0-Benin%20strategie-nationale-d%27intelligence-artificielle-et-des-megadonnees-2023-2027.pdf#page=35"
+   },
+   {
+    "title": "Maathis, 18 August 2026",
+    "url": "https://www.maathis.com/blog/intelligence-artificielle-benin-enjeux-juridiques"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Côte d'Ivoire",
+  "stage": "planned",
+  "name": "Legal rules on AI",
+  "date": "2026-06-25",
+  "text": "The digital minister said that work on the legal framework for AI was under way.",
+  "sources": [
+   {
+    "title": "Digital Mag, 25 June 2026",
+    "url": "https://digitalmag.ci/ouverture-des-journees-du-droit-numerique-2026-la-cote-divoire-veut-un-encadrer-de-lia/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Egypt",
+  "stage": "bill",
+  "name": "Bill on digital education and the uses of AI",
+  "date": "2026-11-22",
+  "text": "Submitted by a member of the House of Representatives. No vote was found.",
+  "sources": [
+   {
+    "title": "Al Shorouk, 22 November 2026",
+    "url": "https://www.shorouknews.com/news/view.aspx?cdate=22112026&id=e927e597-5a50-48ae-bc7b-cd7da6e76659"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Egypt",
+  "stage": "planned",
+  "name": "AI law",
+  "date": "2026-10-16",
+  "text": "The national strategy plans an AI law. In October 2026 the head of the ICT committee in parliament said that more than 80% of its articles were ready, and that it would go to the Cabinet next.",
+  "sources": [
+   {
+    "title": "EgyIn, 16 October 2026",
+    "url": "https://www.egyin.com/article/153991/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%85%D9%86-80-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D8%AF%D9%87-%D9%85%D8%B5%D8%B1-%D8%AA%D9%85%D9%87%D8%AF"
+   },
+   {
+    "title": "The policy, page 25",
+    "url": "https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf#page=25"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Equatorial Guinea",
+  "stage": "planned",
+  "name": "Law on AI",
+  "date": "2025-08-27",
+  "text": "The telecommunications ministry reviewed comments on a first draft. Later steps were not found.",
+  "sources": [
+   {
+    "title": "Real Equatorial Guinea, 27 August 2025",
+    "url": "https://realequatorialguinea.com/tecnologia/guinea-ecuatorial-da-los-primeros-pasos-para-disponer-de-una-ley-de-inteligencia-artificial/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Eswatini",
+  "stage": "planned",
+  "name": "Legislation on AI, robotics and space",
+  "date": "2025-08-04",
+  "text": "The ICT minister said the government plans it. Later steps were not found.",
+  "sources": [
+   {
+    "title": "TechAfrica News, 4 August 2025",
+    "url": "https://techafricanews.com/2025/08/04/eswatini-ramps-up-tech-reform-with-new-legislation-5g-rollout-and-coding-training-for-all/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Ethiopia",
+  "stage": "planned",
+  "name": "Proclamation on AI",
+  "date": "2024-06-27",
+  "text": "The national AI policy plans a proclamation, which is a national law. It would cover AI data, products, licensing and inspection.",
+  "sources": [
+   {
+    "title": "The policy, page 68",
+    "url": "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobo9d90-Ethiopian%20ai%20policy.pdf#page=68"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Gabon",
+  "stage": "bill",
+  "name": "Draft law on AI",
+  "date": "2026-12-18",
+  "text": "Presented in Libreville with the draft AI strategy. A national conference in March 2027 is due to refine them.",
+  "sources": [
+   {
+    "title": "L'Union, December 2026",
+    "url": "https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Ghana",
+  "stage": "bill",
+  "name": "Emerging Technologies Bill",
+  "date": "2025-11-05",
+  "text": "It covers AI, blockchain and other new technologies. In November 2025 the communications minister said it was under review by stakeholders and expected in Parliament in 2026. No later step was found.",
+  "sources": [
+   {
+    "title": "Citi Newsroom, 5 November 2025",
+    "url": "https://citinewsroom.com/2025/11/govt-to-lay-emerging-technologies-bill-before-parliament-in-2026/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Kenya",
+  "stage": "bill",
+  "name": "Artificial Intelligence Bill, 2026 (Senate Bill No. 4 of 2026)",
+  "date": "2026-11-26",
+  "text": "Published on 19 February 2026 and read for the first time on 2 April. On 7 October a Senate committee recommended that a national AI policy come first and that the bill not proceed. It was listed for a second reading on 26 November.",
+  "sources": [
+   {
+    "title": "Tech Africa, November 2026",
+    "url": "https://tech.africa/kenya-ai-bill-policy-status/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Lesotho",
+  "stage": "planned",
+  "name": "AI legislation",
+  "date": "2026-08-17",
+  "text": "The AI policy proposes a law that defines AI and sets out who is responsible for what.",
+  "sources": [
+   {
+    "title": "The policy, page 23",
+    "url": "https://www.gov.ls/download/artificial-intelligence-policy-final-17-08-2026/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Malawi",
+  "stage": "planned",
+  "name": "AI Bill",
+  "date": "2026-08-06",
+  "text": "The ICT minister said the government is drafting a bill on AI in public services, next to a national AI strategy.",
+  "sources": [
+   {
+    "title": "ITWeb Africa, 6 August 2026",
+    "url": "https://itweb.africa/article/malawi-drafts-ai-bill-to-govern-public-sector-tech/PmxVE7KEOnpqQY85"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Mauritius",
+  "stage": "planned",
+  "name": "AI Act",
+  "date": "2026-11-30",
+  "text": "The information technology minister said the government intends to introduce an AI Act. No date was given.",
+  "sources": [
+   {
+    "title": "TechAfrica News, 2 December 2026",
+    "url": "https://techafricanews.com/2026/12/02/mauritius-launches-national-ai-learning-portal-to-expand-digital-skills/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Morocco",
+  "stage": "planned",
+  "name": "Bill on AI and personal data",
+  "date": "2026-12-07",
+  "text": "The minister for AI told the House of Representatives that the government will bring a bill in 2027.",
+  "sources": [
+   {
+    "title": "CEA Digilaw, December 2026",
+    "url": "https://ceadigilaw.org/en/blog/morocco-announces-an-artificial-intelligence-bill-for-2027/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Mozambique",
+  "stage": "planned",
+  "name": "Law on AI",
+  "date": "2026-09-04",
+  "text": "The draft national strategy plans to write a law on AI, consult the public on it and submit it.",
+  "sources": [
+   {
+    "title": "The draft strategy, about page 122",
+    "url": "https://intic.gov.mz/wp-content/uploads/2026/08/Proposta-Draft-6-da-ENIA.docx"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Namibia",
+  "stage": "planned",
+  "name": "Artificial Intelligence Act",
+  "date": "2026-08-05",
+  "text": "In September 2025 the ICT ministry said that a draft had been written. In August 2026 the minister said that the national AI strategy comes before legislation.",
+  "sources": [
+   {
+    "title": "AllAfrica, 30 September 2025",
+    "url": "https://allafrica.com/stories/202509300377.html"
+   },
+   {
+    "title": "TechAfrica News, 5 August 2026",
+    "url": "https://techafricanews.com/2026/08/05/namibia-and-deloitte-discuss-ai-strategy-and-digital-infrastructure-development/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Nigeria",
+  "stage": "bill",
+  "name": "National Digital Economy and E-Governance Bill",
+  "date": "2026-10-27",
+  "text": "It covers digital government and includes rules for AI systems. In October 2026 a senator said it was at its third reading and could pass before the end of the year. No report of its signature was found.",
+  "sources": [
+   {
+    "title": "ThisDay, 9 July 2026",
+    "url": "https://www.thisdaylive.com/2026/07/09/national-digital-economy-and-e-governance-act-2026-ready-in-weeks/"
+   },
+   {
+    "title": "NALTF, 27 October 2026",
+    "url": "https://naltf.gov.ng/senate-targets-year-end-passage-of-digital-economy-bill/"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Sudan",
+  "stage": "bill",
+  "name": "Draft Data and Artificial Intelligence Regulation Law, 2026",
+  "date": "2026-11-02",
+  "text": "The Council of Ministers approved the draft. Later steps were not found.",
+  "sources": [
+   {
+    "title": "AllAfrica, 2 November 2026",
+    "url": "https://fr.allafrica.com/stories/202611020301.html"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ },
+ {
+  "country": "Zimbabwe",
+  "stage": "planned",
+  "name": "National AI Act",
+  "date": "2026-03-13",
+  "text": "The national AI strategy plans the act for its first phase, 2025 to 2027.",
+  "sources": [
+   {
+    "title": "The policy, page 33",
+    "url": "https://www.veritaszim.net/sites/veritas_d/files/Zimbabwe%20National%20Artificial%20Intelligence%20Strategy.pdf#page=33"
+   }
+  ],
+  "last_checked": "2026-12-24"
+ }
+]
