@@ -181,7 +181,7 @@ export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: 
       camera.aspect = width / height;
       const half = Math.tan((FIELD_OF_VIEW / 2) * (Math.PI / 180));
       // The plate always fits: across in a narrow space, and up and down in a wide one.
-      const distance = Math.max((PLATE * 1.06) / (half * camera.aspect), (PLATE * 0.92) / half);
+      const distance = Math.max((PLATE * 1.06) / (half * camera.aspect), (PLATE * 0.95) / half);
       camera.position.set(0, 0, distance);
       camera.lookAt(new Vector3(0, 0, 0));
       camera.updateProjectionMatrix();

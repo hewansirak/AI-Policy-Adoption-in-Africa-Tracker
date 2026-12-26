@@ -38,11 +38,11 @@ export default function Home() {
   return (
     <>
       <Story shapes={shapes} findings={findings({ countries: inOrder, topics, commitments }, now)}>
-        <h1 className="max-w-[15ch] font-display text-[clamp(3rem,6.9vw,7.25rem)]/[0.95] font-medium tracking-[-0.022em] text-balance">
+        <h1 className="max-w-[15ch] font-display text-[clamp(3rem,min(6.9vw,12.4svh),7.25rem)]/[0.95] font-medium tracking-[-0.022em] text-balance">
           {published} of {countries.length} African countries have published a national AI policy
         </h1>
-        <p className="mt-6 max-w-[42ch] text-lg/relaxed text-soft md:text-xl/relaxed">Read what each policy says in its own words, what it commits to and by when, and the source behind every status.</p>
-        <form action="/search" className="mt-8 flex max-w-md items-end gap-4 border-b border-ink pb-1 focus-within:border-link focus-within:shadow-[0_1px_0_var(--color-link)]">
+        <p className="mt-6 max-w-[42ch] text-lg/relaxed text-soft lg:text-[clamp(1.05rem,2.5svh,1.25rem)]/relaxed">Read what each policy says in its own words, what it commits to and by when, and the source behind every status.</p>
+        <form action="/search" className="mt-[clamp(1.25rem,3.5svh,2rem)] flex max-w-md items-end gap-4 border-b border-ink pb-1 focus-within:border-link focus-within:shadow-[0_1px_0_var(--color-link)]">
           <label className="flex-1 text-sm text-soft">Search inside the policies
             <input name="q" type="search" required autoComplete="off" placeholder="Try children or elections" className="block h-11 w-full bg-transparent text-lg text-ink outline-none placeholder:text-soft/80" />
           </label>

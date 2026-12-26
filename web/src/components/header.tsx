@@ -17,7 +17,7 @@ export function Header() {
   const path = usePathname();
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-30 bg-page after:pointer-events-none after:absolute after:inset-x-0 after:top-full after:h-5 after:bg-linear-to-b after:from-page after:to-transparent"
+    <header className="sticky top-0 z-30 bg-page after:pointer-events-none after:absolute after:inset-x-0 after:top-full after:h-3 after:bg-linear-to-b after:from-page after:to-transparent"
       onKeyDown={event => event.key === "Escape" && setOpen(false)}>
       <div className="mx-auto flex h-18 max-w-[1440px] items-center justify-between gap-6 px-5 md:px-10">
         <Link href="/" onClick={() => setOpen(false)} className="shrink-0 font-display text-[22px] font-semibold tracking-[-0.01em] outline-offset-4 outline-focus focus-visible:outline-3">

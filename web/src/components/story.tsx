@@ -32,11 +32,11 @@ export function Story({ shapes, findings, children }: Props) {
   if (!finding) return null;
   return (
     <section className="mx-auto max-w-[1600px] lg:grid lg:grid-cols-[minmax(0,6fr)_minmax(0,7fr)]">
-      <div className="flex flex-col justify-center px-5 pt-8 pb-6 md:px-10 lg:min-h-[calc(100svh-4.5rem)] lg:py-10 lg:pr-0">{children}</div>
+      <div className="flex flex-col justify-center px-5 pt-8 pb-6 md:px-10 lg:min-h-[calc(100svh-4.5rem)] lg:py-6 lg:pr-0">{children}</div>
       <div className="z-10 bg-page max-lg:sticky max-lg:top-18 max-lg:border-b max-lg:border-line lg:col-start-2 lg:row-span-2 lg:row-start-1">
         <div className="flex h-[48svh] flex-col lg:sticky lg:top-18 lg:h-[calc(100svh-4.5rem)]">
           <div className="min-h-0 flex-1"><Relief shapes={shapes} places={finding.places} turn={TURNS[active] ?? 0} /></div>
-          <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1 px-5 pb-4 text-[13px]/snug text-soft lg:pb-8 lg:text-sm" aria-label="What the colours mean">
+          <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1 px-5 pb-4 text-[13px]/snug text-soft lg:pb-5 lg:text-sm" aria-label="What the colours mean">
             {finding.keys.map(key => (
               <li key={key.name} className="flex items-center gap-2">
                 <i className={`size-3 rounded-[3px] ring-1 ring-soft/40 ${BACKGROUND[key.colour]}`} />
