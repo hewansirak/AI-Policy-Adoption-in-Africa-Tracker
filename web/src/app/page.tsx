@@ -38,7 +38,7 @@ export default function Home() {
   return (
     <>
       <Story shapes={shapes} findings={findings({ countries: inOrder, topics, commitments }, now)}>
-        <h1 className="max-w-[15ch] font-display text-[clamp(3rem,min(6.9vw,12.4svh),7.25rem)]/[0.95] font-medium tracking-[-0.022em] text-balance">
+        <h1 className="max-w-[15ch] font-display text-[clamp(2.25rem,11vw,3.5rem)]/[0.99] font-semibold tracking-[-0.035em] [word-spacing:0.05em] sm:text-[min(5.5vw,11.6svh,5.75rem)] text-balance">
           {published} of {countries.length} African countries have published a national AI policy
         </h1>
         <p className="mt-6 max-w-[42ch] text-lg/relaxed text-soft lg:text-[clamp(1.05rem,2.5svh,1.25rem)]/relaxed">Read what each policy says in its own words, what it commits to and by when, and the source behind every status.</p>
@@ -50,7 +50,7 @@ export default function Home() {
         </form>
       </Story>
 
-      <section className="bg-tint py-20 md:py-28">
+      <section className="border-t border-line py-20 md:py-28">
         <div className={WIDE}>
           <h2 className={HEADING}>Explore all {countries.length} countries</h2>
           <p className="mt-5 mb-10 max-w-[60ch] text-lg text-soft">
@@ -61,14 +61,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="border-t border-line py-20 md:py-28">
         <div className={WIDE}>
           <h2 className={HEADING}>Published policies, year by year</h2>
           <p className="mt-5 max-w-[60ch] text-lg text-soft">Counted by the date each one was approved, launched or posted. Egypt and Mauritius had earlier strategies, which are not counted here.</p>
           <ol className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
             {publishedByYear(countries).map(({ year, countries: list }) => (
               <li key={year} className="border-t-2 border-mark pt-4">
-                <h3 className="flex items-baseline justify-between font-display text-5xl font-medium tracking-tight">{year}<span className="font-sans text-base tracking-normal text-soft">{list.length}</span></h3>
+                <h3 className="flex items-baseline justify-between font-display text-4xl font-semibold tracking-[-0.035em]">{year}<span className="font-sans text-base tracking-normal text-soft">{list.length}</span></h3>
                 <ul className="mt-5 space-y-2.5 text-lg">{list.map(c => <li key={c.slug}><Link href={`/countries/${c.slug}`} className={LINK}>{c.country}</Link></li>)}</ul>
               </li>
             ))}

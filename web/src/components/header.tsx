@@ -20,7 +20,7 @@ export function Header() {
     <header className="sticky top-0 z-30 bg-page after:pointer-events-none after:absolute after:inset-x-0 after:top-full after:h-3 after:bg-linear-to-b after:from-page after:to-transparent"
       onKeyDown={event => event.key === "Escape" && setOpen(false)}>
       <div className="mx-auto flex h-18 max-w-[1440px] items-center justify-between gap-6 px-5 md:px-10">
-        <Link href="/" onClick={() => setOpen(false)} className="shrink-0 font-display text-[22px] font-semibold tracking-[-0.01em] outline-offset-4 outline-focus focus-visible:outline-3">
+        <Link href="/" onClick={() => setOpen(false)} className="shrink-0 font-display text-[19px] font-semibold tracking-[-0.02em] outline-offset-4 outline-focus focus-visible:outline-3">
           African AI policy tracker
         </Link>
         <button type="button" aria-expanded={open} aria-controls="pages" onClick={() => setOpen(!open)} className="-mr-2 h-11 cursor-pointer px-2 font-medium outline-focus focus-visible:outline-3 md:hidden">
