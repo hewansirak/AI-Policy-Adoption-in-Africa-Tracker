@@ -14,25 +14,55 @@ Other trackers often contradict each other. This one shows, for every country, w
 - **Map and list.** 55 countries by policy status, AI bills and laws, data protection law, internet use or the African Union's data convention. Search ignores accents and knows other names, such as Ivory Coast or RDC.
 - **Topics.** What 16 policies say on 14 topics, such as health, jobs and African languages. Every summary has the policy's own words under it and a link to the page.
 - **Commitments.** 44 commitments with a target date, from 11 policies, and what public sources show about the ones whose date has passed.
-- **AI bills and laws.** Bills, drafts and plans for laws about AI, each with its source, on the map and in each country's panel.
+- **AI bills and laws.** Bills, drafts and plans for laws about AI, each with its source, on the map and on each country's page.
 - **Search inside the documents.** 18 documents and 1,247 pages in English, French, Portuguese, Arabic and Amharic. A search for "women" also finds "femmes", "mulheres", "المرأة" and "ሴቶች".
 - **Compare.** Up to three countries side by side.
-- **Addresses you can share.** Every country, topic, search and comparison has its own, such as `#kenya`, `#topics-health` or `#compare-kenya-ghana`.
-- **Open data.** Four CSV files.
+- **Addresses you can share.** Every country, topic, search and comparison has its own, such as `/countries/kenya`, `/topics/health` or `/compare/kenya/ghana`. Links to the first version, such as `#kenya`, still work.
+- **Open data.** Four CSV files and a JSON API.
 
 ![What 16 policies say, topic by topic](docs/topics.png)
 
+## How it is built
+
+| Part | Built with |
+| --- | --- |
+| Pages (`web/`) | Next.js, React, TypeScript, Tailwind CSS, and three.js for the raised map |
+| API (`server/`) | NestJS and TypeScript |
+| Shared types and calculations (`shared/`) | TypeScript, used by the pages, the API, the tools and the tests |
+| Tests | Vitest for the code and the API, Playwright for the pages |
+
+The pages are built ahead of time from the data, so they open quickly on a slow connection. The API searches the 1,247 pages of policy text and makes the CSV files. Both run in one Vercel project, set up in `vercel.json`.
+
 ## Run it
 
-You need [Node.js](https://nodejs.org) 22 or newer. The site is plain HTML, CSS and JavaScript, with no framework and no build step.
+You need [Node.js](https://nodejs.org) 22.18 or newer.
 
 ```
 npm install
-npm start        # open http://localhost:8000
-npm run check    # check the data
-npm test         # check the data, the code and the page in Chrome
-npm run links    # open every link and report broken or changed ones
+npm run dev         # open http://localhost:3000
+npm run check       # check the data
+npm test            # test the calculations, the tools and the API
+npm run build       # build everything
+npm run links       # open every link and report broken or changed ones
 ```
+
+To test the pages in a browser, build them with the address of the local API first:
+
+```
+npx playwright install chromium
+API_URL=http://localhost:3001 npm run build
+npm run test:pages
+```
+
+## The API
+
+| Address | What it gives |
+| --- | --- |
+| `/api/countries`, `/api/countries/kenya` | Every country, or one, with its laws and figures |
+| `/api/topics` | What each policy says, by topic |
+| `/api/commitments`, `/api/ai-laws`, `/api/changes` | The other records |
+| `/api/search?q=women&country=kenya` | Pages of the policies that have the words, in any of the five languages |
+| `/api/downloads/countries.csv` | A CSV file. Also `topics`, `commitments` and `ai-laws` |
 
 ## How mistakes are caught
 
@@ -52,7 +82,7 @@ npm run links    # open every link and report broken or changed ones
 3. Run `python3 tools/build_text.py <folder>`. It takes the text out of the PDF, removes headers and page numbers, and joins words that were split across lines. It needs `pdftotext`, and `pypdf` for Arabic.
 4. Add its topics to `data/topics.json` and its commitments to `data/commitments.json`.
 
-**An AI bill or law.** Open its source, then add or edit its record in `data/ai-laws.json`. `stage` is `law`, `bill` or `planned`, as defined in `js/config.js`. `date` is the latest step found, and `text` says what happened.
+**An AI bill or law.** Open its source, then add or edit its record in `data/ai-laws.json`. `stage` is `law`, `bill` or `planned`, as defined in `shared/src/config.ts`. `date` is the latest step found, and `text` says what happened.
 
 **A commitment whose date has passed.** Look for a public update, then set `result`, `found`, `evidence` and `last_checked`.
 
@@ -63,10 +93,10 @@ Run `npm test` at the end.
 | Folder | What is in it |
 | --- | --- |
 | `data/` | The records, one file per subject, and the policy texts in `data/text/` |
-| `js/` | The page. `main.js` starts it, `router.js` follows the address, and `config.js` holds the settings and definitions |
-| `css/` | Styles, with light and dark modes |
-| `tools/` | Data checks, link checks, the text and map scripts, and a local server |
-| `tests/` | Automatic tests |
+| `shared/` | Types, labels and calculations. `config.ts` holds the settings and definitions |
+| `server/` | The API: countries, records, search and downloads |
+| `web/` | The pages in `src/app/`, and what they are made of in `src/components/` |
+| `tools/` | Data checks, link checks, and the text and map scripts |
 | `.github/workflows/` | Runs the tests on every change, and the weekly check |
 
 ## Data
@@ -75,7 +105,7 @@ Run `npm test` at the end.
 
 | Field | Meaning |
 | --- | --- |
-| `status` | One of six stages, defined in `js/config.js` |
+| `status` | One of six stages, defined in `shared/src/config.ts` |
 | `key_date` | Date of the latest step found: year, month or full date |
 | `event` | What happened on that date |
 | `policy_text_url` | The policy itself, if it is online |
@@ -107,8 +137,8 @@ Run `npm test` at the end.
 
 ## Before you put it online
 
-- Citations use the address the site is opened from, so there is nothing to change for them.
-- `CORRECTIONS_URL` in `js/config.js` is the page where people report mistakes.
+- `SITE_URL` in `shared/src/config.ts` is the address used in citations and shared links.
+- `CORRECTIONS_URL` in `shared/src/config.ts` is the page where people report mistakes.
 
 ## Known limits
 
