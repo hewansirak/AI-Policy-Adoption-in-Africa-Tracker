@@ -34,7 +34,7 @@ export const plural = (number: number, word: string) => `${number.toLocaleString
 export const byName = (a: { country: string }, b: { country: string }) => a.country.localeCompare(b.country, "en");
 
 /** The title and its years. The invisible marks around the dash keep "2025–2030" on one line. */
-export const documentTitle = (c: CountryRecord) => c.title + (c.years ? `, ${c.years.replace("-", "\u2060–\u2060")}` : "");
+export const documentTitle = (c: Pick<CountryRecord, "title" | "years">) => c.title + (c.years ? `, ${c.years.replace("-", "\u2060–\u2060")}` : "");
 
 /** Link to one page of a policy. Browsers open a PDF at that page. */
 export const pageLink = (url: string, page?: number) => (url && page && /\.pdf$/i.test(url) ? `${url}#page=${page}` : url);

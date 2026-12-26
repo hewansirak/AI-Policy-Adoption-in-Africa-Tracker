@@ -17,6 +17,8 @@ interface Meaning {
   meaning: string;
 }
 
+export const SITE_URL = "https://ai-policy-adoption-in-africa-tracke.vercel.app";
+
 // Where people report mistakes.
 export const CORRECTIONS_URL = "https://github.com/hewansirak/AI-Policy-Adoption-in-Africa-Tracker/issues";
 
