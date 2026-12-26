@@ -53,9 +53,22 @@ function solid(shape: Shape): { body: BufferGeometry; edge: BufferGeometry } {
   return { body: new ExtrudeGeometry(path.toShapes(), { depth: 1, bevelEnabled: false }), edge: outline(rings) };
 }
 
-/** Fails on a computer without a graphics chip, where drawing would hold up the whole page. The flat map stays there instead. */
-export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: boolean): Relief {
-  const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "low-power", failIfMajorPerformanceCaveat: true });
+// The names of programs that draw 3D pictures without a graphics chip. They would hold up the whole page.
+const NO_CHIP = /swiftshader|llvmpipe|softpipe|software|basic render/i;
+const SLOW = 250, SLOW_FRAMES = 4;
+
+function hasChip(renderer: WebGLRenderer): boolean {
+  const context = renderer.getContext(), names = context.getExtension("WEBGL_debug_renderer_info");
+  return !names || !NO_CHIP.test(String(context.getParameter(names.UNMASKED_RENDERER_WEBGL)));
+}
+
+/** Fails without a graphics chip, and calls "giveUp" if drawing turns out to be slow. The flat map stays there instead. */
+export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: boolean, giveUp: () => void): Relief {
+  const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "low-power" });
+  if (!hasChip(renderer)) {
+    renderer.dispose();
+    throw new Error("No graphics chip");
+  }
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = VSMShadowMap;
   const scene = new Scene(), camera = new PerspectiveCamera(FIELD_OF_VIEW, 1, 100, 6000), table = new Group();
@@ -94,7 +107,7 @@ export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: 
     return { mesh, material, height: FLAT, colour: new Color(), delay: 0 };
   });
 
-  let palette: Palette | undefined, places: Place[] = [], hovered = -1, frame = 0, first = true, before = 0;
+  let palette: Palette | undefined, places: Place[] = [], hovered = -1, frame = 0, first = true, before = 0, slow = 0;
   const aim = new Vector2(-0.35, 0.45), at = aim.clone();
   let turn = 0, wantedTurn = 0;
 
@@ -108,6 +121,8 @@ export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: 
   };
 
   const tick = (now: number) => {
+    slow = now - before > SLOW ? slow + 1 : 0;
+    if (slow >= SLOW_FRAMES) return giveUp();
     const step = Math.min((now - before) / 1000 || 0.016, 0.25);
     before = now;
     const move = still ? 1 : 1 - Math.exp(-step * 5);

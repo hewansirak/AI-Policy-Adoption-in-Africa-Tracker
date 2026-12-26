@@ -50,7 +50,12 @@ export function Relief({ shapes, places, turn }: Props) {
 
     void import("@/lib/relief-scene").then(({ createRelief }) => {
       if (stopped) return;
-      const made = createRelief(surface, shapes, still);
+      const made = createRelief(surface, shapes, still, () => {
+        observer?.disconnect();
+        drawing.current?.dispose();
+        drawing.current = null;
+        setReady(false);
+      });
       drawing.current = made;
       made.paint(readPalette(frame));
       made.show(now.current.places, now.current.turn);
