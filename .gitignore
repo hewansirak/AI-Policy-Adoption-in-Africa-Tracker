@@ -1,1 +1,10 @@
 node_modules/
+dist/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+test-results/
+playwright-report/
+.DS_Store
+.env*
