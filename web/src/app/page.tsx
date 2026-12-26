@@ -1,7 +1,9 @@
+import Form from "next/form";
 import Link from "next/link";
-import { Suspense } from "react";
 import { comingUp, dueBy, findings, formatDate, listWords, mapFacts, plural, publishedByYear, type Change } from "@tracker/shared";
-import { ExploreMap, MapAndKey } from "@/components/explore-map";
+import { ExploreMap } from "@/components/explore-map";
+import { CountryLink } from "@/components/labels";
+import { OldLinks } from "@/components/old-links";
 import { Story } from "@/components/story";
 import { changes, commitments, countries, day, shapes, topics } from "@/lib/data";
 import { HEADING, LINK, WIDE } from "@/lib/styles";
@@ -9,11 +11,6 @@ import { HEADING, LINK, WIDE } from "@/lib/styles";
 export const revalidate = 86_400;
 
 const FIRST_CHANGES = 6, NEXT = 6;
-
-function CountryLink({ name }: { name: string }) {
-  const country = countries.find(c => c.country === name);
-  return country ? <Link href={`/countries/${country.slug}`} className={LINK}>{name}</Link> : <b className="font-semibold">{name}</b>;
-}
 
 const Dated = ({ date, label, children }: { date: string; label: string; children: React.ReactNode }) => (
   <li className="grid gap-x-6 gap-y-1 border-t border-line py-5 sm:grid-cols-[9.5rem_1fr]">
@@ -37,17 +34,18 @@ export default function Home() {
   const now = day(), next = comingUp(commitments, now).slice(0, NEXT);
   return (
     <>
+      <OldLinks slugs={countries.map(c => c.slug)} />
       <Story shapes={shapes} findings={findings({ countries: inOrder, topics, commitments }, now)}>
         <h1 className="max-w-[15ch] font-display text-[clamp(2.25rem,11vw,3.5rem)]/[0.99] font-semibold tracking-[-0.035em] [word-spacing:0.05em] sm:text-[min(5.5vw,11.6svh,5.75rem)] text-balance">
           {published} of {countries.length} African countries have published a national AI policy
         </h1>
         <p className="mt-6 max-w-[42ch] text-lg/relaxed text-soft lg:text-[clamp(1.05rem,2.5svh,1.25rem)]/relaxed">Read what each policy says in its own words, what it commits to and by when, and the source behind every status.</p>
-        <form action="/search" className="mt-[clamp(1.25rem,3.5svh,2rem)] flex max-w-md items-end gap-4 border-b border-ink pb-1 focus-within:border-link focus-within:shadow-[0_1px_0_var(--color-link)]">
+        <Form action="/search" className="mt-[clamp(1.25rem,3.5svh,2rem)] flex max-w-md items-end gap-4 border-b border-ink pb-1 focus-within:border-link focus-within:shadow-[0_1px_0_var(--color-link)]">
           <label className="flex-1 text-sm text-soft">Search inside the policies
             <input name="q" type="search" required autoComplete="off" placeholder="Try children or elections" className="block h-11 w-full bg-transparent text-lg text-ink outline-none placeholder:text-soft/80" />
           </label>
           <button className="h-11 cursor-pointer font-medium text-link outline-focus focus-visible:outline-3">Search</button>
-        </form>
+        </Form>
       </Story>
 
       <section className="border-t border-line py-20 md:py-28">
@@ -57,7 +55,7 @@ export default function Home() {
             {waiting.length > 0 && <>A second check has confirmed {countries.length - waiting.length} of {countries.length} country statuses.{waiting.length <= 3 && ` Waiting for a second source: ${listWords(waiting)}.`} </>}
             Open the source before you rely on a fact.
           </p>
-          <Suspense fallback={<MapAndKey {...map} />}><ExploreMap {...map} /></Suspense>
+          <ExploreMap {...map} />
         </div>
       </section>
 

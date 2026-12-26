@@ -1,7 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Sans } from "next/font/google";
+import { Suspense } from "react";
 import { Footer } from "@/components/footer";
+import { FollowAddress } from "@/components/follow-address";
 import { Header } from "@/components/header";
+import { SITE_URL } from "@tracker/shared";
 import "./globals.css";
 
 const sans = Instrument_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-sans-face", display: "swap" });
@@ -10,7 +13,7 @@ const NAME = "African AI policy tracker";
 const DESCRIPTION = "Which African countries have a national AI policy, what each one says and commits to, and the source for every status.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ai-policy-adoption-in-africa-tracke.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: { default: NAME, template: `%s | ${NAME}` },
   description: DESCRIPTION,
   openGraph: { title: NAME, description: DESCRIPTION, siteName: NAME, type: "website" },
@@ -29,6 +32,7 @@ export default function Layout({ children }: LayoutProps<"/">) {
         <Header />
         <main id="content" tabIndex={-1} className="outline-none">{children}</main>
         <Footer />
+        <Suspense><FollowAddress /></Suspense>
       </body>
     </html>
   );

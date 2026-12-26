@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
 import { useState, type PointerEvent } from "react";
 import { findLayer, LAYER_MENU, LAYERS, slugify, type Layer, type MapFacts, type Shape } from "@tracker/shared";
+import { useAddress } from "@/lib/address";
 import { BACKGROUND, FILL, LETTERS } from "@/lib/palette";
 import { FIELD, LINK } from "@/lib/styles";
 
@@ -12,20 +13,13 @@ interface Props {
   countries: MapFacts[];
 }
 
-/** Keeps the choice in the address, so it can be shared and the back button works. */
-function remember(layer: string, show = "") {
-  const words = new URLSearchParams({ map: layer, ...(show && { show }) });
-  window.history.replaceState(null, "", `?${words}`);
-}
+const WORDS = ["map", "show"] as const;
 
 /** The map and its key, as chosen in the address: "/?map=law&show=Law adopted". */
-export function ExploreMap(props: Props) {
-  const words = useSearchParams();
-  return <MapAndKey {...props} layer={findLayer(words.get("map") ?? "")} picked={words.get("show") ?? ""} />;
-}
-
-export function MapAndKey({ shapes, countries, layer = LAYERS[0] as Layer, picked = "" }: Props & { layer?: Layer; picked?: string }) {
+export function ExploreMap({ shapes, countries }: Props) {
   const router = useRouter();
+  const [{ map, show: picked }, choose] = useAddress(WORDS);
+  const layer = findLayer(map) ?? (LAYERS[0] as Layer);
   const [tip, setTip] = useState<{ country: MapFacts; x: number; y: number } | null>(null);
   const bySlug = new Map(countries.map(c => [c.slug, c]));
   const count = (name: string) => countries.filter(c => layer.of(c) === name).length;
@@ -42,7 +36,7 @@ export function MapAndKey({ shapes, countries, layer = LAYERS[0] as Layer, picke
       <div className="lg:pt-4">
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
           <label className="block text-sm text-soft">Colour the map by
-            <select id="layer" className={FIELD} value={layer.id} onChange={event => remember(event.target.value)}>
+            <select id="layer" className={FIELD} value={layer.id} onChange={event => choose({ map: event.target.value, show: "" })}>
               {LAYER_MENU.map(([heading, ids]) => (
                 <optgroup key={heading} label={heading}>{ids.map(id => <option key={id} value={id}>{findLayer(id)?.name}</option>)}</optgroup>
               ))}
@@ -58,7 +52,7 @@ export function MapAndKey({ shapes, countries, layer = LAYERS[0] as Layer, picke
         <ul className="mt-8 border-t border-line" aria-label="Show one group on the map">
           {layer.groups.map(({ name, colour }) => (
             <li key={name} className="border-b border-line">
-              <button type="button" aria-pressed={name === picked} onClick={() => remember(layer.id, name === picked ? "" : name)}
+              <button type="button" aria-pressed={name === picked} onClick={() => choose({ map: layer.id, show: name === picked ? "" : name })}
                 className="flex w-full cursor-pointer items-center gap-3 py-3 text-left outline-focus transition-[padding,background-color] duration-200 hover:bg-hover hover:px-3 focus-visible:outline-3 aria-pressed:bg-hover aria-pressed:px-3">
                 <i className={`size-4 shrink-0 rounded-[4px] ring-1 ring-soft/40 ${BACKGROUND[colour]}`} />
                 <span className="flex-1">{name}</span>
