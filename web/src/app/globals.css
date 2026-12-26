@@ -4,29 +4,28 @@
 @theme {
   --color-*: initial;
   --color-white: #fff;
-  --color-page: light-dark(#fff, #0c1130);
-  --color-ink: light-dark(#10163a, #eef0ff);
-  --color-soft: light-dark(#525a80, #b1b8dd);
-  --color-line: light-dark(#d5d9ea, #2c3566);
-  --color-tint: light-dark(#f3f5fd, #121840);
-  --color-plate: light-dark(#eceffc, #1a2256);
-  --color-hover: light-dark(#e2e6fa, #1f2859);
-  --color-link: light-dark(#1c2fb8, #aab8ff);
-  --color-alert: light-dark(#855600, #f7cf7a);
-  --color-focus: light-dark(#d1442f, #ffb3a9);
-  --color-sea: light-dark(#131d78, #101858);
-  --color-mark: light-dark(#2a3fd0, #9fafff);
-  --color-found: light-dark(#ffe48a, #6a5200);
+  --color-page: #fff;
+  --color-ink: #10163a;
+  --color-soft: #525a80;
+  --color-line: #d5d9ea;
+  --color-tint: #f6f7fd;
+  --color-hover: #e2e6fa;
+  --color-link: #1c2fb8;
+  --color-alert: #855600;
+  --color-focus: #d1442f;
+  --color-sea: #131d78;
+  --color-mark: #2a3fd0;
+  --color-found: #ffe48a;
 
   /* The map. The more a colour stands out from the page, the further along the country is. */
-  --color-s1: light-dark(#17259a, #fff);
-  --color-s2: light-dark(#3f57de, #b9c5ff);
-  --color-s3: light-dark(#7c90f8, #8b9dff);
-  --color-s4: light-dark(#adbbfd, #6b82f7);
+  --color-s1: #17259a;
+  --color-s2: #3f57de;
+  --color-s3: #7c90f8;
+  --color-s4: #adbbfd;
   --color-s5: #f7c65b;
-  --color-s6: light-dark(#d9dff4, #3c4fc6);
+  --color-s6: #d9dff4;
   --color-s0: #9a9cab;
 
-  --font-display: var(--font-serif-face), Georgia, serif;
+  --font-display: var(--font-sans-face), system-ui, sans-serif;
   --font-sans: var(--font-sans-face), "Noto Sans Ethiopic", "Noto Sans Arabic", system-ui, sans-serif;
 }

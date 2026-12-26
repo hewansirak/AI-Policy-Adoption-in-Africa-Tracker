@@ -17,7 +17,7 @@ function readPalette(box: HTMLElement): Palette {
     probe.className = name;
     return getComputedStyle(probe).backgroundColor;
   };
-  const palette = { ...Object.fromEntries(COLOURS.map(c => [c, read(BACKGROUND[c])])), plate: read("bg-plate"), under: read("bg-line"), edge: read("bg-page") } as Palette;
+  const palette = { ...Object.fromEntries(COLOURS.map(c => [c, read(BACKGROUND[c])])), edge: read("bg-page"), shadow: read("bg-sea") } as Palette;
   probe.remove();
   return palette;
 }
@@ -45,26 +45,23 @@ export function Relief({ shapes, places, turn }: Props) {
   useEffect(() => {
     const frame = box.current, surface = canvas.current;
     if (!frame || !surface) return;
-    const dark = matchMedia("(prefers-color-scheme: dark)"), still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let stopped = false, observer: ResizeObserver | undefined;
-    const paint = () => drawing.current?.paint(readPalette(frame), dark.matches);
 
     void import("@/lib/relief-scene").then(({ createRelief }) => {
       if (stopped) return;
       const made = createRelief(surface, shapes, still);
       drawing.current = made;
-      paint();
+      made.paint(readPalette(frame));
       made.show(now.current.places, now.current.turn);
       observer = new ResizeObserver(() => made.resize(frame.clientWidth, frame.clientHeight));
       observer.observe(frame);
-      dark.addEventListener("change", paint);
       setReady(true);
     }).catch(() => { /* Without 3D graphics, the plain map stays. */ });
 
     return () => {
       stopped = true;
       observer?.disconnect();
-      dark.removeEventListener("change", paint);
       drawing.current?.dispose();
       drawing.current = null;
     };
@@ -100,7 +97,7 @@ export function Relief({ shapes, places, turn }: Props) {
   return (
     <div ref={box} className={`relative size-full touch-pan-y ${shown ? "cursor-pointer" : ""}`} onPointerMove={follow} onPointerLeave={leave} onClick={event => open(event as unknown as PointerEvent)}>
       <div className={`absolute inset-0 grid place-items-center transition-opacity duration-700 ${ready ? "opacity-0" : ""}`}>
-        <div className="aspect-square h-[82%] max-w-full rounded-full bg-plate"><FlatMap shapes={shapes} places={places} className="size-full scale-90" /></div>
+        <div className="h-[82%] w-full"><FlatMap shapes={shapes} places={places} className="size-full" /></div>
       </div>
       <canvas ref={canvas} aria-hidden="true" className={`absolute inset-0 size-full transition-opacity duration-700 ${ready ? "" : "opacity-0"}`} />
       {shown && (

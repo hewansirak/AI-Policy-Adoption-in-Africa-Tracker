@@ -31,11 +31,10 @@ export function Story({ shapes, findings, children }: Props) {
   const finding = findings[active] ?? findings[0];
   if (!finding) return null;
   return (
-    <section className="mx-auto max-w-[1600px] lg:grid lg:grid-cols-[minmax(0,6fr)_minmax(0,7fr)]">
-      <div className="flex flex-col justify-center px-5 pt-8 pb-6 md:px-10 lg:min-h-[calc(100svh-4.5rem)] lg:py-6 lg:pr-0">{children}</div>
-      <div className="z-10 bg-page max-lg:sticky max-lg:top-18 max-lg:border-b max-lg:border-line lg:col-start-2 lg:row-span-2 lg:row-start-1">
-        <div className="flex h-[48svh] flex-col lg:sticky lg:top-18 lg:h-[calc(100svh-4.5rem)]">
-          <div className="min-h-0 flex-1"><Relief shapes={shapes} places={finding.places} turn={TURNS[active] ?? 0} /></div>
+    <section className="mx-auto max-w-[1600px] sm:grid sm:grid-cols-[minmax(0,6fr)_minmax(0,7fr)]">
+      <div className="z-10 bg-page max-sm:sticky max-sm:top-18 max-sm:after:pointer-events-none max-sm:after:absolute max-sm:after:inset-x-0 max-sm:after:top-full max-sm:after:h-8 max-sm:after:bg-linear-to-b max-sm:after:from-page max-sm:after:to-page/0 sm:col-start-2 sm:row-span-2 sm:row-start-1">
+        <div className="flex h-[46svh] flex-col sm:sticky sm:top-18 sm:h-[calc(100svh-4.5rem)] sm:justify-center">
+          <div className="min-h-0 flex-1 sm:max-h-[58vw]"><Relief shapes={shapes} places={finding.places} turn={TURNS[active] ?? 0} /></div>
           <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1 px-5 pb-4 text-[13px]/snug text-soft lg:pb-5 lg:text-sm" aria-label="What the colours mean">
             {finding.keys.map(key => (
               <li key={key.name} className="flex items-center gap-2">
@@ -46,10 +45,11 @@ export function Story({ shapes, findings, children }: Props) {
           </ul>
         </div>
       </div>
-      <ol ref={text} className="px-5 md:px-10 lg:pr-0 lg:pb-[12svh]">
+      <div className="flex flex-col justify-center px-5 pt-6 pb-10 sm:col-start-1 sm:row-start-1 sm:min-h-[calc(100svh-4.5rem)] sm:py-6 sm:pr-0 md:pl-10">{children}</div>
+      <ol ref={text} className="px-5 sm:col-start-1 sm:row-start-2 sm:pr-0 sm:pb-[12svh] md:pl-10">
         {findings.map((f, i) => (
-          <li key={f.id} data-index={i} className="flex min-h-[62svh] flex-col justify-center py-10 lg:min-h-[78svh]">
-            <h2 className="max-w-[19ch] font-display text-[clamp(2.1rem,4vw,4.25rem)]/[1.02] font-medium tracking-[-0.015em] text-balance">{f.title}</h2>
+          <li key={f.id} data-index={i} className="flex min-h-[62svh] flex-col justify-center py-10 sm:min-h-[78svh]">
+            <h2 className="max-w-[19ch] font-display text-[clamp(1.9rem,3.5vw,3.5rem)]/[1.06] font-semibold tracking-[-0.03em] [word-spacing:0.04em] text-balance">{f.title}</h2>
             <p className="mt-5 max-w-[46ch] text-lg/relaxed text-soft">{f.text}</p>
             <Link href={f.link.href} className="mt-6 self-start border-b border-current pb-0.5 font-medium text-link outline-offset-4 outline-focus transition-[border-color] hover:border-transparent focus-visible:outline-3">{f.link.text}</Link>
           </li>

@@ -1,19 +1,19 @@
 // The raised map on the front page, drawn with three.js. Heights and colours come from the data.
 import {
-  AmbientLight, BufferGeometry, CircleGeometry, Color, CylinderGeometry, DirectionalLight, ExtrudeGeometry, Float32BufferAttribute, Group, LineBasicMaterial, LineSegments,
-  Mesh, MeshBasicMaterial, MeshLambertMaterial, PerspectiveCamera, PointLight, Raycaster, Scene, ShapePath, Vector2, Vector3, VSMShadowMap, WebGLRenderer,
+  AmbientLight, BufferGeometry, CircleGeometry, Color, DirectionalLight, ExtrudeGeometry, Float32BufferAttribute, Group, LineBasicMaterial, LineSegments,
+  Mesh, MeshLambertMaterial, PerspectiveCamera, PointLight, Raycaster, Scene, ShadowMaterial, ShapePath, Vector2, Vector3, VSMShadowMap, WebGLRenderer,
 } from "three";
 import type { Colour, Place, Shape } from "@tracker/shared";
 
-/** The map is drawn on a square of this size, and stands on a round plate. */
-const SIZE = 640, PLATE = 356, DEPTH = 44, FLAT = 3;
+/** The map is drawn on a square of this size. REACH is how far it goes from its middle once it is tilted. */
+const SIZE = 640, REACH = 330, DEPTH = 44, FLAT = 3;
 const FIELD_OF_VIEW = 20, TILT = 0.6;
 
-export type Palette = Record<Colour | "plate" | "under" | "edge", string>;
+export type Palette = Record<Colour | "edge" | "shadow", string>;
 
 export interface Relief {
   show: (places: Place[], turn: number) => void;
-  paint: (palette: Palette, dark: boolean) => void;
+  paint: (palette: Palette) => void;
   resize: (width: number, height: number) => void;
   /** Moves the light. Both numbers go from -1 to 1. */
   light: (x: number, y: number) => void;
@@ -74,18 +74,13 @@ export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: 
   const lamp = new PointLight(0xffffff, 0, 420, 0.6);
   scene.add(lamp);
 
-  const plateMaterial = new MeshLambertMaterial();
-  const plate = new Mesh(new CylinderGeometry(PLATE, PLATE, 7, 200), plateMaterial);
-  plate.rotation.x = Math.PI / 2;
-  plate.position.z = -3.5;
-  plate.receiveShadow = true;
-  // A soft second edge under the plate, away from the light.
-  const underMaterial = new MeshBasicMaterial({ transparent: true, opacity: 0.45 });
-  const under = new Mesh(new CircleGeometry(PLATE, 200), underMaterial);
-  under.position.set(6, -14, -20);
-  table.add(plate, under);
+  // The map stands on the page itself: the floor shows nothing but the shadows.
+  const floorMaterial = new ShadowMaterial({ transparent: true, opacity: 0.2 });
+  const floor = new Mesh(new CircleGeometry(REACH * 2, 64), floorMaterial);
+  floor.receiveShadow = true;
+  table.add(floor);
 
-  const edgeMaterial = new LineBasicMaterial({ transparent: true, opacity: 0.7 });
+  const edgeMaterial = new LineBasicMaterial({ transparent: true, opacity: 0.8 });
   const countries = shapes.map((shape, index) => {
     const { body, edge } = solid(shape);
     const material = new MeshLambertMaterial();
@@ -106,7 +101,7 @@ export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: 
     sun.position.set(at.x * 620, at.y * 620, 900);
     table.rotation.set(-TILT + at.y * 0.02, 0, 0);
     table.rotateZ(turn + at.x * 0.03);
-    // The light turns with the table, so the shadows stay on the plate.
+    // The light turns with the table, so the shadows keep their length.
     sun.position.applyEuler(table.rotation);
     lamp.position.set(at.x * 430, at.y * 430, 130).applyEuler(table.rotation);
   };
@@ -166,12 +161,10 @@ export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: 
       if (first && palette) countries.forEach(c => c.material.color.set(palette?.s6 ?? ""));
       first = false;
     },
-    paint(next, dark) {
+    paint(next) {
       palette = next;
-      plateMaterial.color.set(next.plate);
-      underMaterial.color.set(next.under);
+      floorMaterial.color.set(next.shadow);
       edgeMaterial.color.set(next.edge);
-      edgeMaterial.opacity = dark ? 0.45 : 0.8;
       recolour();
     },
     resize(width, height) {
@@ -180,8 +173,8 @@ export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: 
       renderer.setSize(width, height, false);
       camera.aspect = width / height;
       const half = Math.tan((FIELD_OF_VIEW / 2) * (Math.PI / 180));
-      // The plate always fits: across in a narrow space, and up and down in a wide one.
-      const distance = Math.max((PLATE * 1.06) / (half * camera.aspect), (PLATE * 0.95) / half);
+      // The whole map always fits: across in a narrow space, and up and down in a wide one.
+      const distance = Math.max((REACH * 1.08) / (half * camera.aspect), (REACH * 0.94) / half);
       camera.position.set(0, 0, distance);
       camera.lookAt(new Vector3(0, 0, 0));
       camera.updateProjectionMatrix();
