@@ -1,0 +1,20 @@
+{
+  "name": "@tracker/shared",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Types, data and calculations used by the pages and by the API.",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./data": { "types": "./dist/data.d.ts", "default": "./dist/data.js" },
+    "./texts": { "types": "./dist/texts.d.ts", "default": "./dist/texts.js" }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch --preserveWatchOutput",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "@tracker/data": "*" },
+  "devDependencies": { "@types/node": "^24.0.0", "typescript": "^6.0.2", "vitest": "^5.1.2" }
+}
