@@ -53,8 +53,9 @@ function solid(shape: Shape): { body: BufferGeometry; edge: BufferGeometry } {
   return { body: new ExtrudeGeometry(path.toShapes(), { depth: 1, bevelEnabled: false }), edge: outline(rings) };
 }
 
+/** Fails on a computer without a graphics chip, where drawing would hold up the whole page. The flat map stays there instead. */
 export function createRelief(canvas: HTMLCanvasElement, shapes: Shape[], still: boolean): Relief {
-  const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "low-power" });
+  const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "low-power", failIfMajorPerformanceCaveat: true });
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = VSMShadowMap;
   const scene = new Scene(), camera = new PerspectiveCamera(FIELD_OF_VIEW, 1, 100, 6000), table = new Group();
