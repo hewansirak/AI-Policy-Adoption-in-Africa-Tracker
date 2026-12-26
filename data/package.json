@@ -3,5 +3,5 @@
   "version": "5.0.0",
   "private": true,
   "description": "The records behind the tracker, one file per subject, and the policy texts.",
-  "exports": { "./*.json": "./*.json" }
+  "exports": { "./*.json": "./*.json", "./text/*.json": "./text/*.json" }
 }

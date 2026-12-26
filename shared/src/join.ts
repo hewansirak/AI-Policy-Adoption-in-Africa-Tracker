@@ -19,7 +19,7 @@ export function joinCountries({ records, context, texts, aiLaws }: Files): Count
     const more = context.find(c => c.country === record.country);
     if (!more) throw new Error(`${record.country} is missing from context.json`);
     const own = ownLaws(record.country, aiLaws);
-    return { ...more, ...record, slug: slugify(record.country), text: texts.find(t => t.country === record.country), ai_laws: own, ai_stage: own[0]?.stage ?? "none" };
+    return { ...record, ...more, slug: slugify(record.country), text: texts.find(t => t.country === record.country), ai_laws: own, ai_stage: own[0]?.stage ?? "none" };
   });
 }
 
