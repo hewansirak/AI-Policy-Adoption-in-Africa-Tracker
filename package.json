@@ -4,9 +4,47 @@
   "private": true,
   "type": "module",
   "description": "Which African countries have a national AI policy, what each one says and commits to, and the source for every status.",
-  "engines": { "node": ">=22.18" },
-  "workspaces": ["data", "shared", "server", "web"],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "data",
+    "shared",
+    "server",
+    "web"
+  ],
   "scripts": {
-    "postinstall": "npm run build -w shared"
+    "postinstall": "npm run build -w shared",
+    "dev": "node tools/dev.ts",
+    "build": "npm run build -w shared && npm run build -w server && npm run build -w web",
+    "check": "node tools/check-data.ts",
+    "typecheck": "npm run typecheck --workspaces --if-present && tsc --noEmit",
+    "lint": "npm run lint -w web",
+    "test": "vitest run",
+    "test:pages": "playwright test --trace off",
+    "links": "node tools/check-links.ts",
+    "map": "node tools/make-map.ts",
+    "figures": "node tools/get-figures.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/d3-geo": "^3.1.0",
+    "@types/d3-polygon": "^3.0.2",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^24.0.0",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-simplify": "^3.0.3",
+    "@types/topojson-specification": "^1.0.5",
+    "d3-geo": "^3.1.1",
+    "d3-polygon": "^3.0.1",
+    "polygon-clipping": "^0.15.7",
+    "topojson-client": "^3.1.0",
+    "topojson-simplify": "^3.0.3",
+    "typescript": "^6.0.2",
+    "vitest": "^5.1.2",
+    "world-atlas": "^2.0.2"
+  },
+  "dependencies": {
+    "@tracker/shared": "*"
   }
 }
