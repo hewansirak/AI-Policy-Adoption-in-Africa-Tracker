@@ -1,0 +1,578 @@
+{
+ "https://accesspartnership.com/access-alert-rwandan-government-approves-national-ai-policy": {
+  "state": "ok"
+ },
+ "https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf": {
+  "state": "unclear"
+ },
+ "https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf#page=25": {
+  "state": "unclear"
+ },
+ "https://aim.govmu.org/aim/assets/documents/aistrategy.pdf": {
+  "state": "unclear"
+ },
+ "https://allafrica.com/stories/202406280084.html": {
+  "state": "unclear"
+ },
+ "https://allafrica.com/stories/202509300377.html": {
+  "state": "unclear"
+ },
+ "https://allafrica.com/stories/202608210322.html": {
+  "state": "ok"
+ },
+ "https://allafrica.com/stories/202610280327.html": {
+  "state": "ok"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojp2dncmoa72uz3-Cote%20d%20ivoire%20AI%20strategy.pdf": {
+  "state": "ok",
+  "fingerprint": "9578f10b121a0c9ee9784a3d702f5e0e2bcf75479549812b3c429031d6bf597b"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobje3ol-Zambia-Ai-Strategy-Book-option-2.pdf": {
+  "state": "ok",
+  "fingerprint": "d3ee7f96a937fc9d312aa6ef4fc0d9225c484c14c27a5417050ee8e87f519963"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobl2fb8-Kenya%20AI%20Strategy%202025%20-%202030.pdf": {
+  "state": "ok",
+  "fingerprint": "55e33e3ebf2c78bb8024bae1229fa7d557e32eeb81726021f5d163a637e3b145"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobndrzh-Lybia%20National%20Artificilal%20Intelligence%20Policy.pdf": {
+  "state": "ok",
+  "fingerprint": "40c32222e7000a509d6e3f8538cb51f630b67fb90a1d331f7eb8b6f30c2b56c0"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobo9d90-Ethiopian%20ai%20policy.pdf": {
+  "state": "ok",
+  "fingerprint": "c1b26449e2019c784b8e574faa36005c078a16e06b9eb507459af11a95ff9264"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umobo9d90-Ethiopian%20ai%20policy.pdf#page=68": {
+  "state": "ok",
+  "fingerprint": "c1b26449e2019c784b8e574faa36005c078a16e06b9eb507459af11a95ff9264"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umogx60d0-Benin%20strategie-nationale-d%27intelligence-artificielle-et-des-megadonnees-2023-2027.pdf": {
+  "state": "ok",
+  "fingerprint": "ea8e6529ca961b02312a87444be45609545bf2827080957cfd266ef86f24bac1"
+ },
+ "https://api.oecd.ai/storage//policy-initiatives/Apr2026/117ojpi25umogx60d0-Benin%20strategie-nationale-d%27intelligence-artificielle-et-des-megadonnees-2023-2027.pdf#page=35": {
+  "state": "ok",
+  "fingerprint": "ea8e6529ca961b02312a87444be45609545bf2827080957cfd266ef86f24bac1"
+ },
+ "https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/": {
+  "state": "ok"
+ },
+ "https://businesstimes.co.zw/strategy-without-statute-a-reading-of-zimbabwes-national-ai-strategy/": {
+  "state": "ok"
+ },
+ "https://cajnewsafrica.com/2026/02/20/malawi-validates-ai-strategy-digital-transformation-policy/": {
+  "state": "ok"
+ },
+ "https://ceadigilaw.org/en/blog/morocco-announces-an-artificial-intelligence-bill-for-2027/": {
+  "state": "ok"
+ },
+ "https://cipit.strathmore.edu/understanding-botswanas-2018-and-2024-data-protection-acts/": {
+  "state": "ok"
+ },
+ "https://citinewsroom.com/2025/11/govt-to-lay-emerging-technologies-bill-before-parliament-in-2026/": {
+  "state": "unclear"
+ },
+ "https://corpus.data-landscapers.io/reports/GNB/GNB-status.html": {
+  "state": "ok"
+ },
+ "https://corpus.data-landscapers.io/reports/LSO/LSO-progress-2026-11-09.pdf": {
+  "state": "ok",
+  "fingerprint": "5257d832de8d3b5d4b1738bddfe92a91763a0f203efecb88dcf044bec5c509e0"
+ },
+ "https://corpus.data-landscapers.io/topics/gov-policy/gov-policy-monthly.html": {
+  "state": "ok"
+ },
+ "https://corpus.data-landscapers.io/topics/tech-ai/tech-ai-monthly-2026-10-04.pdf": {
+  "state": "ok",
+  "fingerprint": "acba5b80969a7a9da2529661dd6020af55144843c34df9ee6cb0ec22044f9d9c"
+ },
+ "https://dailynews.gov.bw/news-detail/88106": {
+  "state": "broken"
+ },
+ "https://dataprotection.africa/eritrea/": {
+  "state": "ok"
+ },
+ "https://dataprotection.africa/sahrawi-arab-democratic-republic/": {
+  "state": "ok"
+ },
+ "https://digitalmag.ci/ouverture-des-journees-du-droit-numerique-2026-la-cote-divoire-veut-un-encadrer-de-lia/": {
+  "state": "ok"
+ },
+ "https://efficacynews.africa/2024/11/22/zambia-unveils-ai-strategy-to-drive-economic-transformation-and-job-creation/": {
+  "state": "ok"
+ },
+ "https://english.ahram.org.eg/News/583196.aspx": {
+  "state": "unclear"
+ },
+ "https://expansao.co.ao/angola/detalhe/lei-sobre-inteligencia-artificial-preve-multas-de-ate-1500-milhoes-kz-e-prisao-ate-12-anos-68260.html": {
+  "state": "ok"
+ },
+ "https://extranet.who.int/cpcd/health-legislation/lei-no-121-ix2021-amending-general-legal-regime-protection-personal-data-natural": {
+  "state": "ok"
+ },
+ "https://fr.allafrica.com/stories/202603130475.html": {
+  "state": "ok"
+ },
+ "https://fr.allafrica.com/stories/202611020301.html": {
+  "state": "ok"
+ },
+ "https://iafrica.com/drc-launches-national-digital-plan-and-first-ai-strategy-to-become-regional-tech-hub-by-2030/": {
+  "state": "ok"
+ },
+ "https://ict.go.ke/sites/default/files/2025-03/Kenya%20AI%20Strategy%202025%20-%202030.pdf": {
+  "state": "unclear"
+ },
+ "https://ima.gov.ao/web/noticias/angola-aposta-na-inteligencia-artificial-para-transformar-os-servicos-publicos": {
+  "state": "ok"
+ },
+ "https://intic.gov.mz/consulta-publica-da-proposta-da-estrategia-nacional-de-inteligencia-artificial/": {
+  "state": "ok"
+ },
+ "https://intic.gov.mz/parlamento-aprova-na-especialidade-proposta-de-lei-de-proteccao-de-dados-pessoais/": {
+  "state": "ok"
+ },
+ "https://intic.gov.mz/wp-content/uploads/2026/08/Proposta-Draft-6-da-ENIA.docx": {
+  "state": "ok",
+  "fingerprint": "ca298ae59cc1ddf18bace334941d9e9f222d7dc1e66ae68e573f9b7959107a73"
+ },
+ "https://itweb.africa/article/lesotho-accelerate-ai-roadmap/6GxRKqYQ1gkqb3Wj": {
+  "state": "ok"
+ },
+ "https://itweb.africa/article/malawi-drafts-ai-bill-to-govern-public-sector-tech/PmxVE7KEOnpqQY85": {
+  "state": "ok"
+ },
+ "https://itweb.africa/article/mozambique-unveils-national-ai-strategy/LPwQ5Mlb1DpvNgkj": {
+  "state": "ok"
+ },
+ "https://itweb.africa/article/south-sudan-calls-for-legislation-on-ai-space/KjlyrvwBAexqk6am": {
+  "state": "ok"
+ },
+ "https://journal-officiel.ga/20085-025-2023-/": {
+  "state": "unclear"
+ },
+ "https://justice.gouv.km/wp-content/uploads/2025/03/loi-du-26-juin-2014-portant-protection-des-donnees-a-caractere-personnel.pdf": {
+  "state": "ok",
+  "fingerprint": "f81b0b238122b317b32f8827a2364b545d45b5da75886c5e5f50ed46aba1d63b"
+ },
+ "https://lana.gov.ly/post.php?id=370100&lang=ar": {
+  "state": "ok"
+ },
+ "https://lanouvelletribune.info/2026/09/mali-ce-que-va-reellement-faire-le-nouveau-centre-dintelligence-artificielle-et-de-robotique/": {
+  "state": "ok"
+ },
+ "https://leap.unep.org/en/countries/gw/national-legislation/decree-no-102025-approving-national-strategy-digital": {
+  "state": "ok"
+ },
+ "https://lestimes.com/?p=90715": {
+  "state": "ok"
+ },
+ "https://lexafrica.com/2026/06/mozambique-ai-commission/": {
+  "state": "ok"
+ },
+ "https://maroc.ma/fr/actualites/les-principales-avancees-de-la-feuille-de-route-maroc-ia-2030-presentees-rabat": {
+  "state": "ok"
+ },
+ "https://mitci.govmu.org/mitci/national-ai-strategy-and-fair-guidelines-unveiled-to-position-mauritius-as-a-high-tech-innovation-driven-economy/": {
+  "state": "ok"
+ },
+ "https://mitci.govmu.org/mitci/wp-content/uploads/2026/04/FINAL-GUIDELINES-15AVRIL.pdf": {
+  "state": "ok",
+  "fingerprint": "f025c3f55ca3b56fd46ee2015779ddb38e1c87c9af0941d30662cb1176986572"
+ },
+ "https://moc.gov.gh/documents/9/National-Artificial-Intelligence-Strategy.pdf": {
+  "state": "unclear"
+ },
+ "https://moc.gov.gh/news-notices/ghana-launches-national-ai-strategy-to-drive-digital-transformation-and-economic-growth/": {
+  "state": "ok"
+ },
+ "https://mocde.gov.gm/the-gambia-outlines-digital-transformation-priorities-at-global-ai-and-digital-summit-in-south-korea/": {
+  "state": "ok"
+ },
+ "https://moice.gov.sl/data-protection-and-right-to-access-information-bill-passes-second-reading-in-parliament/": {
+  "state": "ok"
+ },
+ "https://mopt.gov.lr/wp-content/uploads/2025/11/Liberia-National-Digital-Strategy.pdf": {
+  "state": "ok",
+  "fingerprint": "a0230b8f43c108e1c15d5fbb010598f39a81f89631ea0f6c074806ebfee5b0c2"
+ },
+ "https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-EN-Final-26-07-2024-.pdf": {
+  "state": "ok",
+  "fingerprint": "2af0f0af24407976a59f31451596156231f8c0c82e7f1470920f6e1bf8a44858"
+ },
+ "https://naltf.gov.ng/senate-targets-year-end-passage-of-digital-economy-bill/": {
+  "state": "unclear"
+ },
+ "https://ncair.nitda.gov.ng/wp-content/uploads/2025/09/National-Artificial-Intelligence-Strategy-19092025.pdf": {
+  "state": "ok",
+  "fingerprint": "9682e8bb00c8fad1e1c65ef44e4d56f15105160b229240866481bd50d7a3c623"
+ },
+ "https://newsmada.com/2026/12/22/intelligence-artificielle-ia-madagascar-veut-participer-pas-seulement-consommer/": {
+  "state": "ok"
+ },
+ "https://notreafrik.com/intelligence-artificielle-la-guinee-se-dote-dune-strategie-nationale-sur-dix-ans/": {
+  "state": "ok"
+ },
+ "https://oecd.ai/en/dashboards/policy-initiatives/cameroons-national-artificial-intelligence-strategy-snia": {
+  "state": "ok"
+ },
+ "https://oecd.ai/en/dashboards/policy-initiatives/national-artificial-intelligence-strategy": {
+  "state": "ok"
+ },
+ "https://oecd.ai/en/dashboards/policy-initiatives/senegal-national-artificial-intelligence-strategy-and-road-map": {
+  "state": "ok"
+ },
+ "https://osiris.sn/cameroun-minette-libom-li-likeng-devoile-le-contenu-de-la-strategie-nationale-d.html": {
+  "state": "ok"
+ },
+ "https://paradigmhq.org/londa2025/countries/gambia.html": {
+  "state": "unclear"
+ },
+ "https://pti.ao/governo-apresenta-proposta-de-lei-sobre-inteligencia-artificial/": {
+  "state": "ok"
+ },
+ "https://realequatorialguinea.com/tecnologia/guinea-ecuatorial-da-los-primeros-pasos-para-disponer-de-una-ley-de-inteligencia-artificial/": {
+  "state": "ok"
+ },
+ "https://sgg.gouv.bj/cm/2023-11-08/": {
+  "state": "ok"
+ },
+ "https://sudaray.com/172398": {
+  "state": "ok"
+ },
+ "https://tech.africa/kenya-ai-bill-policy-status/": {
+  "state": "ok"
+ },
+ "https://techafricanews.com/2025/08/04/eswatini-ramps-up-tech-reform-with-new-legislation-5g-rollout-and-coding-training-for-all/": {
+  "state": "unclear"
+ },
+ "https://techafricanews.com/2026/05/04/cape-verde-launches-national-data-and-ai-strategies-to-modernize-public-administration/": {
+  "state": "unclear"
+ },
+ "https://techafricanews.com/2026/06/04/zimbabwe-launches-national-ai-strategy-and-grand-challenge-to-drive-innovation/": {
+  "state": "unclear"
+ },
+ "https://techafricanews.com/2026/08/05/namibia-and-deloitte-discuss-ai-strategy-and-digital-infrastructure-development/": {
+  "state": "unclear"
+ },
+ "https://techafricanews.com/2026/12/02/mauritius-launches-national-ai-learning-portal-to-expand-digital-skills/": {
+  "state": "unclear"
+ },
+ "https://techreviewafrica.purplealmondconsulting.com/news/5633/somalia-drives-ai-governance-agenda-with-national-readiness-assessment": {
+  "state": "ok"
+ },
+ "https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/": {
+  "state": "unclear"
+ },
+ "https://times.co.sz/43849/news/eswatini-hosts-regional-push-for-practical-ai-policies/": {
+  "state": "ok"
+ },
+ "https://togofirst.com/en/itc/0112-17691-togo-drafts-national-strategy-to-guide-the-use-of-artificial-intelligence": {
+  "state": "ok"
+ },
+ "https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale": {
+  "state": "ok"
+ },
+ "https://www.adi.dj/article/138866": {
+  "state": "ok"
+ },
+ "https://www.adiac-congo.com/content/intelligence-artificielle-et-langues-nationales-le-congo-lance-les-travaux-de-sa-strategie": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/Senegal-AI-Strat.pdf": {
+  "state": "ok",
+  "fingerprint": "79db43f6abb9cd0640928c3768da667bd4b7429d5848f963d3b98c0a0a08e8fd"
+ },
+ "https://www.africadataprotection.org/burkina-faso-publication-de-la-strategie-nationale-d-intelligence-artificielle-2026-2030.pdf": {
+  "state": "ok",
+  "fingerprint": "28fb05a886bd3e6568ffd59bddd321f07a513d55a8ea70d8f4dfd9221050aa39"
+ },
+ "https://www.africadataprotection.org/en/pays/afrique-du-sud.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/algerie.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/angola.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/benin.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/burkina-faso.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/burundi.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/cameroun.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/cote-d-ivoire.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/djibouti.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/egypte.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/eswatini.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/ethiopie.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/ghana.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/guinee-equatoriale.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/guinee.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/kenya.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/lesotho.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/madagascar.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/malawi.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/mali.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/maroc.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/maurice.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/mauritanie.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/niger.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/nigeria.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/ouganda.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/republique-centrafricaine.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/republique-democratique-du-congo.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/republique-du-congo.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/rwanda.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/sao-tome-et-principe.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/senegal.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/seychelles.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/somalie.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/tanzanie.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/tchad.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/togo.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/tunisie.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/zambie.html": {
+  "state": "ok"
+ },
+ "https://www.africadataprotection.org/en/pays/zimbabwe.html": {
+  "state": "ok"
+ },
+ "https://www.aicep.com/angola-esta-a-preparar-a-lei-e-a-estrategia-nacional-de-inteligencia-artificial-inacom-instituto-angolano-das-comunicacoes/": {
+  "state": "ok"
+ },
+ "https://www.aipolicy.africa/country-profiles/eritrea": {
+  "state": "ok"
+ },
+ "https://www.aipolicy.africa/country-profiles/rwanda": {
+  "state": "ok"
+ },
+ "https://www.aipolicy.africa/country-profiles/senegal": {
+  "state": "ok"
+ },
+ "https://www.anp.ne/semaine-de-lia-et-des-technologies-geospatiales-le-gouvernement-entend-elaborer-une-strategie-nationale-dans-le-domaine-par-une-demarche-inclusive/": {
+  "state": "ok"
+ },
+ "https://www.aps.dz/en/algeria/education-technology/msg2mxxe-baddari-chairs-meeting-to-review-implementation-of-ai-national-strategic-plan": {
+  "state": "ok"
+ },
+ "https://www.citinewsroom.com/2026/11/sam-georges-digital-agenda-what-ghana-is-building-and-what-it-still-has-to-deliver/": {
+  "state": "unclear"
+ },
+ "https://www.citizen.digital/news/kenya-launches-national-ai-strategy-with-ksh152b-implementation-budget-n359983": {
+  "state": "ok"
+ },
+ "https://www.diarioeconomico.co.mz/2026/11/18/economia/governo-quer-criar-autoridades-de-proteccao-de-dados-e-ia-ate-2030/": {
+  "state": "ok"
+ },
+ "https://www.ecofinagency.com/news-digital/0406-56162-libya-targets-100-ai-startups-and-10-000-trained-specialists-by-2030": {
+  "state": "ok"
+ },
+ "https://www.ecofinagency.com/news-digital/1012-61708-zimbabwe-launches-national-ai-institute-to-reduce-reliance-on-foreign-technology": {
+  "state": "ok"
+ },
+ "https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy": {
+  "state": "ok"
+ },
+ "https://www.ecofinagency.com/news-digital/2605-55944-sierra-leone-advances-national-ai-strategy-to-support-digital-expansion": {
+  "state": "ok"
+ },
+ "https://www.ecofinagency.com/news-digital/3010-60322-uganda-looks-to-egypt-for-help-shaping-its-national-ai-strategy": {
+  "state": "ok"
+ },
+ "https://www.egyin.com/article/153991/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%85%D9%86-80-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D8%AF%D9%87-%D9%85%D8%B5%D8%B1-%D8%AA%D9%85%D9%87%D8%AF": {
+  "state": "unclear"
+ },
+ "https://www.gov.ls/download/artificial-intelligence-policy-final-17-08-2026/": {
+  "state": "unclear"
+ },
+ "https://www.gov.ls/youth/artificial-intelligence-skills-development-program-launched-under-sebabatso-initiative/": {
+  "state": "unclear"
+ },
+ "https://www.gov.za/sites/default/files/gcis_document/202604/54477gen3880.pdf": {
+  "state": "ok",
+  "fingerprint": "b1c5ca6d4438ec602761526317bfd73fe75abe06f2aecc1bc15627d52807a70b"
+ },
+ "https://www.gov.za/sites/default/files/gcis_document/202606/54840gen3978.pdf": {
+  "state": "ok",
+  "fingerprint": "9f9b9c813ac8cd8fd9e3b8052c153745e32db378fb98ee2988474060feae4ba3"
+ },
+ "https://www.heraldonline.co.zw/new-digital-regulatory-committee-to-guide-zimbabwes-ai-development/": {
+  "state": "unclear"
+ },
+ "https://www.heraldonline.co.zw/president-mnangagwa-appoints-inaugural-national-digital-regulatory-committee-zimpost-zarnet-boards/": {
+  "state": "unclear"
+ },
+ "https://www.heraldonline.co.zw/towards-human-centric-transparent-ethical-deployment-of-ai/": {
+  "state": "unclear"
+ },
+ "https://www.itmag.dz/2026/05/26/transition-numerique-et-modernisation-de-letat-br-le-gouvernement-valide-la-strategie-ia-et-le-portail-unique-dzair-digital-services/": {
+  "state": "ok"
+ },
+ "https://www.lapresse.tn/2026/08/15/ia-la-tunisie-entre-dans-le-top-30-mondial-des-publications-scientifiques/": {
+  "state": "unclear"
+ },
+ "https://www.levellers.ai/what-is/ai-regulation-libya": {
+  "state": "ok"
+ },
+ "https://www.levellers.ai/what-is/ai-regulation-zambia": {
+  "state": "ok"
+ },
+ "https://www.maathis.com/blog/intelligence-artificielle-benin-enjeux-juridiques": {
+  "state": "ok"
+ },
+ "https://www.mawasiliano.go.tz/uploads/documents/sw-1753973562-Final%20Tanzania%20NAI%20Strategic%20Framework%20rev2%20wTC%20-%20AN%20Commented%20-%2031%20July%202025%20%284%29.pdf": {
+  "state": "ok",
+  "fingerprint": "111ecd47a429736f0e49472000fc2639804447860373087c60b334b62406aa09"
+ },
+ "https://www.minict.gov.rw/fileadmin/user_upload/minict_user_upload/Documents/Policies/Artificial_Intelligence_Policy.pdf": {
+  "state": "ok",
+  "fingerprint": "7930abf6ada6af6cfac5402a4598b4909826364c3d4bf5b692f81fa4389251ca"
+ },
+ "https://www.namibian.com.na/national-ai-institute-launched/": {
+  "state": "ok"
+ },
+ "https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision": {
+  "state": "ok"
+ },
+ "https://www.newtimes.co.rw/article/36357/news/technology/govt-to-set-up-national-artificial-intelligence-agency/amp": {
+  "state": "unclear"
+ },
+ "https://www.newtimes.co.rw/article/7202/news/technology/rwanda-needs-76m-to-implement-new-ai-policy": {
+  "state": "unclear"
+ },
+ "https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026": {
+  "state": "ok"
+ },
+ "https://www.osiris.sn/la-republique-centrafricaine-prepare-la-creation-d-un-centre-d-excellence-en-ia.html": {
+  "state": "ok"
+ },
+ "https://www.osiris.sn/le-senegal-se-dote-d-un-hub-pour-transformer-les-projets-d-ia-en-applications.html": {
+  "state": "ok"
+ },
+ "https://www.osiris.sn/transformation-numerique-les-comores-passent-a-l-evaluation.html": {
+  "state": "ok"
+ },
+ "https://www.radiotamazuj.org/en/news/article/south-sudan-to-get-data-protection-bill-in-2026-says-minister": {
+  "state": "ok"
+ },
+ "https://www.shorouknews.com/news/view.aspx?cdate=22112026&id=e927e597-5a50-48ae-bc7b-cd7da6e76659": {
+  "state": "ok"
+ },
+ "https://www.statehouse.gov.sc/cabinet-decisions/7318/cabinet-business-wednesday-28-october-2026": {
+  "state": "ok"
+ },
+ "https://www.tanzaniainvest.com/telecoms/eac-digital-transformation-ai-strategies-single-market": {
+  "state": "unclear"
+ },
+ "https://www.techafrika.net/Afrique-du-Sud-la-politique-nationale-sur-l-IA-ne-passera-pas-au-Conseil-des-ministres-avant-mars-2027_a2618.html": {
+  "state": "ok"
+ },
+ "https://www.thisdaylive.com/2026/07/09/national-digital-economy-and-e-governance-act-2026-ready-in-weeks/": {
+  "state": "ok"
+ },
+ "https://www.togofirst.com/en/training/0412-20869-togo-drafts-national-rules-for-ai-use-in-vocational-education": {
+  "state": "ok"
+ },
+ "https://www.uneca.org/chad-moves-towards-adopting-its-national-artificial-intelligence-strategy-eca-support": {
+  "state": "ok"
+ },
+ "https://www.unesco.org/ethics-ai/en/global-hub/sao-tome-and-principe": {
+  "state": "unclear"
+ },
+ "https://www.unesco.org/fr/articles/la-rdc-se-dote-dune-strategie-nationale-pour-une-intelligence-artificielle-ethique-et-inclusive": {
+  "state": "unclear"
+ },
+ "https://www.veritaszim.net/sites/veritas_d/files/Zimbabwe%20National%20Artificial%20Intelligence%20Strategy.pdf": {
+  "state": "ok",
+  "fingerprint": "1b2cd69b0305e398eb0b3efbbe68d777c3bbc5d59be5b3d7d69f92d1b726f13c"
+ },
+ "https://www.veritaszim.net/sites/veritas_d/files/Zimbabwe%20National%20Artificial%20Intelligence%20Strategy.pdf#page=33": {
+  "state": "ok",
+  "fingerprint": "1b2cd69b0305e398eb0b3efbbe68d777c3bbc5d59be5b3d7d69f92d1b726f13c"
+ },
+ "https://www.vie-publique.sn/documents/549/srategie-nationale-intelligence-artificielle": {
+  "state": "ok"
+ },
+ "https://www.wearetech.africa/fr/fils/actualites/tech/benin-654-millions-pour-faire-du-numerique-un-moteur-de-croissance": {
+  "state": "ok"
+ },
+ "https://www.wearetech.africa/fr/fils/actualites/tech/burundi-une-strategie-nationale-de-l-ia-adossee-a-six-piliers": {
+  "state": "ok"
+ },
+ "https://zimbabwe.un.org/en/311859-zimbabwe-unveils-2026%E2%80%932030-ai-strategy-advance-inclusive-digital-transformation": {
+  "state": "ok"
+ },
+ "https://zut.ac.zm/news-story/bachelor-of-science-in-data-science-and-artificial-intelligence": {
+  "state": "ok"
+ }
+}
