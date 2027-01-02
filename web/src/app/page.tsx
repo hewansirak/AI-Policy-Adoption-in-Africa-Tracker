@@ -21,7 +21,7 @@ const Dated = ({ date, label, children }: { date: string; label: string; childre
 
 const News = ({ change }: { change: Change }) => (
   <Dated date={change.date} label={formatDate(change.date)}>
-    <CountryLink name={change.country} />
+    {countries.some(c => c.country === change.country) ? <CountryLink name={change.country} /> : <b className="font-medium">{change.country}</b>}
     <p className="mt-1.5">{change.text} <a href={change.source_url} className={LINK}>Source</a></p>
   </Dated>
 );
