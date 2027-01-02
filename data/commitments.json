@@ -109,19 +109,19 @@
   "quote": [
    "إصدار وتحديث قانون حماية البيانات والخصوصية بحلول 2026"
   ],
-  "result": "notdue",
-  "found": "A House committee discussed the data protection chapter of a digital sovereignty law on 15 November 2026.",
+  "result": "partly",
+  "found": "A parliamentary committee and the national committee that wrote the draft data protection law reviewed its final form on 26 October 2026. On 15 November a House committee agreed to review the data protection chapter of a digital sovereignty law and to hold workshops on it. No adopted law was found.",
   "evidence": [
+   {
+    "title": "National Council for Public Liberties and Human Rights, 26 October 2026",
+    "url": "https://ncplhr.ly/2026/10/26/%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8B%D8%A7-%D8%AA%D9%82%D8%A7%D8%A8%D9%84%D9%8A%D9%8B%D8%A7-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7/"
+   },
    {
     "title": "Libyan News Agency, 15 November 2026",
     "url": "https://lana.gov.ly/post.php?id=370100&lang=ar"
-   },
-   {
-    "title": "Levellers: Libya, 22 December 2026",
-    "url": "https://www.levellers.ai/what-is/ai-regulation-libya"
    }
   ],
-  "last_checked": "2026-12-24"
+  "last_checked": "2027-01-02"
  },
  {
   "id": "libya-sandbox",
