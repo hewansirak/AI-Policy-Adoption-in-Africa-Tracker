@@ -53,15 +53,15 @@
   "status": "Draft or in development",
   "title": "National AI Policy (draft)",
   "years": "",
-  "key_date": "2025-08-13",
-  "event": "An assistant minister said the policy was in its final stage. No approval found since.",
+  "key_date": "2026-11",
+  "event": "The communications minister told an ITU conference in November 2026 that Botswana is developing an AI policy. No approval was found.",
   "policy_text_url": "",
-  "source_url": "https://dailynews.gov.bw/news-detail/88106",
-  "check_level": "Government page opened",
+  "source_url": "https://pp.itu.int/2026/en/itu_policy_statements/botswana/",
+  "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "No",
-  "notes": "",
-  "last_checked": "2026-12-23",
-  "second_check": "2026-12-24"
+  "notes": "In August 2025 the Daily News reported that the policy was being finalised (https://dailynews.gov.bw/news-detail/88106). A draft data policy and a data strategy for 2027 to 2032 were at the validation stage in November 2026 (https://dailynews.gov.bw/news-detail/94332).",
+  "last_checked": "2027-01-02",
+  "second_check": "2027-01-02"
  },
  {
   "country": "Burkina Faso",
@@ -69,15 +69,15 @@
   "status": "Awaiting final approval",
   "title": "National AI roadmap",
   "years": "2026-2030",
-  "key_date": "2026-06-17",
-  "event": "Validated on 17 June 2026. No decree or Council of Ministers approval found.",
+  "key_date": "2026-12-31",
+  "event": "The Council of Ministers heard a report on the draft roadmap on 31 December 2026. No report of its adoption was found.",
   "policy_text_url": "",
-  "source_url": "https://www.africadataprotection.org/burkina-faso-publication-de-la-strategie-nationale-d-intelligence-artificielle-2026-2030.pdf",
-  "check_level": "News, UN or OECD page opened",
+  "source_url": "https://gouvernement.gov.bf/actualites/intelligence-artificielle-un-projet-de-feuille-de-route-nationale-estime-a-30-milliards-de-f-cfa/",
+  "check_level": "Government page opened",
   "trackers_disagree": "No",
-  "notes": "The link holds a news article, not the roadmap itself.",
-  "last_checked": "2026-12-24",
-  "second_check": "2026-12-24"
+  "notes": "The draft was validated on 17 June 2026 (https://www.africadataprotection.org/burkina-faso-publication-de-la-strategie-nationale-d-intelligence-artificielle-2026-2030.pdf, a news article). Its cost is put at 30 billion CFA francs, of which 20 billion have been raised (https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026).",
+  "last_checked": "2027-01-02",
+  "second_check": "2027-01-02"
  },
  {
   "country": "Burundi",
@@ -203,8 +203,8 @@
   "source_url": "https://www.unesco.org/fr/articles/la-rdc-se-dote-dune-strategie-nationale-pour-une-intelligence-artificielle-ethique-et-inclusive",
   "check_level": "News, UN or OECD page opened",
   "trackers_disagree": "Yes",
-  "notes": "iAfrica reported it as launched in October 2025 (https://iafrica.com/drc-launches-national-digital-plan-and-first-ai-strategy-to-become-regional-tech-hub-by-2030/); imiel.dev lists it as in development.",
-  "last_checked": "2026-12-24",
+  "notes": "iAfrica reported it as launched in October 2025 (https://iafrica.com/drc-launches-national-digital-plan-and-first-ai-strategy-to-become-regional-tech-hub-by-2030/); imiel.dev lists it as in development. In the state of the nation speech of 14 December 2026, the President spoke of the strategy's presentation and named AI applications that meet people's needs among the digital work for 2027 (https://presidence.cd/uploads/files/DISCOURS%20SUR%20L%E2%80%99ETAT%20DE%20LA%20NATION.pdf).",
+  "last_checked": "2027-01-02",
   "second_check": "2026-12-24"
  },
  {
@@ -411,8 +411,8 @@
   "source_url": "https://ict.go.ke/sites/default/files/2025-03/Kenya%20AI%20Strategy%202025%20-%202030.pdf",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The launch day comes from aipolicytracker.org; the text says March 2025. An implementation roadmap also exists. The policy link opens the copy kept by OECD.AI. A separate draft policy on AI and other emerging technologies was open for comment until 4 August 2026 and was still a draft on 30 November (https://tech.africa/kenya-ai-bill-policy-status/).",
-  "last_checked": "2026-12-23",
+  "notes": "The launch day comes from aipolicytracker.org; the text says March 2025. An implementation roadmap also exists. The policy link opens the copy kept by OECD.AI. A separate draft policy on AI and other emerging technologies was open for comment until 4 August 2026. In December 2026 the ICT ministry said that it was being revised and would go to the Attorney-General next (https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/).",
+  "last_checked": "2027-01-02",
   "second_check": "2026-12-24"
  },
  {
@@ -571,8 +571,8 @@
   "source_url": "https://intic.gov.mz/consulta-publica-da-proposta-da-estrategia-nacional-de-inteligencia-artificial/",
   "check_level": "Policy text opened",
   "trackers_disagree": "No",
-  "notes": "The consultation opened on 4 May 2026 and was first due to close on 4 June (https://itweb.africa/article/mozambique-unveils-national-ai-strategy/LPwQ5Mlb1DpvNgkj). No report of adoption was found by 23 December 2026. The draft is a Word file in Portuguese. A decree of 17 April 2026 created the National Commission for Artificial Intelligence, an advisory body (https://lexafrica.com/2026/06/mozambique-ai-commission/).",
-  "last_checked": "2026-12-23",
+  "notes": "The consultation opened on 4 May 2026 and was first due to close on 4 June (https://itweb.africa/article/mozambique-unveils-national-ai-strategy/LPwQ5Mlb1DpvNgkj). No report of adoption was found by 2 January 2027. The draft is a Word file in Portuguese. A decree of 17 April 2026 created the National Commission for Artificial Intelligence, an advisory body (https://lexafrica.com/2026/06/mozambique-ai-commission/). A wider Digital Transformation Strategy for 2027 to 2036 was approved on 15 December 2026 (https://intic.gov.mz/13045-2/).",
+  "last_checked": "2027-01-02",
   "second_check": "2026-12-24"
  },
  {

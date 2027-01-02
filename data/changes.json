@@ -1,15 +1,21 @@
 [
  {
-  "date": "2026-12",
-  "country": "Seychelles",
-  "text": "Launched its Digital and AI Strategy for 2026 to 2031, which Cabinet approved in October.",
-  "source_url": "https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision"
+  "date": "2026-12-31",
+  "country": "Burkina Faso",
+  "text": "The Council of Ministers heard a report on the draft national AI roadmap for 2026 to 2030. Its cost is put at 30 billion CFA francs.",
+  "source_url": "https://gouvernement.gov.bf/actualites/intelligence-artificielle-un-projet-de-feuille-de-route-nationale-estime-a-30-milliards-de-f-cfa/"
  },
  {
   "date": "2026-12-18",
   "country": "Gabon",
   "text": "Presented its draft strategy for 2026 to 2030 with a draft AI law. A national conference in March 2027 is due to refine them.",
   "source_url": "https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale"
+ },
+ {
+  "date": "2026-12",
+  "country": "Seychelles",
+  "text": "Launched its Digital and AI Strategy for 2026 to 2031, which Cabinet approved in October.",
+  "source_url": "https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision"
  },
  {
   "date": "2026-12-15",
@@ -24,10 +30,28 @@
   "source_url": "https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy"
  },
  {
+  "date": "2026-12-15",
+  "country": "Mozambique",
+  "text": "Approved a Digital Transformation Strategy for 2027 to 2036. The national AI strategy is still a draft.",
+  "source_url": "https://intic.gov.mz/13045-2/"
+ },
+ {
   "date": "2026-12-14",
   "country": "Benin",
   "text": "Launched a Digital and AI Pact for 2026 to 2033, aiming to raise 400 billion CFA francs.",
   "source_url": "https://www.wearetech.africa/fr/fils/actualites/tech/benin-654-millions-pour-faire-du-numerique-un-moteur-de-croissance"
+ },
+ {
+  "date": "2026-12-14",
+  "country": "Congo (Democratic Republic)",
+  "text": "The President named AI applications that meet people's needs among the digital work for 2027.",
+  "source_url": "https://presidence.cd/uploads/files/DISCOURS%20SUR%20L%E2%80%99ETAT%20DE%20LA%20NATION.pdf"
+ },
+ {
+  "date": "2026-12",
+  "country": "Kenya",
+  "text": "The ICT ministry said that it is revising the draft AI policy and plans an AI and Other Emerging Technologies Bill for January 2027.",
+  "source_url": "https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/"
  },
  {
   "date": "2026-12-12",
@@ -82,6 +106,12 @@
   "country": "Zimbabwe",
   "text": "Cabinet approved a National AI Charter.",
   "source_url": "https://www.heraldonline.co.zw/towards-human-centric-transparent-ethical-deployment-of-ai/"
+ },
+ {
+  "date": "2026-11",
+  "country": "Botswana",
+  "text": "The communications minister told an ITU conference that the country is developing an AI policy.",
+  "source_url": "https://pp.itu.int/2026/en/itu_policy_statements/botswana/"
  },
  {
   "date": "2026-10-29",
