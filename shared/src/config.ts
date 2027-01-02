@@ -134,7 +134,7 @@ const band = (bands: (Group & { from: number })[], value: number | null) =>
 // What the map can show.
 export const LAYERS: Layer[] = [
   { id: "status", name: "AI policy status", groups: STATUSES, of: c => c.status, note: "" },
-  { id: "ailaw", name: "AI bills and laws", groups: Object.values(AI_LAWS), of: c => AI_LAWS[c.ai_stage].name, note: "Bills, drafts and plans for laws about AI, found in public sources in December 2026. No AI law in force was found. The list may not be complete. Open a country to read more." },
+  { id: "ailaw", name: "AI bills and laws", groups: Object.values(AI_LAWS), of: c => AI_LAWS[c.ai_stage].name, note: "Bills, drafts and plans for laws about AI, found in public sources by early January 2027. No AI law in force was found. The list may not be complete. Open a country to read more." },
   { id: "law", name: "Data protection law", groups: three(LAWS), of: c => LAWS[c.data_law], note: "Mostly from the list kept by Africa Data Protection, a non-profit, with newer laws and bills added in December 2026." },
   { id: "convention", name: "AU data convention", groups: three(CONVENTION), of: c => CONVENTION[c.malabo], note: "The Malabo Convention on cyber security and personal data. This is the African Union's list of 2 February 2026. Steps taken since then are not shown." },
   ...AGREEMENTS.map(agreementLayer),

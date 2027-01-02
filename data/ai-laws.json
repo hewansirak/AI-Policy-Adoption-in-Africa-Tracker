@@ -155,15 +155,37 @@
   "country": "Kenya",
   "stage": "bill",
   "name": "Artificial Intelligence Bill, 2026 (Senate Bill No. 4 of 2026)",
-  "date": "2026-11-26",
-  "text": "Published on 19 February 2026 and read for the first time on 2 April. On 7 October a Senate committee recommended that a national AI policy come first and that the bill not proceed. It was listed for a second reading on 26 November.",
+  "date": "2026-12-03",
+  "text": "Published on 19 February 2026 and read for the first time on 2 April. On 7 October a Senate committee recommended that a national AI policy come first and that the bill not proceed. It was still listed for a second reading on 3 December. No vote was found.",
   "sources": [
    {
     "title": "Tech Africa, November 2026",
     "url": "https://tech.africa/kenya-ai-bill-policy-status/"
+   },
+   {
+    "title": "Tech-ish, 9 December 2026",
+    "url": "https://tech-ish.com/state-of-kenyan-tech-2026/ai-law/"
    }
   ],
-  "last_checked": "2026-12-24"
+  "last_checked": "2027-01-02"
+ },
+ {
+  "country": "Kenya",
+  "stage": "planned",
+  "name": "AI and Other Emerging Technologies Bill",
+  "date": "2026-12",
+  "text": "In December 2026 the ICT ministry said that it plans to develop this bill in January 2027. It is separate from the Senate's bill.",
+  "sources": [
+   {
+    "title": "TechTrends Kenya, 14 December 2026",
+    "url": "https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/"
+   },
+   {
+    "title": "Kenya Today, 14 December 2026",
+    "url": "https://kenya-today.com/report-kenyas-ai-policy-moves-to-approval-stage-as-ministry-prepares-2027-legislation-42705/"
+   }
+  ],
+  "last_checked": "2027-01-02"
  },
  {
   "country": "Lesotho",
